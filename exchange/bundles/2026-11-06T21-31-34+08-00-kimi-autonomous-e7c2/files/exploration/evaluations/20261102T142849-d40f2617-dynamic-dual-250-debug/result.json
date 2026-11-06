@@ -1,0 +1,21 @@
+{
+  "evaluation_id": "20261102T142849-d40f2617-dynamic-dual-250-debug",
+  "status": "completed",
+  "label": "dynamic-dual-250-debug",
+  "policy_sha256": "432f3c83fd2525c26e8ee2c504a8221237f3c788dc08b9720caf74b06794a543",
+  "seed": 111,
+  "timeout_seconds": 600,
+  "panel": "partial_debug",
+  "inputs": [
+    {
+      "instance": "basic_001",
+      "arrays_sha256": "ed672b41132a270c535b9c1c4e5317f2b760da49adf25fc260703f0ba67ea963",
+      "metadata_sha256": "5597c6d996b9eb340f1df9f8919c7884154cf655b38856be7c4db0b53bab1451"
+    }
+  ],
+  "started_at_utc": "2026-11-02T14:28:49.754782+00:00",
+  "returncode": 0,
+  "mean_cost": 117573.58934189352,
+  "elapsed_seconds": 1.766,
+  "finished_at_utc": "2026-11-02T14:28:51.520882+00:00"
+}

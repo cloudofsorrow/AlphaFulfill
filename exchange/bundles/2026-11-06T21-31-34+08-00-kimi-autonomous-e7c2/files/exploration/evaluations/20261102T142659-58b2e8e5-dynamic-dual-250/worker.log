@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/work/evaluate.py", line 119, in <module>
+    main()
+  File "/work/evaluate.py", line 74, in main
+    worker(args.policy, paths, 111, args.result_dir)
+  File "/work/evaluate.py", line 49, in worker
+    result = simulate(inst, dispatcher, policy_name='candidate', seed=seed, pass_period=True)
+  File "/work/environment/static/src/base_algorithm/jasin_sinha/simulator.py", line 128, in simulate
+    dispatch_map = dispatcher(q, j, S.copy(), rng, t)
+  File "/work/evaluate.py", line 48, in dispatcher
+    return normalize_assignment(fn(q, j, S, rng, None, t, int(inst.T)), inst, q)
+  File "<string>", line 82, in dispatch
+  File "<string>", line 70, in solve_shadow
+  File "/opt/fulfill/lib/python3.10/site-packages/scipy/optimize/_linprog.py", line 649, in linprog
+    lp, solver_options = _parse_linprog(lp, options, meth)
+  File "/opt/fulfill/lib/python3.10/site-packages/scipy/optimize/_linprog_util.py", line 1026, in _parse_linprog
+    lp = _clean_inputs(lp._replace(A_ub=A_ub, A_eq=A_eq))
+  File "/opt/fulfill/lib/python3.10/site-packages/scipy/optimize/_linprog_util.py", line 339, in _clean_inputs
+    raise ValueError(
+ValueError: Invalid input for linprog: b_ub must be a 1-D array; b_ub must not have more than one non-singleton dimension and the number of rows in A_ub must equal the number of values in b_ub

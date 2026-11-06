@@ -1,0 +1,390 @@
+schema_version: 1
+bundle_id: 2026-11-06T21-31-34+08-00-kimi-autonomous-e7c2
+created_at: '2026-11-06T21:31:58+08:00'
+role: sender
+purpose: Export Kimi autonomous experiment final policy, report and evaluation history.
+sources:
+  - environment: local workspace
+    path: projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high
+    repository: projects/AlphaFulfill
+    commit: null
+    dirty: true
+experiment_status: final training evaluation completed
+experiment:
+  model_label: kimi-K3.1-Pro-high
+  model_identity_verified: false
+  training_panel: basic_20
+  instances: 20
+  evaluation_seed: 111
+  metric: mean total fulfillment cost, lower is better
+  final_mean_cost: 113550.42818061184
+  evaluation_id: 20261102T145218-964394d4-final-verification
+  held_out_evaluation: not included; not established
+files:
+  - path: "files/exploration/NOTES.md"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/NOTES.md"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 5edeef51fe711eca2651113ee74e8b591bc8231ab4f3d28dd3cc9a9a072e141d
+  - path: "files/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 47aff23fa8c82a70a16ef89bac2760a58d6d3e946ce6cbd29c8a28e9a05c4a64
+  - path: "files/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 143dc6f7839f5a93c5527a91194805ac0d5c9c00e2af2bfa4c81edb7c8c58d9f
+  - path: "files/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 35cbe62a83d5698a86b119a0c187b70777eb5316ac8d6b9b813b2cfaa707bb11
+  - path: "files/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142259-9139bc7c-fallback-baseline/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: d151de68cbed356d6135c8f5d9790af285e3d7e771eb4a9245a78e0098b86a95
+  - path: "files/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: cb85b07605ff1f2a13b0da3d53f95ade4a2302d0c2fb567bf9eef03cfa3b48cc
+  - path: "files/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: f0d967602015a1de6222d4026cae5ee1350a2357f7e213901fcee7941a57d194
+  - path: "files/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: aab06e354c5c0101d38dd2beff55a13a8e60280df7345f151abd0fcdae4ef8dc
+  - path: "files/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142304-7016a98b-myopic-subset/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: c60523b95ee03801267bca3f82b4ced6e08b0dbc916b7284b438f8f7b199ea3a
+  - path: "files/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e48c90d6233c8c87804004e1234361c9e1092458173e2f5fb05df952e69a6074
+  - path: "files/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: a9d9274b76bbe10c404203b1d47bdfa6a70ed46a2ef414f2f8f5ab901b6491f1
+  - path: "files/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 38033337a6bbb6c92c4704ccc4e4e2b75205b25868baac38e03d94b8f27ebf61
+  - path: "files/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142353-6ef67041-myopic-subset-fixed/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 87e3056c6833bb0707cf2c6ee0702c0879e61507a07b7075eb2c597c267fcaff
+  - path: "files/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: c5c65f8855f32a2f5325ff0190b2fd567751243c04d4181081fd123b836265b7
+  - path: "files/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: c8126d6e14fd9f6ea146a2b2e0b8414c51fbb0fd1be1b4abb345cff8ba6b1071
+  - path: "files/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e7683d3d5d484506b9ccc194218dadc49a3b9d3a822b2ff31c5a8053701e22fe
+  - path: "files/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142516-f9f621b3-dlp-dual-alpha1/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: b009661a525c8dd24749dddd5d5e28a81e28e68c8f68c1664999a6f697a4e067
+  - path: "files/exploration/evaluations/20261102T142659-58b2e8e5-dynamic-dual-250/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142659-58b2e8e5-dynamic-dual-250/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: b09ecabca1c8b51f6d42418cc4e95dd29b91219e909f6cc7aac6da083e9b4d75
+  - path: "files/exploration/evaluations/20261102T142659-58b2e8e5-dynamic-dual-250/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142659-58b2e8e5-dynamic-dual-250/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: df7a5f95295ef48db0291cd3f935acce085e2e96c0bf1ba67a86741f3ad515c6
+  - path: "files/exploration/evaluations/20261102T142659-58b2e8e5-dynamic-dual-250/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142659-58b2e8e5-dynamic-dual-250/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: f4b5d3d4b58c64c782d611e0bdf25fea56a0e54cc19194d17983aab743ebe064
+  - path: "files/exploration/evaluations/20261102T142659-58b2e8e5-dynamic-dual-250/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142659-58b2e8e5-dynamic-dual-250/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 1300d662905ad65fe3aacabf31b8a8cf299579ab06750a553804ea7505ff05f5
+  - path: "files/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 96c1f71c0e340fad636283b91c673c2a11fce7227105668032c046b503f3b707
+  - path: "files/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 432f3c83fd2525c26e8ee2c504a8221237f3c788dc08b9720caf74b06794a543
+  - path: "files/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 94f159388acdb8ef436fb60e087ea56137b88d3c4105d79d52ee36b83f150fd4
+  - path: "files/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142849-d40f2617-dynamic-dual-250-debug/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: f921c31e244a6aecdc2ffb50b0b4d2a4da3d592b0ef79d903462996de9c2ec4e
+  - path: "files/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 1ec8353bbb91f7f5960e8b8f137a9b9e152acc5177a730748441c658a755000a
+  - path: "files/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 432f3c83fd2525c26e8ee2c504a8221237f3c788dc08b9720caf74b06794a543
+  - path: "files/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 14ff2637dcd7d4f3e401265b6730e9587e796fc644b6c48350fe3a7032a7de41
+  - path: "files/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T142942-9b71c4dd-dynamic-dual-250-fixed/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 1951033d9733b6cb02d6eb35165cad5de7f34c7248069e6c2c840a27832f301c
+  - path: "files/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 95e6f99cfc7915474a3fc1d9b53c03f699c043299a945e50e18f385aa7441a21
+  - path: "files/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: c8a04b1d8984a00022d67b4f713ca0708dd7e0e225bae38a160f9f06ac2eea2a
+  - path: "files/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 363880b7e055802b4e402d5ececea9766c410ccbeff34063ca996cd5d8415be9
+  - path: "files/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143146-1b0569aa-dynamic-dual-250-alpha05/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: b4b5a74ab72b29be74c4b106bb51532915f9543901f7763e32a45c58a40f7c4f
+  - path: "files/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: f82b3547f271cafd9fd79ba3cf6a9722c1bc875c9744f1f69f0d22a85c101a3b
+  - path: "files/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: d336c233924c059368cb43dabca201eb3aa751e37705f295e680eebbae23f395
+  - path: "files/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: d260a719388518be17adbb5459c67cd5b50264925529fc2fb6961ec09e7aaa6b
+  - path: "files/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143347-0d6b55c9-dynamic-dual-250-alpha15/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 8e5aa8d0140c125ae42c7a0f175fe721e0491e3b25d02b0c478d0a20073be8a6
+  - path: "files/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 116f1170e71bf8215c4fe8722393d9951e5e4f4791a5da5208dc830ca4284456
+  - path: "files/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: d23805136af007e6685dcdb5db9665aeeac0b1d9541fc80210d638e7687c9092
+  - path: "files/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 1c5c5e1afbea567de16c1f10ea84ef39733d615aa2a5dbe63f6fc571a9d70124
+  - path: "files/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143542-f644d368-dynamic-dual-100-alpha1/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: c65fc715e0e1b1c6064c3cb7fb794adf35f5c614c0506e341812b54106de25fb
+  - path: "files/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 44638b2051df93a9fdf7a46668dda70f30046b08000faf226ba428625cc1b132
+  - path: "files/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 88ab342656d796de88502c7d188696efb8ca80f2f86afe2128280905569f4016
+  - path: "files/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: cdf169c6eab6c0167c1191164a50743ff7cdb723d0d3c19be4bc104703b499a8
+  - path: "files/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T143747-9dca763e-dynamic-dual-50-alpha1/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e92b8fd5205eb4e5a5b6f95161a6e7189aa990a986383ee75d288626b0f9b307
+  - path: "files/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 67e9c91c2ce60997a0289b9ea991fb88143ad4026b0e085a4336adbae03835a6
+  - path: "files/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 43bac1bc7c171ad3b1c4429f3baa822ca095a795676a24f3a7e98dca82b92dd2
+  - path: "files/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: f3dca6b38713dc727ce06f98d9787de9391f0e38415196bf508854907a82a298
+  - path: "files/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144246-67c59ed4-dynamic-dual-50-demand102/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 3a50ae8dcca2a8983e3570f725da5af5d220b9c8eb1051234a719c2c32c4aa96
+  - path: "files/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 6131e8a03dfae0ec3486a754f436eb34331220e6463c8b924f2b249feacf051f
+  - path: "files/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 78e75a46cb6ee77d2e902a0e1a2f32d5f33bba2173a2bc5ad52984d95b9d5c7b
+  - path: "files/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: dc801ab95c32ac080799047735ac6fc7d5a15f86aca5cb64a2793d7aef8c3f69
+  - path: "files/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T144542-4cac9a22-dynamic-dual-25-alpha1/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 9d361c2b2c3b17575be3231a5897f6535091f0f490cd311c124eda1e98d6ae7f
+  - path: "files/exploration/evaluations/20261102T145218-964394d4-final-verification/instances.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T145218-964394d4-final-verification/instances.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 0978d022265ab3caffe3c9ce0d15c781bfaa5ce1821256222bbafa229f495e9c
+  - path: "files/exploration/evaluations/20261102T145218-964394d4-final-verification/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T145218-964394d4-final-verification/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 50b26b2c76e986544abcb9b7515ca0afc34aede0cd1b145e96a55a744b44b696
+  - path: "files/exploration/evaluations/20261102T145218-964394d4-final-verification/result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T145218-964394d4-final-verification/result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 0c0177d8984c69f461e915a605b3dd9075b6cd32d4a19fd606142bdcf7e328ef
+  - path: "files/exploration/evaluations/20261102T145218-964394d4-final-verification/worker.log"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T145218-964394d4-final-verification/worker.log"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "files/exploration/evaluations/20261102T145218-964394d4-final-verification/worker_result.json"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/exploration/evaluations/20261102T145218-964394d4-final-verification/worker_result.json"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 9d361c2b2c3b17575be3231a5897f6535091f0f490cd311c124eda1e98d6ae7f
+  - path: "files/final/REPORT.md"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/final/REPORT.md"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 258c0de93c9c936b88093e79ce5f31182db7dadbacf817510a3b940810cfd1b4
+  - path: "files/final/policy.py"
+    source: "projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/final/policy.py"
+    type: original_experiment_artifact
+    transformation: copied without content transformation
+    sha256: 50b26b2c76e986544abcb9b7515ca0afc34aede0cd1b145e96a55a744b44b696
+related_not_included:
+  - path: projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/data
+    reason: Training instances omitted; instance content hashes are present in evaluation results.
+  - path: projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high/environment
+    reason: Simulator and execution environment omitted; bundle alone cannot reproduce evaluations.
+  - path: projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/kimi-K3.1-Pro-high
+    reason: Full agent session transcript and verified model identity are not established by the included materials.

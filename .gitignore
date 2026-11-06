@@ -1,0 +1,21 @@
+# This checkout is used to exchange curated research materials only.
+# Keep the project source tree and its local experiment outputs out of Git.
+/*
+!/.gitignore
+!/exchange/
+
+# Never include credentials, local environments, caches, or model checkpoints
+# in an exchange bundle by accident.
+/exchange/**/.env
+/exchange/**/.env.*
+/exchange/**/id_rsa
+/exchange/**/id_ed25519
+/exchange/**/.aws/
+/exchange/**/.ssh/
+/exchange/**/__pycache__/
+/exchange/**/.pytest_cache/
+/exchange/**/checkpoints/
+/exchange/**/*.ckpt
+/exchange/**/*.pt
+/exchange/**/*.pth
+/exchange/**/*.safetensors
