@@ -1,0 +1,209 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      6
+    ],
+    [
+      14
+    ],
+    [
+      8,
+      10,
+      12,
+      13,
+      19
+    ],
+    [
+      15
+    ],
+    [
+      8
+    ],
+    [
+      12
+    ],
+    [
+      4
+    ],
+    [
+      3,
+      17
+    ],
+    [
+      0
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      2
+    ],
+    [
+      16
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      13
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      4,
+      5,
+      6,
+      12,
+      15
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      0,
+      2,
+      13,
+      14
+    ],
+    [
+      11,
+      18
+    ],
+    [
+      7
+    ],
+    [
+      17
+    ],
+    [
+      5
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      4,
+      12,
+      19
+    ],
+    [
+      6,
+      9,
+      17
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_070",
+  "timestamp": "2026-06-05T14:33:43.050885",
+  "seed": 70,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "New Orleans",
+      "lat": 29.9510658,
+      "lon": -90.0715323,
+      "population": 378715
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Reno",
+      "lat": 39.5296329,
+      "lon": -119.8138027,
+      "population": 233294
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736,
+      "population": 599164
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.7468422,
+      "lon": -119.7725868,
+      "population": 509924
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Virginia Beach",
+      "lat": 37.002125685579244,
+      "lon": -79.88822846497555
+    },
+    {
+      "name": "Wichita",
+      "lat": 33.859598421433304,
+      "lon": -93.74101945368936
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.49224417269198,
+      "lon": -87.38143141307546
+    },
+    {
+      "name": "Fresno",
+      "lat": 37.6203522247381,
+      "lon": -119.78552435287762
+    }
+  ]
+}

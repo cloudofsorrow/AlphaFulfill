@@ -1,0 +1,102 @@
+{
+  "version": "dynamic-instance-v3",
+  "horizon": 1100,
+  "n_changes": 10,
+  "change_time_points": [
+    123,
+    206,
+    309,
+    420,
+    504,
+    614,
+    717,
+    786,
+    877,
+    990
+  ],
+  "meta": {
+    "change_type": "region_mix",
+    "pattern": "monotone_fixed",
+    "seed_change": "fixed",
+    "cumulative": false,
+    "segments": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 123,
+        "kind": "initial",
+        "description": "baseline regime, arrival rate 0.60"
+      },
+      {
+        "index": 1,
+        "start": 123,
+        "end": 206,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 1/10 of region_shift treatment"
+      },
+      {
+        "index": 2,
+        "start": 206,
+        "end": 309,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 2/10 of region_shift treatment"
+      },
+      {
+        "index": 3,
+        "start": 309,
+        "end": 420,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 3/10 of region_shift treatment"
+      },
+      {
+        "index": 4,
+        "start": 420,
+        "end": 504,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 4/10 of region_shift treatment"
+      },
+      {
+        "index": 5,
+        "start": 504,
+        "end": 614,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 5/10 of region_shift treatment"
+      },
+      {
+        "index": 6,
+        "start": 614,
+        "end": 717,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 6/10 of region_shift treatment"
+      },
+      {
+        "index": 7,
+        "start": 717,
+        "end": 786,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 7/10 of region_shift treatment"
+      },
+      {
+        "index": 8,
+        "start": 786,
+        "end": 877,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 8/10 of region_shift treatment"
+      },
+      {
+        "index": 9,
+        "start": 877,
+        "end": 990,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 9/10 of region_shift treatment"
+      },
+      {
+        "index": 10,
+        "start": 990,
+        "end": 1100,
+        "kind": "b100_region_shift_10x100",
+        "description": "change 10/10 of region_shift treatment"
+      }
+    ]
+  }
+}

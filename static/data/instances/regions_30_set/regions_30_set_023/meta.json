@@ -1,0 +1,333 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      8,
+      12
+    ],
+    [
+      2
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      4
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      8
+    ],
+    [
+      3
+    ],
+    [
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      12,
+      18
+    ],
+    [
+      0,
+      4,
+      7,
+      16
+    ],
+    [
+      0,
+      11,
+      16
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      11
+    ],
+    [
+      9,
+      19
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      0,
+      15
+    ],
+    [
+      7
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      4,
+      5,
+      14,
+      16,
+      17,
+      19
+    ],
+    [
+      0
+    ],
+    [
+      3,
+      6,
+      10,
+      12
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      17
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "regions_30_set_023",
+  "timestamp": "2026-06-05T14:33:43.696707",
+  "seed": 23,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Aurora",
+      "lat": 39.729431899999994,
+      "lon": -104.8319195,
+      "population": 345803
+    },
+    {
+      "name": "Glendale",
+      "lat": 33.538652299999995,
+      "lon": -112.1859866,
+      "population": 234632
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028,
+      "population": 2195914
+    },
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    },
+    {
+      "name": "New Orleans",
+      "lat": 29.9510658,
+      "lon": -90.0715323,
+      "population": 378715
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "Detroit",
+      "lat": 42.331427000000005,
+      "lon": -83.0457538,
+      "population": 688701
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382082,
+      "lon": -121.88632859999998,
+      "population": 998537
+    },
+    {
+      "name": "Birmingham",
+      "lat": 33.5206608,
+      "lon": -86.80249,
+      "population": 212113
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 34.1083449,
+      "lon": -117.2897652,
+      "population": 213708
+    },
+    {
+      "name": "Durham",
+      "lat": 35.99403289999999,
+      "lon": -78.898619,
+      "population": 245475
+    },
+    {
+      "name": "Hialeah",
+      "lat": 25.8575963,
+      "lon": -80.2781057,
+      "population": 233394
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276,
+      "population": 610613
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.9525839,
+      "lon": -75.1652215,
+      "population": 1553165
+    },
+    {
+      "name": "North Las Vegas",
+      "lat": 36.1988592,
+      "lon": -115.1175013,
+      "population": 226877
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4483771,
+      "lon": -112.0740373,
+      "population": 1513367
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Portland",
+      "lat": 45.523062200000005,
+      "lon": -122.6764816,
+      "population": 609456
+    },
+    {
+      "name": "Cleveland",
+      "lat": 41.49932,
+      "lon": -81.6943605,
+      "population": 390113
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 39.768403,
+      "lon": -86.158068,
+      "population": 843393
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Louisville",
+      "lat": 38.344845455493704,
+      "lon": -81.83699402129426
+    },
+    {
+      "name": "Glendale",
+      "lat": 34.16839518420459,
+      "lon": -114.13386145868382
+    },
+    {
+      "name": "Houston",
+      "lat": 31.414856808465203,
+      "lon": -95.61719853055872
+    },
+    {
+      "name": "Portland",
+      "lat": 42.50862675794887,
+      "lon": -122.22802414510267
+    }
+  ]
+}

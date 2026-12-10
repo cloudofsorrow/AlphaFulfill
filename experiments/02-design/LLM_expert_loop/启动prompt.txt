@@ -1,0 +1,1 @@
+现授权你按当前目录 AGENTS.md、RUNBOOK.md 和 plan.json 启动并完成本次实验。

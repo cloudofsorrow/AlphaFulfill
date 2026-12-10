@@ -1,0 +1,331 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      14,
+      16
+    ],
+    [
+      2
+    ],
+    [
+      1
+    ],
+    [
+      3
+    ],
+    [
+      1,
+      12,
+      14,
+      17,
+      18
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0
+    ],
+    [
+      4
+    ],
+    [
+      9
+    ],
+    [
+      7
+    ],
+    [
+      12
+    ],
+    [
+      12,
+      13,
+      16
+    ],
+    [
+      10,
+      16,
+      18,
+      19
+    ],
+    [
+      6
+    ],
+    [
+      2,
+      4,
+      10,
+      16,
+      19
+    ],
+    [
+      11
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      15
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      17
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      18
+    ],
+    [
+      2,
+      8,
+      12,
+      18
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      7,
+      13,
+      14
+    ],
+    [
+      7,
+      18
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "regions_30_set_059",
+  "timestamp": "2026-06-05T14:33:44.006169",
+  "seed": 59,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736,
+      "population": 599164
+    },
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068,
+      "population": 214237
+    },
+    {
+      "name": "Albuquerque",
+      "lat": 35.0853336,
+      "lon": -106.6055534,
+      "population": 556495
+    },
+    {
+      "name": "Cleveland",
+      "lat": 41.49932,
+      "lon": -81.6943605,
+      "population": 390113
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9071923,
+      "lon": -77.03687070000001,
+      "population": 646449
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7554883,
+      "lon": -97.3307658,
+      "population": 792727
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "El Paso",
+      "lat": 31.7775757,
+      "lon": -106.4424559,
+      "population": 674433
+    },
+    {
+      "name": "Tampa",
+      "lat": 27.950575,
+      "lon": -82.4571776,
+      "population": 352957
+    },
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Gilbert",
+      "lat": 33.3528264,
+      "lon": -111.789027,
+      "population": 229972
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    },
+    {
+      "name": "Austin",
+      "lat": 30.267153000000004,
+      "lon": -97.7430608,
+      "population": 885400
+    },
+    {
+      "name": "Corpus Christi",
+      "lat": 27.800582799999997,
+      "lon": -97.396381,
+      "population": 316381
+    },
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 30.3321838,
+      "lon": -81.655651,
+      "population": 842583
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Hialeah",
+      "lat": 25.8575963,
+      "lon": -80.2781057,
+      "population": 233394
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276,
+      "population": 610613
+    },
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801,
+      "population": 653450
+    },
+    {
+      "name": "Sacramento",
+      "lat": 38.5815719,
+      "lon": -121.4943996,
+      "population": 479686
+    },
+    {
+      "name": "Birmingham",
+      "lat": 33.5206608,
+      "lon": -86.80249,
+      "population": 212113
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "Richmond",
+      "lat": 37.5407246,
+      "lon": -77.4360481,
+      "population": 214114
+    },
+    {
+      "name": "San Francisco",
+      "lat": 37.7749295,
+      "lon": -122.4194155,
+      "population": 837442
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522342,
+      "lon": -118.24368490000002,
+      "population": 3884307
+    },
+    {
+      "name": "Raleigh",
+      "lat": 35.7795897,
+      "lon": -78.6381787,
+      "population": 431746
+    },
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Los Angeles",
+      "lat": 35.32342215921867,
+      "lon": -118.63329911767377
+    },
+    {
+      "name": "Nashville",
+      "lat": 38.88221110716391,
+      "lon": -87.74743352072217
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.73053134632167,
+      "lon": -99.83719997077132
+    },
+    {
+      "name": "Charlotte",
+      "lat": 34.22870989159307,
+      "lon": -79.39110064592123
+    }
+  ]
+}

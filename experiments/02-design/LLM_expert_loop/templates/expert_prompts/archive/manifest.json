@@ -1,0 +1,14 @@
+[
+  {
+    "version": "v1-basic",
+    "source": "sessions/deepseek-astra-formal-001-r005/AGENTS.md",
+    "snapshot": "v1-basic-AGENTS.md",
+    "sha256": "9b8e4db20ca9cb2f90f259ac6827b063d5e973f8822e3ad4ef166ce2581f1b25"
+  },
+  {
+    "version": "v2-om-deep",
+    "source": "sessions/deepseek-astra-formal-001-r005-cost-002/AGENTS.md",
+    "snapshot": "v2-om-deep-AGENTS.md",
+    "sha256": "995c2d0d67ff6926bba308cadbcfb1a9abe729b00feaab0198ac9bbea1e9a6ea"
+  }
+]

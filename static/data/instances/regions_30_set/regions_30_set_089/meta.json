@@ -1,0 +1,329 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4,
+      15
+    ],
+    [
+      14
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      19
+    ],
+    [
+      6,
+      7,
+      8,
+      16
+    ],
+    [
+      6
+    ],
+    [
+      11
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      12
+    ],
+    [
+      7
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      7,
+      17
+    ],
+    [
+      15
+    ],
+    [
+      8
+    ],
+    [
+      1
+    ],
+    [
+      1,
+      2,
+      12,
+      19
+    ],
+    [
+      1,
+      5,
+      6
+    ],
+    [
+      10
+    ],
+    [
+      3
+    ],
+    [
+      3,
+      5,
+      13
+    ],
+    [
+      12,
+      14,
+      17
+    ],
+    [
+      2
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      0,
+      1,
+      18
+    ],
+    [
+      0,
+      1,
+      19
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "regions_30_set_089",
+  "timestamp": "2026-06-05T14:33:44.262479",
+  "seed": 89,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Greensboro",
+      "lat": 36.0726354,
+      "lon": -79.79197540000001,
+      "population": 279639
+    },
+    {
+      "name": "Denver",
+      "lat": 39.7392358,
+      "lon": -104.990251,
+      "population": 649495
+    },
+    {
+      "name": "Reno",
+      "lat": 39.5296329,
+      "lon": -119.8138027,
+      "population": 233294
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4483771,
+      "lon": -112.0740373,
+      "population": 1513367
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Richmond",
+      "lat": 37.5407246,
+      "lon": -77.4360481,
+      "population": 214114
+    },
+    {
+      "name": "Cleveland",
+      "lat": 41.49932,
+      "lon": -81.6943605,
+      "population": 390113
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Garland",
+      "lat": 32.912624,
+      "lon": -96.6388833,
+      "population": 234566
+    },
+    {
+      "name": "Bakersfield",
+      "lat": 35.3732921,
+      "lon": -119.0187125,
+      "population": 363630
+    },
+    {
+      "name": "Omaha",
+      "lat": 41.25236339999999,
+      "lon": -95.9979883,
+      "population": 434353
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "Laredo",
+      "lat": 27.530567100000003,
+      "lon": -99.4803241,
+      "population": 248142
+    },
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Detroit",
+      "lat": 42.331427000000005,
+      "lon": -83.0457538,
+      "population": 688701
+    },
+    {
+      "name": "Durham",
+      "lat": 35.99403289999999,
+      "lon": -78.898619,
+      "population": 245475
+    },
+    {
+      "name": "Fort Wayne",
+      "lat": 41.079273,
+      "lon": -85.13935129999999,
+      "population": 256496
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    },
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Columbus",
+      "lat": 38.759668632444736,
+      "lon": -81.46061188630668
+    },
+    {
+      "name": "Henderson",
+      "lat": 34.31845156219651,
+      "lon": -114.76516161742047
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.608299378255055,
+      "lon": -98.39307489701517
+    },
+    {
+      "name": "Wichita",
+      "lat": 38.90290635486719,
+      "lon": -99.39939943964339
+    }
+  ]
+}

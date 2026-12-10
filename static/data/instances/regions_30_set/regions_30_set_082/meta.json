@@ -1,0 +1,334 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      3,
+      9,
+      12,
+      13,
+      14,
+      17,
+      18
+    ],
+    [
+      2,
+      4,
+      9,
+      10,
+      18
+    ],
+    [
+      4
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      5
+    ],
+    [
+      12
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      3
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      11
+    ],
+    [
+      13
+    ],
+    [
+      14,
+      17
+    ],
+    [
+      0,
+      3,
+      5
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      0
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      1,
+      3,
+      7,
+      9
+    ],
+    [
+      9
+    ],
+    [
+      7,
+      11,
+      15
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "regions_30_set_082",
+  "timestamp": "2026-06-05T14:33:44.202767",
+  "seed": 82,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.7468422,
+      "lon": -119.7725868,
+      "population": 509924
+    },
+    {
+      "name": "Corpus Christi",
+      "lat": 27.800582799999997,
+      "lon": -97.396381,
+      "population": 316381
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Portland",
+      "lat": 45.523062200000005,
+      "lon": -122.6764816,
+      "population": 609456
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    },
+    {
+      "name": "Omaha",
+      "lat": 41.25236339999999,
+      "lon": -95.9979883,
+      "population": 434353
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 30.3321838,
+      "lon": -81.655651,
+      "population": 842583
+    },
+    {
+      "name": "Long Beach",
+      "lat": 33.770050399999995,
+      "lon": -118.1937395,
+      "population": 469428
+    },
+    {
+      "name": "Boston",
+      "lat": 42.3600825,
+      "lon": -71.0588801,
+      "population": 645966
+    },
+    {
+      "name": "Arlington",
+      "lat": 32.735687,
+      "lon": -97.1080656,
+      "population": 379577
+    },
+    {
+      "name": "Durham",
+      "lat": 35.99403289999999,
+      "lon": -78.898619,
+      "population": 245475
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    },
+    {
+      "name": "Garland",
+      "lat": 32.912624,
+      "lon": -96.6388833,
+      "population": 234566
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "El Paso",
+      "lat": 31.7775757,
+      "lon": -106.4424559,
+      "population": 674433
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Cleveland",
+      "lat": 41.49932,
+      "lon": -81.6943605,
+      "population": 390113
+    },
+    {
+      "name": "San Francisco",
+      "lat": 37.7749295,
+      "lon": -122.4194155,
+      "population": 837442
+    },
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    },
+    {
+      "name": "Gilbert",
+      "lat": 33.3528264,
+      "lon": -111.789027,
+      "population": 229972
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Chicago",
+      "lat": 42.06231032084238,
+      "lon": -89.15090897359337
+    },
+    {
+      "name": "Durham",
+      "lat": 35.939835743098065,
+      "lon": -78.86148468728514
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.61419840771176,
+      "lon": -118.3642080307725
+    },
+    {
+      "name": "Arlington",
+      "lat": 32.19084006021717,
+      "lon": -99.9769287456445
+    }
+  ]
+}

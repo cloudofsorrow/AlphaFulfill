@@ -1,0 +1,201 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      8
+    ],
+    [
+      7,
+      8,
+      17
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      17
+    ],
+    [
+      14
+    ],
+    [
+      6
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      4
+    ],
+    [
+      0
+    ],
+    [
+      9
+    ],
+    [
+      14,
+      17,
+      19
+    ],
+    [
+      0,
+      18
+    ],
+    [
+      7
+    ],
+    [
+      1,
+      19
+    ],
+    [
+      11
+    ],
+    [
+      12
+    ],
+    [
+      2,
+      11,
+      17
+    ],
+    [
+      3
+    ],
+    [
+      10
+    ],
+    [
+      13
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      0,
+      5,
+      10
+    ],
+    [
+      2
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      8,
+      10,
+      12
+    ],
+    [
+      1
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "basic_036",
+  "timestamp": "2026-06-05T14:25:08.078774",
+  "seed": 36,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    },
+    {
+      "name": "Raleigh",
+      "lat": 35.7795897,
+      "lon": -78.6381787,
+      "population": 431746
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "Portland",
+      "lat": 45.523062200000005,
+      "lon": -122.6764816,
+      "population": 609456
+    },
+    {
+      "name": "St. Petersburg",
+      "lat": 27.773056,
+      "lon": -82.64,
+      "population": 249688
+    },
+    {
+      "name": "Corpus Christi",
+      "lat": 27.800582799999997,
+      "lon": -97.396381,
+      "population": 316381
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Tampa",
+      "lat": 27.950575,
+      "lon": -82.4571776,
+      "population": 352957
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Portland",
+      "lat": 42.60548574431951,
+      "lon": -120.30921606397139
+    },
+    {
+      "name": "Chicago",
+      "lat": 40.9447505421034,
+      "lon": -87.05090619480717
+    },
+    {
+      "name": "Orlando",
+      "lat": 30.653152331131338,
+      "lon": -81.00076824085367
+    },
+    {
+      "name": "Corpus Christi",
+      "lat": 27.800582799999997,
+      "lon": -97.396381
+    }
+  ]
+}

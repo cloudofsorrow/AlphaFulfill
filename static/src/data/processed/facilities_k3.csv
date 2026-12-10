@@ -1,0 +1,4 @@
+facility_id,lat,lon,served_cities,served_population,nearest_city,nearest_state
+0,38.91077162970655,-79.36842210658918,39,27806426,Pittsburgh,Pennsylvania
+1,35.740220611318676,-117.69893358435976,31,17779511,Bakersfield,California
+2,33.90330583531495,-97.56850712706643,29,15968448,Plano,Texas

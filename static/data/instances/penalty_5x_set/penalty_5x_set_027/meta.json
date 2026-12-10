@@ -1,0 +1,227 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4,
+      6
+    ],
+    [
+      2
+    ],
+    [
+      0,
+      3,
+      14,
+      18
+    ],
+    [
+      4,
+      5,
+      7,
+      12
+    ],
+    [
+      2,
+      5,
+      7,
+      18
+    ],
+    [
+      4,
+      9,
+      18
+    ],
+    [
+      0,
+      15,
+      17
+    ],
+    [
+      3,
+      14
+    ],
+    [
+      4,
+      18,
+      19
+    ],
+    [
+      8
+    ],
+    [
+      0,
+      4,
+      18
+    ],
+    [
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      11
+    ],
+    [
+      6,
+      8,
+      11,
+      15,
+      17,
+      19
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      12
+    ],
+    [
+      1,
+      19
+    ],
+    [
+      6,
+      7,
+      12,
+      14
+    ],
+    [
+      2,
+      5,
+      6,
+      12,
+      13,
+      17
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      1
+    ],
+    [
+      9,
+      11,
+      19
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      13,
+      15
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "penalty_5x_set_027",
+  "timestamp": "2026-06-05T14:33:42.700131",
+  "seed": 27,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Miami",
+      "lat": 25.7616798,
+      "lon": -80.1917902,
+      "population": 417650
+    },
+    {
+      "name": "New Orleans",
+      "lat": 29.9510658,
+      "lon": -90.0715323,
+      "population": 378715
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "Glendale",
+      "lat": 33.538652299999995,
+      "lon": -112.1859866,
+      "population": 234632
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9071923,
+      "lon": -77.03687070000001,
+      "population": 646449
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Colorado Springs",
+      "lat": 36.99192891509374,
+      "lon": -107.38315755621585
+    },
+    {
+      "name": "Washington",
+      "lat": 38.30703656383702,
+      "lon": -80.49803406703425
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.21063054993226,
+      "lon": -120.01210135171965
+    },
+    {
+      "name": "Miami",
+      "lat": 27.753961378158255,
+      "lon": -84.89014651827303
+    }
+  ]
+}

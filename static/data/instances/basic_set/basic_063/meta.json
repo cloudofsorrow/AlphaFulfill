@@ -1,0 +1,211 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      17,
+      19
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      3
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      13
+    ],
+    [
+      12
+    ],
+    [
+      10
+    ],
+    [
+      6,
+      7,
+      13
+    ],
+    [
+      17
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      0,
+      3,
+      7,
+      9,
+      11,
+      15
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      5
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      8,
+      15
+    ],
+    [
+      0,
+      3,
+      5,
+      14,
+      15,
+      16
+    ],
+    [
+      11
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      16
+    ],
+    [
+      1,
+      2,
+      18
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      14,
+      19
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      14,
+      18
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "basic_063",
+  "timestamp": "2026-06-05T14:25:08.313698",
+  "seed": 63,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Toledo",
+      "lat": 41.6639383,
+      "lon": -83.555212,
+      "population": 282313
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    },
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "El Paso",
+      "lat": 31.7775757,
+      "lon": -106.4424559,
+      "population": 674433
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "Bakersfield",
+      "lat": 35.3732921,
+      "lon": -119.0187125,
+      "population": 363630
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Chicago",
+      "lat": 41.86606058113677,
+      "lon": -87.61073276913612
+    },
+    {
+      "name": "Bakersfield",
+      "lat": 34.24203881001434,
+      "lon": -118.21803992015765
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998
+    },
+    {
+      "name": "El Paso",
+      "lat": 33.93126305537411,
+      "lon": -103.12471263898802
+    }
+  ]
+}

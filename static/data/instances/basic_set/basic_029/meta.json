@@ -1,0 +1,215 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      11
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      18
+    ],
+    [
+      0
+    ],
+    [
+      12
+    ],
+    [
+      2,
+      11,
+      16
+    ],
+    [
+      7,
+      16
+    ],
+    [
+      8,
+      9,
+      13
+    ],
+    [
+      6,
+      14,
+      16,
+      18
+    ],
+    [
+      5,
+      13,
+      18
+    ],
+    [
+      19
+    ],
+    [
+      7,
+      19
+    ],
+    [
+      9
+    ],
+    [
+      0,
+      3,
+      8,
+      11,
+      19
+    ],
+    [
+      13
+    ],
+    [
+      10,
+      13,
+      15,
+      18
+    ],
+    [
+      16
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ],
+    [
+      0,
+      4,
+      14,
+      17,
+      19
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      18
+    ],
+    [
+      15
+    ],
+    [
+      4
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      11,
+      15,
+      18,
+      19
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "basic_029",
+  "timestamp": "2026-06-05T14:25:08.020414",
+  "seed": 29,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Fort Wayne",
+      "lat": 41.079273,
+      "lon": -85.13935129999999,
+      "population": 256496
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "Austin",
+      "lat": 30.267153000000004,
+      "lon": -97.7430608,
+      "population": 885400
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    },
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801,
+      "population": 653450
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 30.3321838,
+      "lon": -81.655651,
+      "population": 842583
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Dallas",
+      "lat": 31.739873523197126,
+      "lon": -97.18785268765102
+    },
+    {
+      "name": "Baltimore",
+      "lat": 38.74581364691673,
+      "lon": -75.90682351598441
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.82733691392368,
+      "lon": -116.41057049351915
+    },
+    {
+      "name": "Memphis",
+      "lat": 33.70130526713019,
+      "lon": -85.29506358178541
+    }
+  ]
+}

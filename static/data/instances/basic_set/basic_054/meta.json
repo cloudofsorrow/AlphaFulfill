@@ -1,0 +1,211 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      6
+    ],
+    [
+      10
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      0,
+      9,
+      15,
+      16
+    ],
+    [
+      2
+    ],
+    [
+      5,
+      7,
+      10
+    ],
+    [
+      18
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      16
+    ],
+    [
+      7
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      0,
+      1,
+      4,
+      6,
+      9
+    ],
+    [
+      12
+    ],
+    [
+      19
+    ],
+    [
+      9,
+      19
+    ],
+    [
+      4
+    ],
+    [
+      10,
+      11,
+      13
+    ],
+    [
+      3,
+      5,
+      13
+    ],
+    [
+      9
+    ],
+    [
+      9,
+      14,
+      18
+    ],
+    [
+      0
+    ],
+    [
+      5,
+      8,
+      10
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      11,
+      14,
+      17
+    ],
+    [
+      5,
+      18
+    ]
+  ],
+  "lam0": 0.1000000000000002,
+  "name": "basic_054",
+  "timestamp": "2026-06-05T14:25:08.239460",
+  "seed": 54,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "North Las Vegas",
+      "lat": 36.1988592,
+      "lon": -115.1175013,
+      "population": 226877
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    },
+    {
+      "name": "Sacramento",
+      "lat": 38.5815719,
+      "lon": -121.4943996,
+      "population": 479686
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9071923,
+      "lon": -77.03687070000001,
+      "population": 646449
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Wichita",
+      "lat": 37.72707137837715,
+      "lon": -95.8799858221861
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 37.057987782191226,
+      "lon": -117.46274106474519
+    },
+    {
+      "name": "Washington",
+      "lat": 38.987825768414645,
+      "lon": -77.03833650366272
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302
+    }
+  ]
+}

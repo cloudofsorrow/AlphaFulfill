@@ -1,0 +1,213 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      10,
+      12
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      10,
+      12,
+      15
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      2,
+      19
+    ],
+    [
+      14
+    ],
+    [
+      2,
+      9,
+      13,
+      14
+    ],
+    [
+      1
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      5,
+      12,
+      19
+    ],
+    [
+      13
+    ],
+    [
+      1,
+      9,
+      10
+    ],
+    [
+      6,
+      8,
+      10,
+      12
+    ],
+    [
+      1,
+      8,
+      10
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      4
+    ],
+    [
+      16
+    ],
+    [
+      2
+    ],
+    [
+      8
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      0,
+      3,
+      4,
+      17
+    ],
+    [
+      12
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      10
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_069",
+  "timestamp": "2026-06-05T14:33:43.043555",
+  "seed": 69,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "Albuquerque",
+      "lat": 35.0853336,
+      "lon": -106.6055534,
+      "population": 556495
+    },
+    {
+      "name": "San Francisco",
+      "lat": 37.7749295,
+      "lon": -122.4194155,
+      "population": 837442
+    },
+    {
+      "name": "Winston-Salem",
+      "lat": 36.0998596,
+      "lon": -80.24421600000001,
+      "population": 236441
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.7468422,
+      "lon": -119.7725868,
+      "population": 509924
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276,
+      "population": 610613
+    },
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    },
+    {
+      "name": "Toledo",
+      "lat": 41.6639383,
+      "lon": -83.555212,
+      "population": 282313
+    },
+    {
+      "name": "Richmond",
+      "lat": 37.5407246,
+      "lon": -77.4360481,
+      "population": 214114
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Fresno",
+      "lat": 36.62616891737398,
+      "lon": -120.72402164581291
+    },
+    {
+      "name": "Dallas",
+      "lat": 33.656129892539,
+      "lon": -97.03212241801948
+    },
+    {
+      "name": "Richmond",
+      "lat": 38.210447880146745,
+      "lon": -79.64341356622174
+    },
+    {
+      "name": "Albuquerque",
+      "lat": 35.0853336,
+      "lon": -106.6055534
+    }
+  ]
+}

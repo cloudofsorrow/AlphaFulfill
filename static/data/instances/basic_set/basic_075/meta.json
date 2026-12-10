@@ -1,0 +1,212 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      5,
+      13,
+      14,
+      18
+    ],
+    [
+      17
+    ],
+    [
+      3
+    ],
+    [
+      16
+    ],
+    [
+      13
+    ],
+    [
+      0,
+      1,
+      8,
+      13,
+      14,
+      16
+    ],
+    [
+      2,
+      3,
+      6,
+      8,
+      13,
+      18
+    ],
+    [
+      18
+    ],
+    [
+      1
+    ],
+    [
+      6
+    ],
+    [
+      8,
+      9,
+      14
+    ],
+    [
+      4,
+      9,
+      11
+    ],
+    [
+      10
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      5
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      15
+    ],
+    [
+      6,
+      15
+    ],
+    [
+      13,
+      14,
+      19
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      12
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      1,
+      11
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "basic_075",
+  "timestamp": "2026-06-05T14:25:08.410906",
+  "seed": 75,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Minneapolis",
+      "lat": 44.977753,
+      "lon": -93.2650108,
+      "population": 400070
+    },
+    {
+      "name": "St. Louis",
+      "lat": 38.6270025,
+      "lon": -90.1994042,
+      "population": 318416
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9071923,
+      "lon": -77.03687070000001,
+      "population": 646449
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Aurora",
+      "lat": 39.729431899999994,
+      "lon": -104.8319195,
+      "population": 345803
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    }
+  ],
+  "facilities": [
+    {
+      "name": "San Diego",
+      "lat": 33.377011430664645,
+      "lon": -116.02124494987503
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9071923,
+      "lon": -77.03687070000001
+    },
+    {
+      "name": "Kansas City",
+      "lat": 40.67933827532443,
+      "lon": -95.64023632023371
+    }
+  ]
+}

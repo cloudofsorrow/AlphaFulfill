@@ -1,0 +1,43 @@
+# Instance: `amil_iid_n2_s0001`
+
+**Generated**: 2026-09-07T21:29:31.653808
+**Seed**: 1
+
+## Dimensions
+
+| Parameter | Value |
+|-----------|-------|
+| Items (|I|) | 20 |
+| Regions (|J|) | 10 |
+| Facilities (|K|) | 6 (incl. fictitious) |
+| Order types (|Q|) | 10 |
+| Horizon T | 1000 |
+| Base T | 1000 |
+| Theta | 1 |
+
+## Generation Strategies
+
+| Strategy | Value |
+|----------|-------|
+| City selection | top |
+| Order size | dirichlet |
+| Lambda | dirichlet |
+| Inventory | binomial |
+| Arrival rate | 1.0 |
+| p_stock | 0.75 |
+| CSL | 0.5 |
+| Max order size | 2 |
+
+## Cities Used
+
+New York, Los Angeles, Chicago, Miami, Dallas, Houston, Philadelphia, Atlanta, Washington, Boston
+
+## Facilities
+
+OAK4, IND1, AVP3, CAE1, DFW7
+
+## Files
+
+- `arrays.npz` — serialized numpy arrays (lam, S, c, b, d, region_pop)
+- `meta.json` — full metadata including order_types and provenance
+- `README.md` — this file

@@ -1,0 +1,27 @@
+{
+  "grid": "E1, instance seeds 41001..41005 x 10 arrival seeds",
+  "checkpoints": {
+    "ppo_g12": "/Users/crimson/Desktop/Working/Online-Fulfillment/static/data/models/ppo_fc/dbg_g12_lrdecay/checkpoint_best.pt",
+    "hdpo_h3": "/Users/crimson/Desktop/Working/Online-Fulfillment/static/data/models/hdpo_fc/run_h3/checkpoint_best.pt"
+  },
+  "summary": {
+    "ppo_g12": {
+      "n_runs": 50,
+      "cost": 118129.92931076264,
+      "regret_vs_dlp": 1.1027473842519198,
+      "dispatch_ms_per_order": 0.08149957080606432,
+      "split_order_rate_any": 0.47348552907899555,
+      "real_fc_per_order": 1.5381134560387997,
+      "fictitious_unit_rate": 0.0017662653101714438
+    },
+    "hdpo_h3": {
+      "n_runs": 50,
+      "cost": 117030.7808505978,
+      "regret_vs_dlp": 1.0916955696821053,
+      "dispatch_ms_per_order": 0.482298828851746,
+      "split_order_rate_any": 0.4353744360018695,
+      "real_fc_per_order": 1.5026556900331849,
+      "fictitious_unit_rate": 0.0017662653101714438
+    }
+  }
+}

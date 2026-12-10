@@ -1,0 +1,211 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4,
+      13,
+      16
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      2,
+      18
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      0,
+      19
+    ],
+    [
+      6
+    ],
+    [
+      4,
+      9,
+      10,
+      15,
+      19
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      11
+    ],
+    [
+      5,
+      17
+    ],
+    [
+      12
+    ],
+    [
+      5,
+      6,
+      19
+    ],
+    [
+      0
+    ],
+    [
+      16
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      14,
+      19
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      14
+    ],
+    [
+      1,
+      19
+    ],
+    [
+      0,
+      15,
+      18
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      10
+    ],
+    [
+      14,
+      18
+    ],
+    [
+      15,
+      19
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "penalty_5x_set_055",
+  "timestamp": "2026-06-05T14:33:42.925985",
+  "seed": 55,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Portland",
+      "lat": 45.523062200000005,
+      "lon": -122.6764816,
+      "population": 609456
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 34.1083449,
+      "lon": -117.2897652,
+      "population": 213708
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "Glendale",
+      "lat": 33.538652299999995,
+      "lon": -112.1859866,
+      "population": 234632
+    },
+    {
+      "name": "Sacramento",
+      "lat": 38.5815719,
+      "lon": -121.4943996,
+      "population": 479686
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    },
+    {
+      "name": "Detroit",
+      "lat": 42.331427000000005,
+      "lon": -83.0457538,
+      "population": 688701
+    },
+    {
+      "name": "Norfolk",
+      "lat": 36.8507689,
+      "lon": -76.28587259999999,
+      "population": 246139
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Sacramento",
+      "lat": 41.62413338471338,
+      "lon": -122.12722813000508
+    },
+    {
+      "name": "Norfolk",
+      "lat": 39.580075923703646,
+      "lon": -79.55153714979711
+    },
+    {
+      "name": "Glendale",
+      "lat": 33.63015731107979,
+      "lon": -113.6266300278744
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945
+    }
+  ]
+}

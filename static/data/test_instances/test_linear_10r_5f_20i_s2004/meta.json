@@ -1,0 +1,211 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      5,
+      9
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      2
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      14
+    ],
+    [
+      12
+    ],
+    [
+      2,
+      5,
+      10
+    ],
+    [
+      7,
+      9,
+      13,
+      18
+    ],
+    [
+      2,
+      14
+    ],
+    [
+      7
+    ],
+    [
+      16
+    ],
+    [
+      6
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      2,
+      8,
+      13,
+      16
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      5,
+      17
+    ],
+    [
+      15
+    ],
+    [
+      8
+    ],
+    [
+      1
+    ],
+    [
+      11
+    ],
+    [
+      3,
+      4,
+      7,
+      9,
+      13,
+      18
+    ],
+    [
+      1,
+      15,
+      17
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      13
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "test_linear_10r_5f_20i_s2004",
+  "timestamp": "2026-06-14T22:10:52.257145",
+  "seed": 2004,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "top",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "population": 8400000
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.9526,
+      "lon": -75.1652,
+      "population": 1600000
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2271,
+      "lon": -80.8431,
+      "population": 870000
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2271,
+      "lon": -80.8431,
+      "population": 870000
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "population": 700000
+    },
+    {
+      "name": "Boston",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "population": 675000
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2904,
+      "lon": -76.6122,
+      "population": 590000
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.749,
+      "lon": -84.388,
+      "population": 500000
+    },
+    {
+      "name": "Raleigh",
+      "lat": 35.7796,
+      "lon": -78.6382,
+      "population": 470000
+    },
+    {
+      "name": "Richmond",
+      "lat": 37.5407,
+      "lon": -77.436,
+      "population": 230000
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Charlotte",
+      "lat": 35.05020885608856,
+      "lon": -81.1147409594096
+    },
+    {
+      "name": "New York",
+      "lat": 40.591168,
+      "lon": -74.191472
+    },
+    {
+      "name": "Washington",
+      "lat": 38.84916907894737,
+      "lon": -76.93243947368421
+    },
+    {
+      "name": "Boston",
+      "lat": 42.3601,
+      "lon": -71.0589
+    }
+  ]
+}

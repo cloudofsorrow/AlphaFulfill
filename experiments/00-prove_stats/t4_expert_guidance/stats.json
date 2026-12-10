@@ -1,0 +1,1277 @@
+{
+  "run_dir": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify",
+  "scope": {
+    "completed_generation": 19,
+    "improvement_tolerance": 1e-06,
+    "contrast": "direct human-tag mutations versus ordinary mutations; consistency-only excluded",
+    "p_unit": "completed P mutation calls; extraction failures count as unsuccessful",
+    "r_unit": "direct D-only mutation calls; extraction failures count as unsuccessful",
+    "q_unit": "P blocks with a completed adaptation and learnability verdict",
+    "success_p_r": "finite evaluated cost strictly below the reference parent cost",
+    "success_q_s": "stored learnable verdict using the recorded fixed-block threshold",
+    "s_definition": "same as q: fixed-target direction hit rate",
+    "q_thresholds": [
+      0.009000000000000001
+    ]
+  },
+  "success_rates": {
+    "p": {
+      "E": {
+        "numerator": 18,
+        "denominator": 92,
+        "probability": 0.1956521739130435
+      },
+      "not_E": {
+        "numerator": 5,
+        "denominator": 47,
+        "probability": 0.10638297872340426
+      },
+      "difference": 0.08926919518963923
+    },
+    "r": {
+      "E": {
+        "numerator": 11,
+        "denominator": 96,
+        "probability": 0.11458333333333333
+      },
+      "not_E": {
+        "numerator": 9,
+        "denominator": 42,
+        "probability": 0.21428571428571427
+      },
+      "difference": -0.09970238095238095
+    },
+    "q": {
+      "E": {
+        "numerator": 79,
+        "denominator": 91,
+        "probability": 0.8681318681318682
+      },
+      "not_E": {
+        "numerator": 32,
+        "denominator": 46,
+        "probability": 0.6956521739130435
+      },
+      "difference": 0.1724796942188247
+    }
+  },
+  "direction_hit_rate": {
+    "definition": "s=q",
+    "E": {
+      "numerator": 79,
+      "denominator": 91,
+      "probability": 0.8681318681318682
+    },
+    "not_E": {
+      "numerator": 32,
+      "denominator": 46,
+      "probability": 0.6956521739130435
+    },
+    "difference": 0.1724796942188247
+  },
+  "sampling": {
+    "presolve": {
+      "mu_E": {
+        "numerator": 92,
+        "denominator": 152,
+        "probability": 0.6052631578947368,
+        "ordinary_n": 47,
+        "consistency_only_n": 13
+      },
+      "mu_0": null,
+      "delta_mu": null
+    },
+    "dispatch": {
+      "mu_E": {
+        "numerator": 96,
+        "denominator": 153,
+        "probability": 0.6274509803921569,
+        "ordinary_n": 42,
+        "consistency_only_n": 15
+      },
+      "mu_0": null,
+      "delta_mu": null
+    },
+    "reason_mu_0_unavailable": "The run does not preserve complete per-generation parent snapshots and counterfactual tournament-selection probabilities.",
+    "mu_E_denominator": "all completed direct calls, including consistency-only calls"
+  },
+  "integrity": {
+    "generation_stats_n": 20,
+    "individual_records_n": 731,
+    "presolve_history_blocks_n": 157,
+    "p_records_n": 152,
+    "d_records_n": 153,
+    "q_records_n": 150,
+    "p_extraction_failures_n": 2,
+    "d_extraction_failures_n": 0,
+    "p_missing_outcomes_n": 0,
+    "d_missing_outcomes_n": 0,
+    "d_outcomes_recovered_from_log_n": 10,
+    "history_blocks_without_matching_individual": [
+      {
+        "generation": 5,
+        "presolve_digest": "8926a7741501dc6a"
+      },
+      {
+        "generation": 5,
+        "presolve_digest": "a1a6153a8697e30a"
+      },
+      {
+        "generation": 5,
+        "presolve_digest": "b8ac01f05950cdce"
+      },
+      {
+        "generation": 5,
+        "presolve_digest": "df4c5764280bae11"
+      }
+    ],
+    "pending_calls_after_completed_generation": [
+      {
+        "phase": "presolve_mutate",
+        "call_id": 941,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 942,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 943,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 944,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 945,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 946,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 947,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 948,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 949,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 950,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 951,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 952,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 953,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 954,
+        "generation": 20
+      },
+      {
+        "phase": "presolve_mutate",
+        "call_id": 956,
+        "generation": 20
+      }
+    ],
+    "warnings": []
+  },
+  "by_generation": [
+    {
+      "generation": 1,
+      "p": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 1,
+          "denominator": 4,
+          "probability": 0.25
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 3,
+          "denominator": 4,
+          "probability": 0.75
+        },
+        "difference": null
+      },
+      "q": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 2,
+          "denominator": 4,
+          "probability": 0.5
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 2,
+      "p": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 2,
+          "denominator": 4,
+          "probability": 0.5
+        },
+        "difference": null
+      },
+      "q": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 2,
+          "denominator": 4,
+          "probability": 0.5
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 3,
+      "p": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "difference": null
+      },
+      "q": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 4,
+          "denominator": 4,
+          "probability": 1.0
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 4,
+      "p": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 1,
+          "denominator": 4,
+          "probability": 0.25
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 2,
+          "denominator": 4,
+          "probability": 0.5
+        },
+        "difference": null
+      },
+      "q": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 2,
+          "denominator": 4,
+          "probability": 0.5
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 5,
+      "p": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "difference": null
+      },
+      "q": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 1,
+          "denominator": 4,
+          "probability": 0.25
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 6,
+      "p": {
+        "E": {
+          "numerator": 2,
+          "denominator": 2,
+          "probability": 1.0
+        },
+        "not_E": {
+          "numerator": 1,
+          "denominator": 3,
+          "probability": 0.3333333333333333
+        },
+        "difference": 0.6666666666666667
+      },
+      "r": {
+        "E": {
+          "numerator": 2,
+          "denominator": 3,
+          "probability": 0.6666666666666666
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 2,
+          "probability": 0.0
+        },
+        "difference": 0.6666666666666666
+      },
+      "q": {
+        "E": {
+          "numerator": 2,
+          "denominator": 2,
+          "probability": 1.0
+        },
+        "not_E": {
+          "numerator": 2,
+          "denominator": 3,
+          "probability": 0.6666666666666666
+        },
+        "difference": 0.33333333333333337
+      },
+      "mu_E_presolve": {
+        "numerator": 2,
+        "denominator": 5,
+        "probability": 0.4,
+        "ordinary_n": 3,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 3,
+        "denominator": 5,
+        "probability": 0.6,
+        "ordinary_n": 2,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 7,
+      "p": {
+        "E": {
+          "numerator": 1,
+          "denominator": 3,
+          "probability": 0.3333333333333333
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "difference": 0.3333333333333333
+      },
+      "r": {
+        "E": {
+          "numerator": 2,
+          "denominator": 4,
+          "probability": 0.5
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 3,
+          "probability": 0.0
+        },
+        "difference": 0.5
+      },
+      "q": {
+        "E": {
+          "numerator": 2,
+          "denominator": 3,
+          "probability": 0.6666666666666666
+        },
+        "not_E": {
+          "numerator": 3,
+          "denominator": 4,
+          "probability": 0.75
+        },
+        "difference": -0.08333333333333337
+      },
+      "mu_E_presolve": {
+        "numerator": 3,
+        "denominator": 7,
+        "probability": 0.42857142857142855,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 4,
+        "denominator": 7,
+        "probability": 0.5714285714285714,
+        "ordinary_n": 3,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 8,
+      "p": {
+        "E": {
+          "numerator": 3,
+          "denominator": 6,
+          "probability": 0.5
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 2,
+          "probability": 0.0
+        },
+        "difference": 0.5
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 7,
+          "probability": 0.0
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 1,
+          "probability": 0.0
+        },
+        "difference": 0.0
+      },
+      "q": {
+        "E": {
+          "numerator": 5,
+          "denominator": 6,
+          "probability": 0.8333333333333334
+        },
+        "not_E": {
+          "numerator": 2,
+          "denominator": 2,
+          "probability": 1.0
+        },
+        "difference": -0.16666666666666663
+      },
+      "mu_E_presolve": {
+        "numerator": 6,
+        "denominator": 8,
+        "probability": 0.75,
+        "ordinary_n": 2,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 7,
+        "denominator": 8,
+        "probability": 0.875,
+        "ordinary_n": 1,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 9,
+      "p": {
+        "E": {
+          "numerator": 2,
+          "denominator": 3,
+          "probability": 0.6666666666666666
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 1,
+          "probability": 0.0
+        },
+        "difference": 0.6666666666666666
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 3,
+          "probability": 0.0
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 2,
+          "probability": 0.0
+        },
+        "difference": 0.0
+      },
+      "q": {
+        "E": {
+          "numerator": 3,
+          "denominator": 3,
+          "probability": 1.0
+        },
+        "not_E": {
+          "numerator": 1,
+          "denominator": 1,
+          "probability": 1.0
+        },
+        "difference": 0.0
+      },
+      "mu_E_presolve": {
+        "numerator": 3,
+        "denominator": 4,
+        "probability": 0.75,
+        "ordinary_n": 1,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 3,
+        "denominator": 5,
+        "probability": 0.6,
+        "ordinary_n": 2,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 10,
+      "p": {
+        "E": {
+          "numerator": 2,
+          "denominator": 5,
+          "probability": 0.4
+        },
+        "not_E": {
+          "numerator": 1,
+          "denominator": 4,
+          "probability": 0.25
+        },
+        "difference": 0.15000000000000002
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 7,
+          "probability": 0.0
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 1,
+          "probability": 0.0
+        },
+        "difference": 0.0
+      },
+      "q": {
+        "E": {
+          "numerator": 5,
+          "denominator": 5,
+          "probability": 1.0
+        },
+        "not_E": {
+          "numerator": 3,
+          "denominator": 3,
+          "probability": 1.0
+        },
+        "difference": 0.0
+      },
+      "mu_E_presolve": {
+        "numerator": 5,
+        "denominator": 14,
+        "probability": 0.35714285714285715,
+        "ordinary_n": 4,
+        "consistency_only_n": 5
+      },
+      "mu_E_dispatch": {
+        "numerator": 7,
+        "denominator": 14,
+        "probability": 0.5,
+        "ordinary_n": 1,
+        "consistency_only_n": 6
+      }
+    },
+    {
+      "generation": 11,
+      "p": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "difference": null
+      },
+      "q": {
+        "E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "not_E": {
+          "numerator": 4,
+          "denominator": 4,
+          "probability": 1.0
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 0,
+        "denominator": 4,
+        "probability": 0.0,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 12,
+      "p": {
+        "E": {
+          "numerator": 1,
+          "denominator": 2,
+          "probability": 0.5
+        },
+        "not_E": {
+          "numerator": 1,
+          "denominator": 3,
+          "probability": 0.3333333333333333
+        },
+        "difference": 0.16666666666666669
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 1,
+          "probability": 0.0
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "difference": 0.0
+      },
+      "q": {
+        "E": {
+          "numerator": 1,
+          "denominator": 2,
+          "probability": 0.5
+        },
+        "not_E": {
+          "numerator": 3,
+          "denominator": 3,
+          "probability": 1.0
+        },
+        "difference": -0.5
+      },
+      "mu_E_presolve": {
+        "numerator": 2,
+        "denominator": 5,
+        "probability": 0.4,
+        "ordinary_n": 3,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 1,
+        "denominator": 5,
+        "probability": 0.2,
+        "ordinary_n": 4,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 13,
+      "p": {
+        "E": {
+          "numerator": 1,
+          "denominator": 6,
+          "probability": 0.16666666666666666
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 4,
+          "probability": 0.0
+        },
+        "not_E": {
+          "numerator": 2,
+          "denominator": 2,
+          "probability": 1.0
+        },
+        "difference": -1.0
+      },
+      "q": {
+        "E": {
+          "numerator": 6,
+          "denominator": 6,
+          "probability": 1.0
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 6,
+        "denominator": 6,
+        "probability": 1.0,
+        "ordinary_n": 0,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 4,
+        "denominator": 6,
+        "probability": 0.6666666666666666,
+        "ordinary_n": 2,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 14,
+      "p": {
+        "E": {
+          "numerator": 2,
+          "denominator": 10,
+          "probability": 0.2
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 2,
+          "probability": 0.0
+        },
+        "difference": 0.2
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 12,
+          "probability": 0.0
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "q": {
+        "E": {
+          "numerator": 8,
+          "denominator": 10,
+          "probability": 0.8
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 2,
+          "probability": 0.0
+        },
+        "difference": 0.8
+      },
+      "mu_E_presolve": {
+        "numerator": 10,
+        "denominator": 12,
+        "probability": 0.8333333333333334,
+        "ordinary_n": 2,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 12,
+        "denominator": 12,
+        "probability": 1.0,
+        "ordinary_n": 0,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 15,
+      "p": {
+        "E": {
+          "numerator": 1,
+          "denominator": 9,
+          "probability": 0.1111111111111111
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 3,
+          "probability": 0.0
+        },
+        "difference": 0.1111111111111111
+      },
+      "r": {
+        "E": {
+          "numerator": 1,
+          "denominator": 11,
+          "probability": 0.09090909090909091
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 1,
+          "probability": 0.0
+        },
+        "difference": 0.09090909090909091
+      },
+      "q": {
+        "E": {
+          "numerator": 9,
+          "denominator": 9,
+          "probability": 1.0
+        },
+        "not_E": {
+          "numerator": 3,
+          "denominator": 3,
+          "probability": 1.0
+        },
+        "difference": 0.0
+      },
+      "mu_E_presolve": {
+        "numerator": 9,
+        "denominator": 12,
+        "probability": 0.75,
+        "ordinary_n": 3,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 11,
+        "denominator": 12,
+        "probability": 0.9166666666666666,
+        "ordinary_n": 1,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 16,
+      "p": {
+        "E": {
+          "numerator": 0,
+          "denominator": 14,
+          "probability": 0.0
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 0,
+          "denominator": 14,
+          "probability": 0.0
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "q": {
+        "E": {
+          "numerator": 12,
+          "denominator": 13,
+          "probability": 0.9230769230769231
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 14,
+        "denominator": 14,
+        "probability": 1.0,
+        "ordinary_n": 0,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 14,
+        "denominator": 14,
+        "probability": 1.0,
+        "ordinary_n": 0,
+        "consistency_only_n": 0
+      }
+    },
+    {
+      "generation": 17,
+      "p": {
+        "E": {
+          "numerator": 1,
+          "denominator": 11,
+          "probability": 0.09090909090909091
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 2,
+          "denominator": 9,
+          "probability": 0.2222222222222222
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 1,
+          "probability": 0.0
+        },
+        "difference": 0.2222222222222222
+      },
+      "q": {
+        "E": {
+          "numerator": 10,
+          "denominator": 11,
+          "probability": 0.9090909090909091
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 11,
+        "denominator": 13,
+        "probability": 0.8461538461538461,
+        "ordinary_n": 0,
+        "consistency_only_n": 2
+      },
+      "mu_E_dispatch": {
+        "numerator": 9,
+        "denominator": 13,
+        "probability": 0.6923076923076923,
+        "ordinary_n": 1,
+        "consistency_only_n": 3
+      }
+    },
+    {
+      "generation": 18,
+      "p": {
+        "E": {
+          "numerator": 1,
+          "denominator": 8,
+          "probability": 0.125
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 1,
+          "probability": 0.0
+        },
+        "difference": 0.125
+      },
+      "r": {
+        "E": {
+          "numerator": 2,
+          "denominator": 8,
+          "probability": 0.25
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 1,
+          "probability": 0.0
+        },
+        "difference": 0.25
+      },
+      "q": {
+        "E": {
+          "numerator": 7,
+          "denominator": 8,
+          "probability": 0.875
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 1,
+          "probability": 0.0
+        },
+        "difference": 0.875
+      },
+      "mu_E_presolve": {
+        "numerator": 8,
+        "denominator": 15,
+        "probability": 0.5333333333333333,
+        "ordinary_n": 1,
+        "consistency_only_n": 6
+      },
+      "mu_E_dispatch": {
+        "numerator": 8,
+        "denominator": 15,
+        "probability": 0.5333333333333333,
+        "ordinary_n": 1,
+        "consistency_only_n": 6
+      }
+    },
+    {
+      "generation": 19,
+      "p": {
+        "E": {
+          "numerator": 1,
+          "denominator": 13,
+          "probability": 0.07692307692307693
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "r": {
+        "E": {
+          "numerator": 2,
+          "denominator": 13,
+          "probability": 0.15384615384615385
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "q": {
+        "E": {
+          "numerator": 9,
+          "denominator": 13,
+          "probability": 0.6923076923076923
+        },
+        "not_E": {
+          "numerator": 0,
+          "denominator": 0,
+          "probability": null
+        },
+        "difference": null
+      },
+      "mu_E_presolve": {
+        "numerator": 13,
+        "denominator": 13,
+        "probability": 1.0,
+        "ordinary_n": 0,
+        "consistency_only_n": 0
+      },
+      "mu_E_dispatch": {
+        "numerator": 13,
+        "denominator": 13,
+        "probability": 1.0,
+        "ordinary_n": 0,
+        "consistency_only_n": 0
+      }
+    }
+  ],
+  "interpretation": [
+    "E and not-E are within-run descriptive groups, not a no-expert counterfactual.",
+    "Human tags alter both parent allocation and generation prompts; conditional rates include both effects."
+  ]
+}

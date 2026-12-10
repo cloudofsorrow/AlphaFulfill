@@ -1,0 +1,13 @@
+{
+  "source": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00435",
+  "terminal_summary": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/summary.json",
+  "terminal_summary_sha256": "26631ccaa9e0f035765d512966b792430797d222c835b987368081bf6046ac92",
+  "terminal_generation": 19,
+  "individual_id": 435,
+  "training_cost": 112288.82659077423,
+  "selection": "minimum cost_real in the original Human expert final population",
+  "sha256": {
+    "presolve.py": "d07b2617f2cc40b7f8b9b69cdb9eb9db168a33527df2f614d736e3261af04727",
+    "dispatch.py": "378aaa8ac75d82775285ed761b01c81a04438315f14b6a822ae604854c702d0c"
+  }
+}

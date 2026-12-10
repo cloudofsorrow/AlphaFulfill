@@ -1,0 +1,216 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      3
+    ],
+    [
+      4,
+      11,
+      16
+    ],
+    [
+      12
+    ],
+    [
+      9
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      3,
+      14
+    ],
+    [
+      19
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      5
+    ],
+    [
+      0,
+      2,
+      5,
+      15,
+      18
+    ],
+    [
+      0,
+      8,
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      3,
+      13,
+      16
+    ],
+    [
+      8,
+      16,
+      19
+    ],
+    [
+      17
+    ],
+    [
+      7,
+      11,
+      18
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      2,
+      5,
+      10
+    ],
+    [
+      7,
+      18
+    ],
+    [
+      0
+    ],
+    [
+      6,
+      11,
+      13
+    ],
+    [
+      10,
+      11,
+      15,
+      17,
+      19
+    ],
+    [
+      15
+    ],
+    [
+      1
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "penalty_5x_set_003",
+  "timestamp": "2026-06-05T14:33:42.349271",
+  "seed": 3,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "Laredo",
+      "lat": 27.530567100000003,
+      "lon": -99.4803241,
+      "population": 248142
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Minneapolis",
+      "lat": 44.977753,
+      "lon": -93.2650108,
+      "population": 400070
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Irvine",
+      "lat": 33.6839473,
+      "lon": -117.7946942,
+      "population": 236716
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 34.1083449,
+      "lon": -117.2897652,
+      "population": 213708
+    },
+    {
+      "name": "Sacramento",
+      "lat": 38.5815719,
+      "lon": -121.4943996,
+      "population": 479686
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    }
+  ],
+  "facilities": [
+    {
+      "name": "San Bernardino",
+      "lat": 35.75559580079877,
+      "lon": -118.08430598497063
+    },
+    {
+      "name": "Baltimore",
+      "lat": 37.58517547407057,
+      "lon": -78.22810212249418
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.140582476141002,
+      "lon": -98.64137527709016
+    },
+    {
+      "name": "Minneapolis",
+      "lat": 44.977753,
+      "lon": -93.2650108
+    }
+  ]
+}

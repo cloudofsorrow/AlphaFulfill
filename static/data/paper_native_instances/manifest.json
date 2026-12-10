@@ -1,0 +1,17 @@
+[
+  {
+    "profile": "ma_warmup_n5",
+    "seed": 1,
+    "path": "static/data/paper_native_instances/ma_warmup_n5_s0001"
+  },
+  {
+    "profile": "amil_iid_n2",
+    "seed": 1,
+    "path": "static/data/paper_native_instances/amil_iid_n2_s0001"
+  },
+  {
+    "profile": "amil_iid_n5",
+    "seed": 1,
+    "path": "static/data/paper_native_instances/amil_iid_n5_s0001"
+  }
+]

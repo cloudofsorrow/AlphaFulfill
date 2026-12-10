@@ -1,0 +1,220 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      13
+    ],
+    [
+      14
+    ],
+    [
+      1,
+      2,
+      6,
+      13
+    ],
+    [
+      5,
+      6,
+      9,
+      11,
+      12,
+      15,
+      18
+    ],
+    [
+      9,
+      16,
+      17
+    ],
+    [
+      0,
+      1,
+      7
+    ],
+    [
+      11
+    ],
+    [
+      11,
+      12,
+      16
+    ],
+    [
+      0,
+      18,
+      19
+    ],
+    [
+      1,
+      9,
+      10,
+      17
+    ],
+    [
+      3
+    ],
+    [
+      5,
+      15
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      12
+    ],
+    [
+      14,
+      17
+    ],
+    [
+      5,
+      12,
+      19
+    ],
+    [
+      0,
+      3,
+      8,
+      12,
+      13,
+      19
+    ],
+    [
+      8
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      17
+    ],
+    [
+      2
+    ],
+    [
+      7
+    ],
+    [
+      19
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      5,
+      16
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_053",
+  "timestamp": "2026-06-05T14:33:42.908534",
+  "seed": 53,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801,
+      "population": 653450
+    },
+    {
+      "name": "Norfolk",
+      "lat": 36.8507689,
+      "lon": -76.28587259999999,
+      "population": 246139
+    },
+    {
+      "name": "Toledo",
+      "lat": 41.6639383,
+      "lon": -83.555212,
+      "population": 282313
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028,
+      "population": 2195914
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Raleigh",
+      "lat": 35.7795897,
+      "lon": -78.6381787,
+      "population": 431746
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Richmond",
+      "lat": 37.5407246,
+      "lon": -77.4360481,
+      "population": 214114
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Richmond",
+      "lat": 38.277012300842664,
+      "lon": -78.20381218891045
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028
+    },
+    {
+      "name": "Henderson",
+      "lat": 33.586015583732895,
+      "lon": -113.94834199411477
+    },
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801
+    }
+  ]
+}

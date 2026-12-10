@@ -1,0 +1,345 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      1,
+      6,
+      11
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      1,
+      13,
+      15
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      16,
+      19
+    ],
+    [
+      5,
+      19
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      13
+    ],
+    [
+      0
+    ],
+    [
+      17
+    ],
+    [
+      15,
+      16,
+      19
+    ],
+    [
+      4,
+      6,
+      11,
+      15
+    ],
+    [
+      5,
+      15
+    ],
+    [
+      2,
+      3,
+      13
+    ],
+    [
+      0,
+      1,
+      7,
+      9,
+      13,
+      14,
+      18
+    ],
+    [
+      1,
+      4,
+      7
+    ],
+    [
+      6,
+      14
+    ],
+    [
+      0,
+      2,
+      6,
+      13,
+      16,
+      17,
+      19
+    ],
+    [
+      3
+    ],
+    [
+      0,
+      2,
+      6,
+      17
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      1
+    ],
+    [
+      4
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "regions_30_set_014",
+  "timestamp": "2026-06-05T14:33:43.615312",
+  "seed": 14,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Long Beach",
+      "lat": 33.770050399999995,
+      "lon": -118.1937395,
+      "population": 469428
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Lubbock",
+      "lat": 33.5778631,
+      "lon": -101.8551665,
+      "population": 239538
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Baton Rouge",
+      "lat": 30.458282899999997,
+      "lon": -91.1403196,
+      "population": 229426
+    },
+    {
+      "name": "Greensboro",
+      "lat": 36.0726354,
+      "lon": -79.79197540000001,
+      "population": 279639
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    },
+    {
+      "name": "Gilbert",
+      "lat": 33.3528264,
+      "lon": -111.789027,
+      "population": 229972
+    },
+    {
+      "name": "El Paso",
+      "lat": 31.7775757,
+      "lon": -106.4424559,
+      "population": 674433
+    },
+    {
+      "name": "Fort Wayne",
+      "lat": 41.079273,
+      "lon": -85.13935129999999,
+      "population": 256496
+    },
+    {
+      "name": "Richmond",
+      "lat": 37.5407246,
+      "lon": -77.4360481,
+      "population": 214114
+    },
+    {
+      "name": "Lincoln",
+      "lat": 40.8257625,
+      "lon": -96.6851982,
+      "population": 268738
+    },
+    {
+      "name": "Tampa",
+      "lat": 27.950575,
+      "lon": -82.4571776,
+      "population": 352957
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Sacramento",
+      "lat": 38.5815719,
+      "lon": -121.4943996,
+      "population": 479686
+    },
+    {
+      "name": "Toledo",
+      "lat": 41.6639383,
+      "lon": -83.555212,
+      "population": 282313
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "New Orleans",
+      "lat": 29.9510658,
+      "lon": -90.0715323,
+      "population": 378715
+    },
+    {
+      "name": "Birmingham",
+      "lat": 33.5206608,
+      "lon": -86.80249,
+      "population": 212113
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    },
+    {
+      "name": "Raleigh",
+      "lat": 35.7795897,
+      "lon": -78.6381787,
+      "population": 431746
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Anaheim",
+      "lat": 36.417697066214394,
+      "lon": -118.40255304887042
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.37234891607992,
+      "lon": -98.79035889917101
+    },
+    {
+      "name": "Fort Wayne",
+      "lat": 41.00350944911665,
+      "lon": -86.52319872583197
+    },
+    {
+      "name": "Greensboro",
+      "lat": 33.864092984773606,
+      "lon": -80.61640243987232
+    }
+  ]
+}

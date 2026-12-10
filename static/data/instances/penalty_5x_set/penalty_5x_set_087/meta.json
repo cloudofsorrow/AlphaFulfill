@@ -1,0 +1,201 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      0,
+      15
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      13
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      12
+    ],
+    [
+      18
+    ],
+    [
+      4
+    ],
+    [
+      1,
+      7,
+      14
+    ],
+    [
+      9
+    ],
+    [
+      0
+    ],
+    [
+      15
+    ],
+    [
+      3,
+      15
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      19
+    ],
+    [
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      12,
+      13
+    ],
+    [
+      14
+    ],
+    [
+      11
+    ],
+    [
+      5
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      7,
+      15,
+      17
+    ],
+    [
+      6,
+      16
+    ],
+    [
+      16
+    ],
+    [
+      3
+    ],
+    [
+      3,
+      6
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "penalty_5x_set_087",
+  "timestamp": "2026-06-05T14:33:43.195795",
+  "seed": 87,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276,
+      "population": 610613
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7554883,
+      "lon": -97.3307658,
+      "population": 792727
+    },
+    {
+      "name": "Newark",
+      "lat": 40.735657,
+      "lon": -74.1723667,
+      "population": 278427
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "Glendale",
+      "lat": 33.538652299999995,
+      "lon": -112.1859866,
+      "population": 234632
+    },
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    },
+    {
+      "name": "Portland",
+      "lat": 45.523062200000005,
+      "lon": -122.6764816,
+      "population": 609456
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Baltimore",
+      "lat": 39.73723538352172,
+      "lon": -75.8578427122088
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.900653062246136,
+      "lon": -115.80609793384328
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.2858727010656,
+      "lon": -96.22779923060175
+    },
+    {
+      "name": "Portland",
+      "lat": 42.435815339215566,
+      "lon": -122.51434665241295
+    }
+  ]
+}

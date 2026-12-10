@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "instances": [
+    {
+      "experiment": "E1",
+      "scenario": "canonical_10city_5fc_20item_n5",
+      "instance_seed": 41001,
+      "name": "canonical_10city_5fc_20item_n5_s41001",
+      "path": "static/data/paper_common_instances/canonical_10city_5fc_20item_n5_s41001",
+      "sha256": "971f5a5509592532ca2354c44656a95d91b8f3d8be13a64d61492899c500bbd6",
+      "horizon_periods": 10000,
+      "n_regions": 10,
+      "n_real_facilities": 5,
+      "n_items": 20,
+      "max_order_size": 5
+    },
+    {
+      "experiment": "E1",
+      "scenario": "canonical_10city_5fc_20item_n5",
+      "instance_seed": 41002,
+      "name": "canonical_10city_5fc_20item_n5_s41002",
+      "path": "static/data/paper_common_instances/canonical_10city_5fc_20item_n5_s41002",
+      "sha256": "e35a4b756e2bd87213e08c8f51ef5dd7f073d42461afaaf6bc298029235d4af5",
+      "horizon_periods": 10000,
+      "n_regions": 10,
+      "n_real_facilities": 5,
+      "n_items": 20,
+      "max_order_size": 5
+    },
+    {
+      "experiment": "E1",
+      "scenario": "canonical_10city_5fc_20item_n5",
+      "instance_seed": 41003,
+      "name": "canonical_10city_5fc_20item_n5_s41003",
+      "path": "static/data/paper_common_instances/canonical_10city_5fc_20item_n5_s41003",
+      "sha256": "db0003a60371e16dcf325b1a3a2b43939e14ba328809e91426af6a879ce2807c",
+      "horizon_periods": 10000,
+      "n_regions": 10,
+      "n_real_facilities": 5,
+      "n_items": 20,
+      "max_order_size": 5
+    },
+    {
+      "experiment": "E1",
+      "scenario": "canonical_10city_5fc_20item_n5",
+      "instance_seed": 41004,
+      "name": "canonical_10city_5fc_20item_n5_s41004",
+      "path": "static/data/paper_common_instances/canonical_10city_5fc_20item_n5_s41004",
+      "sha256": "ae6368f8b1f4b9c046d6007835f828cbaa459060efc2f87ebb3061095fe024b2",
+      "horizon_periods": 10000,
+      "n_regions": 10,
+      "n_real_facilities": 5,
+      "n_items": 20,
+      "max_order_size": 5
+    },
+    {
+      "experiment": "E1",
+      "scenario": "canonical_10city_5fc_20item_n5",
+      "instance_seed": 41005,
+      "name": "canonical_10city_5fc_20item_n5_s41005",
+      "path": "static/data/paper_common_instances/canonical_10city_5fc_20item_n5_s41005",
+      "sha256": "864580d215b009d7d53825b83d61faa237d7747b48bc6a8dec23fae6063aaeeb",
+      "horizon_periods": 10000,
+      "n_regions": 10,
+      "n_real_facilities": 5,
+      "n_items": 20,
+      "max_order_size": 5
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4
+    ],
+    [
+      14
+    ],
+    [
+      19
+    ],
+    [
+      11,
+      18
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      2
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      0,
+      8,
+      12,
+      15
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      1
+    ],
+    [
+      18
+    ],
+    [
+      16
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      17
+    ],
+    [
+      6,
+      16,
+      19
+    ],
+    [
+      3
+    ],
+    [
+      3,
+      14
+    ],
+    [
+      0
+    ],
+    [
+      6,
+      8,
+      18
+    ],
+    [
+      6
+    ],
+    [
+      1,
+      4,
+      16,
+      18
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      14,
+      18
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "penalty_5x_set_018",
+  "timestamp": "2026-06-05T14:33:42.625482",
+  "seed": 18,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Jacksonville",
+      "lat": 30.3321838,
+      "lon": -81.655651,
+      "population": 842583
+    },
+    {
+      "name": "Boston",
+      "lat": 42.3600825,
+      "lon": -71.0588801,
+      "population": 645966
+    },
+    {
+      "name": "Lubbock",
+      "lat": 33.5778631,
+      "lon": -101.8551665,
+      "population": 239538
+    },
+    {
+      "name": "Tampa",
+      "lat": 27.950575,
+      "lon": -82.4571776,
+      "population": 352957
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999,
+      "population": 8405837
+    },
+    {
+      "name": "Miami",
+      "lat": 25.7616798,
+      "lon": -80.1917902,
+      "population": 417650
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Aurora",
+      "lat": 39.729431899999994,
+      "lon": -104.8319195,
+      "population": 345803
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 40.83034028145022,
+      "lon": -73.79562946100845
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 29.74059242215755,
+      "lon": -82.08998361680372
+    },
+    {
+      "name": "Aurora",
+      "lat": 35.817945404949526,
+      "lon": -107.72116459799186
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "all_valid_candidates": 2971,
+  "eligible_candidates": 258,
+  "excluded_candidates": 2713,
+  "reduction_fraction": 0.9131605520026927,
+  "rule": "train_cost <= worst final-population member cost",
+  "train_slack_percent": 0.0,
+  "per_run_thresholds": {
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-20261027/runs/deepseek-flash-001": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1
+      ],
+      "final_population_size": 1,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-20261027/runs/deepseek-flash-002": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1
+      ],
+      "final_population_size": 1,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-20261027/runs/deepseek-flash-003": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1
+      ],
+      "final_population_size": 1,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-funded-r1/runs/deepseek-flash-001": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1
+      ],
+      "final_population_size": 1,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-funded-r1/runs/deepseek-flash-002": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1
+      ],
+      "final_population_size": 1,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-funded-r1/runs/deepseek-flash-003": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1
+      ],
+      "final_population_size": 1,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-v4-pro-funded-r1/runs/deepseek-v4-pro-001": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "final_population_size": 6,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-v4-pro-funded-r1/runs/deepseek-v4-pro-002": {
+      "cutoff": 120826.01850978138,
+      "final_population_ids": [
+        1,
+        3,
+        5,
+        9,
+        10,
+        11
+      ],
+      "final_population_size": 6,
+      "worst_final_train_cost": 120826.01850978138
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-v4-pro-funded-r1/runs/deepseek-v4-pro-003": {
+      "cutoff": 120768.63195848088,
+      "final_population_ids": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "final_population_size": 4,
+      "worst_final_train_cost": 120768.63195848088
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gemini-20261028/runs/gemini-3-1-pro-preview-001": {
+      "cutoff": 112273.54471584657,
+      "final_population_ids": [
+        32,
+        41,
+        45,
+        46,
+        47,
+        49
+      ],
+      "final_population_size": 6,
+      "worst_final_train_cost": 112273.54471584657
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gemini-20261028/runs/gemini-3-1-pro-preview-002": {
+      "cutoff": 112239.18881250313,
+      "final_population_ids": [
+        64,
+        81,
+        91,
+        93,
+        103,
+        106
+      ],
+      "final_population_size": 6,
+      "worst_final_train_cost": 112239.18881250313
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gemini-retry-20261029/runs/gemini-3-1-pro-preview-001": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1,
+        7,
+        9
+      ],
+      "final_population_size": 3,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gpt55-20261023-001/runs/gpt-5-5-001": {
+      "cutoff": 112277.59037573873,
+      "final_population_ids": [
+        138,
+        139,
+        143,
+        145,
+        146,
+        147
+      ],
+      "final_population_size": 6,
+      "worst_final_train_cost": 112277.59037573873
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gpt55-20261027-002-003/runs/gpt-5-5-002": {
+      "cutoff": 112399.97567933786,
+      "final_population_ids": [
+        30,
+        58,
+        94,
+        103,
+        112,
+        115
+      ],
+      "final_population_size": 6,
+      "worst_final_train_cost": 112399.97567933786
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gpt55-20261027-002-003/runs/gpt-5-5-003": {
+      "cutoff": 112335.6375113556,
+      "final_population_ids": [
+        138,
+        139,
+        142,
+        145,
+        146,
+        148
+      ],
+      "final_population_size": 6,
+      "worst_final_train_cost": 112335.6375113556
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gemini-two-stage-free-2x2-updated-prompt-20261029/runs/gemini-3-1-pro-preview-two-stage-001": {
+      "cutoff": 112450.11309584351,
+      "final_population_ids": [
+        68,
+        158,
+        179,
+        183,
+        193,
+        212,
+        251,
+        256,
+        290,
+        294
+      ],
+      "final_population_size": 10,
+      "worst_final_train_cost": 112450.11309584351
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gemini-two-stage-free-2x2-updated-prompt-20261029/runs/gemini-3-1-pro-preview-two-stage-002": {
+      "cutoff": 112398.96925121165,
+      "final_population_ids": [
+        114,
+        192,
+        203,
+        222,
+        241,
+        266,
+        280,
+        281,
+        297,
+        299
+      ],
+      "final_population_size": 10,
+      "worst_final_train_cost": 112398.96925121165
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-free-pop4-api100-baseline-prompt-v2-20261105/free-001": {
+      "cutoff": 112210.2944585016,
+      "final_population_ids": [
+        64,
+        68,
+        79,
+        85,
+        86,
+        88,
+        90,
+        93,
+        96,
+        97,
+        98,
+        100
+      ],
+      "final_population_size": 12,
+      "worst_final_train_cost": 112210.2944585016
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-free-pop4-api289-baseline-20261104/free-001": {
+      "cutoff": 112213.32225150922,
+      "final_population_ids": [
+        127,
+        128,
+        141,
+        175,
+        181,
+        200,
+        204,
+        213,
+        245,
+        253,
+        256,
+        272
+      ],
+      "final_population_size": 12,
+      "worst_final_train_cost": 112213.32225150922
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-paired-20261103/free-001": {
+      "cutoff": 112212.10062937954,
+      "final_population_ids": [
+        150,
+        172,
+        270,
+        285,
+        358,
+        368,
+        373,
+        389,
+        396,
+        398,
+        402,
+        410
+      ],
+      "final_population_size": 12,
+      "worst_final_train_cost": 112212.10062937954
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-paired-20261103/two-stage-001": {
+      "cutoff": 112489.50569750792,
+      "final_population_ids": [
+        77,
+        84,
+        92,
+        97,
+        99,
+        103,
+        153,
+        163,
+        175,
+        183,
+        187
+      ],
+      "final_population_size": 11,
+      "worst_final_train_cost": 112489.50569750792
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-two-stage-init12-api100-20261105/two-stage-001": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1,
+        7,
+        10
+      ],
+      "final_population_size": 3,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-two-stage-free-2x2-updated-prompt-20261102/runs/gpt-6.1-sol-two-stage-001": {
+      "cutoff": 112260.0037663623,
+      "final_population_ids": [
+        46,
+        77,
+        84,
+        92,
+        94,
+        97,
+        99,
+        102,
+        103
+      ],
+      "final_population_size": 9,
+      "worst_final_train_cost": 112260.0037663623
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/high-reasoning-gpt55-two-stage-free-20261029/runs/gpt-5-5-two-stage-001": {
+      "cutoff": 112515.34034590788,
+      "final_population_ids": [
+        9,
+        13,
+        43,
+        74,
+        85,
+        110,
+        118,
+        122,
+        125,
+        134,
+        144
+      ],
+      "final_population_size": 11,
+      "worst_final_train_cost": 112515.34034590788
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/medium-gpt55-two-stage-free-2x2-20261029/runs/gpt-5-5-free-001": {
+      "cutoff": 112397.17175077493,
+      "final_population_ids": [
+        186,
+        198,
+        204,
+        205,
+        214,
+        217,
+        222,
+        230,
+        239,
+        252,
+        259,
+        262
+      ],
+      "final_population_size": 12,
+      "worst_final_train_cost": 112397.17175077493
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/medium-gpt55-two-stage-free-2x2-20261029/runs/gpt-5-5-two-stage-001": {
+      "cutoff": 112426.05644618152,
+      "final_population_ids": [
+        179,
+        202,
+        260,
+        278,
+        280,
+        318,
+        319,
+        320,
+        357
+      ],
+      "final_population_size": 9,
+      "worst_final_train_cost": 112426.05644618152
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/medium-gpt55-two-stage-free-2x2-20261029/runs/gpt-5-5-two-stage-002": {
+      "cutoff": 112421.97608617999,
+      "final_population_ids": [
+        153,
+        226,
+        241,
+        272,
+        273,
+        292,
+        328,
+        332,
+        343,
+        351
+      ],
+      "final_population_size": 10,
+      "worst_final_train_cost": 112421.97608617999
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/two-stage-exploration-oldcfg-gpt55-5gen-20261028/runs/gpt-5-5-001": {
+      "cutoff": 113216.17639769898,
+      "final_population_ids": [
+        43,
+        61,
+        78,
+        82,
+        92,
+        98,
+        105,
+        109,
+        116,
+        121,
+        123
+      ],
+      "final_population_size": 11,
+      "worst_final_train_cost": 113216.17639769898
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/two-stage-exploration-oldcfg-gpt55-long-20261028/runs/gpt-5-5-001": {
+      "cutoff": 112662.26253206124,
+      "final_population_ids": [
+        170,
+        172,
+        190,
+        192,
+        195,
+        217,
+        233,
+        263,
+        265,
+        332
+      ],
+      "final_population_size": 10,
+      "worst_final_train_cost": 112662.26253206124
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      1,
+      9,
+      12,
+      15
+    ],
+    [
+      1
+    ],
+    [
+      11
+    ],
+    [
+      0
+    ],
+    [
+      16
+    ],
+    [
+      3
+    ],
+    [
+      7
+    ],
+    [
+      7,
+      11,
+      18,
+      19
+    ],
+    [
+      5,
+      6,
+      8,
+      12,
+      15
+    ],
+    [
+      17
+    ],
+    [
+      9,
+      15
+    ],
+    [
+      2
+    ],
+    [
+      10
+    ],
+    [
+      9,
+      10,
+      17,
+      18,
+      19
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      9,
+      11,
+      14,
+      15
+    ],
+    [
+      0,
+      4,
+      5,
+      8,
+      17,
+      19
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      9
+    ],
+    [
+      1,
+      4,
+      11,
+      12,
+      13,
+      19
+    ],
+    [
+      6,
+      15
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      18
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      3,
+      12,
+      14
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_098",
+  "timestamp": "2026-06-05T14:33:43.283583",
+  "seed": 98,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Indianapolis",
+      "lat": 39.768403,
+      "lon": -86.158068,
+      "population": 843393
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Richmond",
+      "lat": 37.5407246,
+      "lon": -77.4360481,
+      "population": 214114
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9071923,
+      "lon": -77.03687070000001,
+      "population": 646449
+    },
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "North Las Vegas",
+      "lat": 36.1988592,
+      "lon": -115.1175013,
+      "population": 226877
+    },
+    {
+      "name": "Cleveland",
+      "lat": 41.49932,
+      "lon": -81.6943605,
+      "population": 390113
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.7468422,
+      "lon": -119.7725868,
+      "population": 509924
+    },
+    {
+      "name": "Norfolk",
+      "lat": 36.8507689,
+      "lon": -76.28587259999999,
+      "population": 246139
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Fresno",
+      "lat": 36.57810635532688,
+      "lon": -118.33918506332552
+    },
+    {
+      "name": "Columbus",
+      "lat": 40.173945264017476,
+      "lon": -84.04722367794558
+    },
+    {
+      "name": "Kansas City",
+      "lat": 38.46079930539483,
+      "lon": -95.82737816382804
+    },
+    {
+      "name": "Washington",
+      "lat": 38.18545703217686,
+      "lon": -76.94707195425607
+    }
+  ]
+}

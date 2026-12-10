@@ -1,0 +1,340 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      8,
+      18,
+      19
+    ],
+    [
+      14
+    ],
+    [
+      5
+    ],
+    [
+      4,
+      6,
+      8,
+      15,
+      18
+    ],
+    [
+      12
+    ],
+    [
+      0
+    ],
+    [
+      5,
+      7,
+      17
+    ],
+    [
+      17
+    ],
+    [
+      3,
+      6,
+      11,
+      14
+    ],
+    [
+      0,
+      2,
+      7,
+      9,
+      12
+    ],
+    [
+      9,
+      19
+    ],
+    [
+      8
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      2,
+      19
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      4,
+      5,
+      10,
+      14,
+      19
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      2
+    ],
+    [
+      19
+    ],
+    [
+      3,
+      5,
+      10,
+      11,
+      13,
+      18
+    ],
+    [
+      2,
+      6,
+      10
+    ],
+    [
+      9,
+      15
+    ],
+    [
+      3
+    ],
+    [
+      6
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "regions_30_set_076",
+  "timestamp": "2026-06-05T14:33:44.152144",
+  "seed": 76,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "New Orleans",
+      "lat": 29.9510658,
+      "lon": -90.0715323,
+      "population": 378715
+    },
+    {
+      "name": "Austin",
+      "lat": 30.267153000000004,
+      "lon": -97.7430608,
+      "population": 885400
+    },
+    {
+      "name": "North Las Vegas",
+      "lat": 36.1988592,
+      "lon": -115.1175013,
+      "population": 226877
+    },
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801,
+      "population": 653450
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    },
+    {
+      "name": "Garland",
+      "lat": 32.912624,
+      "lon": -96.6388833,
+      "population": 234566
+    },
+    {
+      "name": "Boston",
+      "lat": 42.3600825,
+      "lon": -71.0588801,
+      "population": 645966
+    },
+    {
+      "name": "Lubbock",
+      "lat": 33.5778631,
+      "lon": -101.8551665,
+      "population": 239538
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Newark",
+      "lat": 40.735657,
+      "lon": -74.1723667,
+      "population": 278427
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7554883,
+      "lon": -97.3307658,
+      "population": 792727
+    },
+    {
+      "name": "Cleveland",
+      "lat": 41.49932,
+      "lon": -81.6943605,
+      "population": 390113
+    },
+    {
+      "name": "Glendale",
+      "lat": 33.538652299999995,
+      "lon": -112.1859866,
+      "population": 234632
+    },
+    {
+      "name": "Arlington",
+      "lat": 32.735687,
+      "lon": -97.1080656,
+      "population": 379577
+    },
+    {
+      "name": "El Paso",
+      "lat": 31.7775757,
+      "lon": -106.4424559,
+      "population": 674433
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Birmingham",
+      "lat": 33.5206608,
+      "lon": -86.80249,
+      "population": 212113
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    },
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "Bakersfield",
+      "lat": 35.3732921,
+      "lon": -119.0187125,
+      "population": 363630
+    },
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "San Francisco",
+      "lat": 37.7749295,
+      "lon": -122.4194155,
+      "population": 837442
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.9525839,
+      "lon": -75.1652215,
+      "population": 1553165
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Richmond",
+      "lat": 37.5407246,
+      "lon": -77.4360481,
+      "population": 214114
+    },
+    {
+      "name": "Stockton",
+      "lat": 37.9577016,
+      "lon": -121.29077959999998,
+      "population": 298118
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Tucson",
+      "lat": 32.96605884518668,
+      "lon": -110.44199531062367
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 40.108791546020974,
+      "lon": -76.21719905041552
+    },
+    {
+      "name": "Garland",
+      "lat": 32.295478722725534,
+      "lon": -96.08603265190513
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.372255405026976,
+      "lon": -121.60724548947091
+    }
+  ]
+}

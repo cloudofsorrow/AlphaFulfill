@@ -1,21 +1,101 @@
-# This checkout is used to exchange curated research materials only.
-# Keep the project source tree and its local experiment outputs out of Git.
-/*
-!/.gitignore
-!/exchange/
+# Credentials and local endpoint configuration
+.env
+.env.*
+**/.env
+**/.env.*
+**/*.local.json
+**/*credentials*.json
+**/id_rsa
+**/id_ed25519
+**/*.pem
+**/*.key
+**/.aws/
+**/.ssh/
 
-# Never include credentials, local environments, caches, or model checkpoints
-# in an exchange bundle by accident.
-/exchange/**/.env
-/exchange/**/.env.*
-/exchange/**/id_rsa
-/exchange/**/id_ed25519
-/exchange/**/.aws/
-/exchange/**/.ssh/
-/exchange/**/__pycache__/
-/exchange/**/.pytest_cache/
-/exchange/**/checkpoints/
-/exchange/**/*.ckpt
-/exchange/**/*.pt
-/exchange/**/*.pth
-/exchange/**/*.safetensors
+# Python, test, OS, and editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+.vscode/
+.idea/
+
+# Locks, caches, logs, and model artifacts
+**/.run.lock
+**/.train.lock
+*.log
+**/.cache/
+**/*.pkl
+**/*.ckpt
+**/*.pt
+!/static/data/models/hdpo_fc/run_h3/checkpoint_best.pt
+!/static/data/models/ppo_fc/dbg_g12_lrdecay/checkpoint_best.pt
+**/*.pth
+**/*.safetensors
+
+# Paper, tests, exchange history, and temporary root-level figures/notes
+/paper/
+/tests/
+/exchange/
+/supplement.zip
+/supplement/
+/MISSING_MATERIALS.md
+/HUMAN_AI_SHARED_FORK_EXPERIMENT.md
+/HUMAN_AI_SHARED_FORK_EXPERIMENT.svg
+/SCENARIO_AND_EVALUATION_PROTOCOL.md
+/*.png
+/*.jpg
+/*.jpeg
+/*.svg
+/*.pdf
+
+# Raw experiment outputs. Publish reviewed summaries or selected policies instead.
+runs/
+sessions/
+checkpoints/
+llm_raw/
+individuals/
+extracted/
+presolve_cache/
+checker_calls/
+attempts/
+
+# Expert-loop authoritative state and reverse-fork workspaces
+/experiments/02-design/LLM_expert_loop/control/
+/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek*/
+/experiments/02-design/LLM_expert_loop/validation_logs/
+
+# GPT statistics: keep scripts and reviewed aggregate/candidate tables only
+/experiments/00-prove_stats/test_evaluation/
+/experiments/00-prove_stats/test_evaluation-v2/
+/experiments/00-prove_stats/test_evaluation-unretained-threshold-20261105/
+/experiments/00-prove_stats/test_evaluation-filtered-20261105/inputs/
+/experiments/00-prove_stats/test_evaluation-filtered-20261105/logs/
+/experiments/00-prove_stats/threshold-unretained-input/
+
+# Shared-fork analysis: keep the final with-controls tables and figures
+/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree/
+/experiments/02-design/LLM_expert_loop/analysis/test_comparison_first10/
+/experiments/02-design/LLM_expert_loop/analysis/test_comparison_full19/
+/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/cache/
+/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/traces/
+/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/code/
+
+# Raw result archives for experiments not represented by public summary tables
+/results/01-capability/
+/results/02-design/
+/results/03-mechanism/
+/results/04-terminal-selection/
+
+# Dynamic panels: publish plans, summaries, and flat scenario_results.csv;
+# exclude per-attempt logs, duplicated bases, and other bulky runtime snapshots
+/results/04-boundary/R-dynamic-transfer/*/scenarios/
+/results/04-boundary/R-dynamic-transfer/*/static_bases/
+
+# Local simulation and comparison caches
+/static/.cache/
+/report/

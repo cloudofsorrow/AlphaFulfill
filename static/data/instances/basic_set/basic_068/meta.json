@@ -1,0 +1,212 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      10,
+      16
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      2,
+      19
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      3
+    ],
+    [
+      10,
+      12,
+      13,
+      18
+    ],
+    [
+      10
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      15
+    ],
+    [
+      1
+    ],
+    [
+      11
+    ],
+    [
+      7
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      0,
+      8,
+      14
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      3,
+      4,
+      8,
+      13,
+      15
+    ],
+    [
+      8
+    ],
+    [
+      16
+    ],
+    [
+      2
+    ],
+    [
+      7,
+      10,
+      16
+    ],
+    [
+      0,
+      3,
+      5
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      6,
+      14
+    ],
+    [
+      8,
+      18
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      0,
+      10,
+      13,
+      14
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "basic_068",
+  "timestamp": "2026-06-05T14:25:08.353433",
+  "seed": 68,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Baton Rouge",
+      "lat": 30.458282899999997,
+      "lon": -91.1403196,
+      "population": 229426
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "Lincoln",
+      "lat": 40.8257625,
+      "lon": -96.6851982,
+      "population": 268738
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4483771,
+      "lon": -112.0740373,
+      "population": 1513367
+    },
+    {
+      "name": "Plano",
+      "lat": 33.0198431,
+      "lon": -96.6988856,
+      "population": 274409
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "St. Petersburg",
+      "lat": 27.773056,
+      "lon": -82.64,
+      "population": 249688
+    },
+    {
+      "name": "Long Beach",
+      "lat": 33.770050399999995,
+      "lon": -118.1937395,
+      "population": 469428
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    }
+  ],
+  "facilities": [
+    {
+      "name": "St. Petersburg",
+      "lat": 29.058889573553266,
+      "lon": -86.71041815632522
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.504029805231724,
+      "lon": -113.20573103460602
+    },
+    {
+      "name": "Lincoln",
+      "lat": 37.44982797514028,
+      "lon": -95.00222611607742
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893
+    }
+  ]
+}

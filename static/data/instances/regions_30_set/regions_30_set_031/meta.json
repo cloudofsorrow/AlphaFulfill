@@ -1,0 +1,338 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      1,
+      8,
+      10,
+      13
+    ],
+    [
+      13
+    ],
+    [
+      15
+    ],
+    [
+      2,
+      5,
+      10,
+      11,
+      18
+    ],
+    [
+      5
+    ],
+    [
+      8
+    ],
+    [
+      0
+    ],
+    [
+      6
+    ],
+    [
+      16,
+      17,
+      18
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      2,
+      6,
+      9,
+      13,
+      15,
+      18
+    ],
+    [
+      7
+    ],
+    [
+      8,
+      19
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      12
+    ],
+    [
+      1,
+      3,
+      4,
+      13,
+      18
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      7,
+      9
+    ],
+    [
+      19
+    ],
+    [
+      11,
+      13,
+      18
+    ],
+    [
+      5,
+      9,
+      10
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      1
+    ],
+    [
+      13,
+      15
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "regions_30_set_031",
+  "timestamp": "2026-06-05T14:33:43.767288",
+  "seed": 31,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Detroit",
+      "lat": 42.331427000000005,
+      "lon": -83.0457538,
+      "population": 688701
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.7468422,
+      "lon": -119.7725868,
+      "population": 509924
+    },
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028,
+      "population": 2195914
+    },
+    {
+      "name": "St. Louis",
+      "lat": 38.6270025,
+      "lon": -90.1994042,
+      "population": 318416
+    },
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999,
+      "population": 8405837
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Plano",
+      "lat": 33.0198431,
+      "lon": -96.6988856,
+      "population": 274409
+    },
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    },
+    {
+      "name": "Fort Wayne",
+      "lat": 41.079273,
+      "lon": -85.13935129999999,
+      "population": 256496
+    },
+    {
+      "name": "Sacramento",
+      "lat": 38.5815719,
+      "lon": -121.4943996,
+      "population": 479686
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Miami",
+      "lat": 25.7616798,
+      "lon": -80.1917902,
+      "population": 417650
+    },
+    {
+      "name": "Cleveland",
+      "lat": 41.49932,
+      "lon": -81.6943605,
+      "population": 390113
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9071923,
+      "lon": -77.03687070000001,
+      "population": 646449
+    },
+    {
+      "name": "Lincoln",
+      "lat": 40.8257625,
+      "lon": -96.6851982,
+      "population": 268738
+    },
+    {
+      "name": "Norfolk",
+      "lat": 36.8507689,
+      "lon": -76.28587259999999,
+      "population": 246139
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801,
+      "population": 653450
+    },
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 40.31790136580543,
+      "lon": -74.35527699433777
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.77850143299297,
+      "lon": -117.97619602091741
+    },
+    {
+      "name": "Plano",
+      "lat": 32.798140271949116,
+      "lon": -95.10925787405627
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 39.19926036261414,
+      "lon": -84.9793604636815
+    }
+  ]
+}

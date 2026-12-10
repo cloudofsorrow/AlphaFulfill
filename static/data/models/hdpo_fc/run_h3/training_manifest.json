@@ -1,0 +1,72 @@
+{
+  "algo": "hdpo_fc",
+  "train_pool_size": 10000,
+  "train_seed_base": 93000,
+  "train_seeds": [],
+  "test_seeds": [
+    92002,
+    92003,
+    92004,
+    92005,
+    92006,
+    92007,
+    92008,
+    92009,
+    92010,
+    92011
+  ],
+  "val_instance_seeds": [
+    92012,
+    92013,
+    92014
+  ],
+  "val_arrival_seeds": [
+    147,
+    505,
+    973
+  ],
+  "hidden": 128,
+  "depth": 2,
+  "mp_rounds": 2,
+  "hyperparams": {
+    "lr": 0.0003,
+    "batch": 4,
+    "tau_start": 0.5,
+    "tau_end": 0.05,
+    "tau_anneal_frac": 1.0,
+    "tbptt_window": 500,
+    "step_per_window": true,
+    "grad_clip": 1.0,
+    "total_steps": 10000000
+  },
+  "total_steps": 10000000,
+  "n_updates": 250,
+  "grad_steps": 5000,
+  "nan_skips": 0,
+  "wallclock_sec": 13346.307088666945,
+  "final_metrics": {
+    "type": "train",
+    "update": 250,
+    "total_steps": 10000000,
+    "grad_steps": 5000,
+    "nan_skips": 0,
+    "mean_cost": 23770.966339111328,
+    "tau": 0.05180000000000001,
+    "grad_norm": 994.0140991210938,
+    "train_seeds": [
+      100202,
+      94686,
+      101707,
+      96904
+    ],
+    "peak_rss_mb": 2669.0625,
+    "wallclock_sec": 13287.875107333995,
+    "first_window_cost": 1032.0906982421875
+  },
+  "val_reference_regret": {
+    "dpfc": 1.0675527256595299,
+    "myopic": 1.101129572579007
+  },
+  "best_val_regret_vs_dlp": 1.0776412627915108,
+  "peak_rss_mb": 2669.0625
+}

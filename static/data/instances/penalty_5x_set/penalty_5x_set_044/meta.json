@@ -1,0 +1,214 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      16
+    ],
+    [
+      5
+    ],
+    [
+      0,
+      2,
+      8,
+      16,
+      17
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      8
+    ],
+    [
+      8,
+      10,
+      13,
+      15
+    ],
+    [
+      3,
+      9,
+      16,
+      17
+    ],
+    [
+      4,
+      18
+    ],
+    [
+      4,
+      13,
+      16,
+      17,
+      19
+    ],
+    [
+      7
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      18
+    ],
+    [
+      0,
+      5,
+      17
+    ],
+    [
+      10,
+      11,
+      17
+    ],
+    [
+      2
+    ],
+    [
+      14
+    ],
+    [
+      1
+    ],
+    [
+      13
+    ],
+    [
+      4,
+      17
+    ],
+    [
+      4
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      2,
+      4,
+      9
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      6
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "penalty_5x_set_044",
+  "timestamp": "2026-06-05T14:33:42.838877",
+  "seed": 44,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Raleigh",
+      "lat": 35.7795897,
+      "lon": -78.6381787,
+      "population": 431746
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Greensboro",
+      "lat": 36.0726354,
+      "lon": -79.79197540000001,
+      "population": 279639
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276,
+      "population": 610613
+    },
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Nashville",
+      "lat": 36.277152322607456,
+      "lon": -85.77937234636897
+    },
+    {
+      "name": "San Diego",
+      "lat": 33.00772508908667,
+      "lon": -116.67972080528648
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276
+    },
+    {
+      "name": "Greensboro",
+      "lat": 37.26154419440085,
+      "lon": -79.36357230581326
+    }
+  ]
+}

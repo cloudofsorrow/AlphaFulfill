@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "protocol_id": "capability-nohuman-formal-v1",
+  "description": "Sequential Gemini, GPT and Grok no-human searches; basic_001–020; no validation; eval seed 111; three replicates per backbone.",
+  "replicates": [
+    "001",
+    "002",
+    "003"
+  ],
+  "models": [
+    {
+      "slug": "gemini-3-1-pro-preview",
+      "model": "gemini-3.1-pro-preview",
+      "args": [
+        "--no-stream",
+        "--llm-concurrency",
+        "10"
+      ]
+    },
+    {
+      "slug": "gpt-5-5",
+      "model": "gpt-5.5",
+      "args": [
+        "--reasoning-effort",
+        "low",
+        "--no-stream",
+        "--llm-concurrency",
+        "4"
+      ]
+    },
+    {
+      "slug": "grok-4",
+      "model": "grok-4",
+      "args": [
+        "--no-stream",
+        "--llm-concurrency",
+        "10"
+      ]
+    }
+  ],
+  "common_args": [
+    "--run-kind",
+    "formal",
+    "--experiment",
+    "01-capability/R-backbone-portability",
+    "--arm",
+    "no-human-formal-v1",
+    "--train-instances-dir",
+    "static/data/instances/basic_20",
+    "--pop-size",
+    "6",
+    "--n-presolve-init",
+    "4",
+    "--min-presolve-methods",
+    "4",
+    "--presolve-init-guidance",
+    "guided",
+    "--presolve-dispatch-context",
+    "contract",
+    "--presolve-offspring",
+    "2",
+    "--dispatch-offspring",
+    "2",
+    "--dispatch-adapt-batch-size",
+    "2",
+    "--adapt-concurrency",
+    "4",
+    "--eval-concurrency",
+    "4",
+    "--max-iters",
+    "20",
+    "--max-api-calls",
+    "200",
+    "--eval-seeds",
+    "111",
+    "--early-stop-min-iters",
+    "15",
+    "--early-stop-patience",
+    "3",
+    "--early-stop-tol",
+    "1e-6",
+    "--early-stop-relative-tol",
+    "0.001",
+    "--checker-model",
+    "deepseek-v4-pro",
+    "--checker-batch-size",
+    "16",
+    "--max-tokens",
+    "40000",
+    "--llm-timeout-seconds",
+    "1200",
+    "--llm-max-retries",
+    "10",
+    "--evaluation-timeout-seconds",
+    "600",
+    "--lp-solver",
+    "copt"
+  ],
+  "smoke_args": [
+    "--llm-smoke",
+    "--train-instances-dir",
+    "static/data/instances/basic_20",
+    "--eval-seeds",
+    "111",
+    "--max-tokens",
+    "40000",
+    "--llm-timeout-seconds",
+    "1200",
+    "--llm-max-retries",
+    "10",
+    "--lp-solver",
+    "copt"
+  ],
+  "data_protocol": {
+    "training_instances": "basic_001–020",
+    "validation": null,
+    "eval_seeds": [
+      111
+    ],
+    "held_out_test": "basic_081–100 (post-search only)",
+    "early_stopping_metric": "training mean cost",
+    "terminal_selection": "training-only; no validation selector"
+  }
+}

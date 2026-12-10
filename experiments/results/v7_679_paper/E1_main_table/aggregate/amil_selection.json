@@ -1,0 +1,5 @@
+{
+  "selection_rule": "minimum mean regret_vs_dlp on E1 5x10",
+  "algorithm_id": "amil_nu_0",
+  "mean_regret_vs_dlp": 1.0529608920055535
+}

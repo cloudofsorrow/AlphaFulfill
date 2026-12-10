@@ -1,0 +1,208 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      9,
+      15
+    ],
+    [
+      16
+    ],
+    [
+      12
+    ],
+    [
+      3
+    ],
+    [
+      5,
+      15
+    ],
+    [
+      6
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      11,
+      18
+    ],
+    [
+      10
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      8
+    ],
+    [
+      10,
+      12,
+      13,
+      16,
+      19
+    ],
+    [
+      3,
+      8,
+      16
+    ],
+    [
+      1,
+      7,
+      19
+    ],
+    [
+      18
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      6,
+      10,
+      11,
+      18
+    ],
+    [
+      13
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      9
+    ],
+    [
+      3,
+      12
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      17
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      11
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_057",
+  "timestamp": "2026-06-05T14:33:42.942967",
+  "seed": 57,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Tampa",
+      "lat": 27.950575,
+      "lon": -82.4571776,
+      "population": 352957
+    },
+    {
+      "name": "Detroit",
+      "lat": 42.331427000000005,
+      "lon": -83.0457538,
+      "population": 688701
+    },
+    {
+      "name": "Omaha",
+      "lat": 41.25236339999999,
+      "lon": -95.9979883,
+      "population": 434353
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028,
+      "population": 2195914
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 34.1083449,
+      "lon": -117.2897652,
+      "population": 213708
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "Plano",
+      "lat": 33.0198431,
+      "lon": -96.6988856,
+      "population": 274409
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Lexington-Fayette",
+      "lat": 37.59155220928564,
+      "lon": -83.22495305024732
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.085895543195555,
+      "lon": -95.95420868070742
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.90534712139954,
+      "lon": -117.178604298566
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998
+    }
+  ]
+}

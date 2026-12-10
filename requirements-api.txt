@@ -1,0 +1,2 @@
+# Only needed for the direct-SDK half of scripts/test_api.py.
+openai==1.77.0

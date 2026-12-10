@@ -1,0 +1,221 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      8,
+      11,
+      19
+    ],
+    [
+      13
+    ],
+    [
+      10,
+      11,
+      12,
+      14,
+      17
+    ],
+    [
+      6,
+      8,
+      12,
+      14
+    ],
+    [
+      1
+    ],
+    [
+      11
+    ],
+    [
+      3,
+      4,
+      12
+    ],
+    [
+      5,
+      7,
+      12,
+      15,
+      16
+    ],
+    [
+      10
+    ],
+    [
+      2,
+      18
+    ],
+    [
+      1,
+      5,
+      6,
+      7,
+      16
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      8,
+      17
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      7,
+      15,
+      16
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      16
+    ],
+    [
+      0,
+      13,
+      14
+    ],
+    [
+      8,
+      10,
+      19
+    ],
+    [
+      2
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      10,
+      12,
+      18
+    ],
+    [
+      6,
+      15
+    ],
+    [
+      0
+    ],
+    [
+      5
+    ],
+    [
+      0,
+      4,
+      7
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "china-kmeans",
+  "timestamp": "2026-05-21T16:52:53.462546",
+  "seed": 42,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "top",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Chongqing",
+      "lat": 29.6,
+      "lon": 106.5,
+      "population": 32000000
+    },
+    {
+      "name": "Shanghai",
+      "lat": 31.2,
+      "lon": 121.5,
+      "population": 24300000
+    },
+    {
+      "name": "Beijing",
+      "lat": 39.9,
+      "lon": 116.4,
+      "population": 21500000
+    },
+    {
+      "name": "Chengdu",
+      "lat": 30.7,
+      "lon": 104.1,
+      "population": 16600000
+    },
+    {
+      "name": "Guangzhou",
+      "lat": 23.1,
+      "lon": 113.3,
+      "population": 15000000
+    },
+    {
+      "name": "Shenzhen",
+      "lat": 22.5,
+      "lon": 114.1,
+      "population": 13000000
+    },
+    {
+      "name": "Xi'an",
+      "lat": 34.3,
+      "lon": 108.9,
+      "population": 13000000
+    },
+    {
+      "name": "Hangzhou",
+      "lat": 30.3,
+      "lon": 120.2,
+      "population": 12000000
+    },
+    {
+      "name": "Wuhan",
+      "lat": 30.6,
+      "lon": 114.3,
+      "population": 11200000
+    },
+    {
+      "name": "Nanjing",
+      "lat": 32.1,
+      "lon": 118.8,
+      "population": 9300000
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Chongqing",
+      "lat": 30.88831168831169,
+      "lon": 106.35974025974026
+    },
+    {
+      "name": "Hangzhou",
+      "lat": 31.038908450704227,
+      "lon": 119.36355633802818
+    },
+    {
+      "name": "Beijing",
+      "lat": 39.9,
+      "lon": 116.4
+    },
+    {
+      "name": "Guangzhou",
+      "lat": 22.821428571428573,
+      "lon": 113.67142857142856
+    }
+  ]
+}

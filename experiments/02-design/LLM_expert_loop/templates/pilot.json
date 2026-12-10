@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "name": "deepseek-2-review-1-pilot",
+  "generator_model": "deepseek-v4-pro",
+  "expert_model": "Astra (selected in Codex; wrapper does not invoke or switch it)",
+  "stage_ends": [2, 3],
+  "review_generations": [2],
+  "max_tags_per_review": 2,
+  "stage_timeout_seconds": 14400,
+  "stall_notice_seconds": 1800,
+  "runner_args": [
+    "--backend", "api", "--model", "deepseek-v4-pro",
+    "--checker-model", "deepseek-v4-pro",
+    "--train-instances-dir", "static/data/instances/basic_20",
+    "--eval-seeds", "111", "--evolution-seed", "2026111101",
+    "--pop-size", "3", "--elite-size", "1",
+    "--n-presolve-init", "1", "--min-presolve-methods", "1",
+    "--presolve-offspring", "1", "--dispatch-offspring", "1",
+    "--dispatch-adapt-batch-size", "1",
+    "--llm-concurrency", "2", "--adapt-concurrency", "1",
+    "--eval-concurrency", "2", "--max-api-calls", "20",
+    "--evaluation-timeout-seconds", "600",
+    "--llm-timeout-seconds", "1200", "--llm-max-retries", "3",
+    "--max-tokens", "80000", "--stream", "--disable-early-stopping",
+    "--run-kind", "pilot", "--experiment", "02-design/LLM_expert_loop",
+    "--arm", "astra-expert", "--replicate", "001"
+  ]
+}

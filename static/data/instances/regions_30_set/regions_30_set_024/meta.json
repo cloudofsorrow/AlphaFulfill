@@ -1,0 +1,331 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      15
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      11,
+      19
+    ],
+    [
+      17
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      14
+    ],
+    [
+      0,
+      4,
+      11,
+      16
+    ],
+    [
+      0
+    ],
+    [
+      11
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      7,
+      16
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      8
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      4
+    ],
+    [
+      3,
+      13,
+      14
+    ],
+    [
+      3,
+      10,
+      14
+    ],
+    [
+      6,
+      9,
+      14,
+      16
+    ],
+    [
+      2
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      13
+    ],
+    [
+      4,
+      5,
+      17
+    ],
+    [
+      4,
+      6,
+      7
+    ],
+    [
+      6,
+      16
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "regions_30_set_024",
+  "timestamp": "2026-06-05T14:33:43.705050",
+  "seed": 24,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    },
+    {
+      "name": "Lubbock",
+      "lat": 33.5778631,
+      "lon": -101.8551665,
+      "population": 239538
+    },
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Lincoln",
+      "lat": 40.8257625,
+      "lon": -96.6851982,
+      "population": 268738
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068,
+      "population": 214237
+    },
+    {
+      "name": "Albuquerque",
+      "lat": 35.0853336,
+      "lon": -106.6055534,
+      "population": 556495
+    },
+    {
+      "name": "San Francisco",
+      "lat": 37.7749295,
+      "lon": -122.4194155,
+      "population": 837442
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Garland",
+      "lat": 32.912624,
+      "lon": -96.6388833,
+      "population": 234566
+    },
+    {
+      "name": "Riverside",
+      "lat": 33.9533487,
+      "lon": -117.3961564,
+      "population": 316619
+    },
+    {
+      "name": "North Las Vegas",
+      "lat": 36.1988592,
+      "lon": -115.1175013,
+      "population": 226877
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Bakersfield",
+      "lat": 35.3732921,
+      "lon": -119.0187125,
+      "population": 363630
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "Winston-Salem",
+      "lat": 36.0998596,
+      "lon": -80.24421600000001,
+      "population": 236441
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    },
+    {
+      "name": "Arlington",
+      "lat": 32.735687,
+      "lon": -97.1080656,
+      "population": 379577
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276,
+      "population": 610613
+    },
+    {
+      "name": "Aurora",
+      "lat": 39.729431899999994,
+      "lon": -104.8319195,
+      "population": 345803
+    },
+    {
+      "name": "Newark",
+      "lat": 40.735657,
+      "lon": -74.1723667,
+      "population": 278427
+    },
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7554883,
+      "lon": -97.3307658,
+      "population": 792727
+    },
+    {
+      "name": "St. Petersburg",
+      "lat": 27.773056,
+      "lon": -82.64,
+      "population": 249688
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382082,
+      "lon": -121.88632859999998,
+      "population": 998537
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Oklahoma City",
+      "lat": 35.54039086099553,
+      "lon": -97.1680896531305
+    },
+    {
+      "name": "San Jose",
+      "lat": 38.27309166148335,
+      "lon": -119.91968270548405
+    },
+    {
+      "name": "Winston-Salem",
+      "lat": 36.38476678646794,
+      "lon": -81.50819593514225
+    },
+    {
+      "name": "Albuquerque",
+      "lat": 36.85215949330327,
+      "lon": -106.54666227689611
+    }
+  ]
+}

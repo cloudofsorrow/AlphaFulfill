@@ -1,0 +1,340 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      10,
+      15
+    ],
+    [
+      9
+    ],
+    [
+      3,
+      5,
+      8,
+      15,
+      16
+    ],
+    [
+      3,
+      15,
+      19
+    ],
+    [
+      2,
+      5,
+      11
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3
+    ],
+    [
+      12
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      3,
+      12,
+      14,
+      17,
+      19
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      0,
+      7,
+      15,
+      18
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      4,
+      14,
+      18,
+      19
+    ],
+    [
+      16
+    ],
+    [
+      0
+    ],
+    [
+      1,
+      5,
+      8
+    ],
+    [
+      0,
+      17
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11
+    ],
+    [
+      6
+    ],
+    [
+      3,
+      4,
+      9
+    ],
+    [
+      8,
+      14,
+      16,
+      17
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      17
+    ],
+    [
+      1,
+      9
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "regions_30_set_047",
+  "timestamp": "2026-06-05T14:33:43.898680",
+  "seed": 47,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Baton Rouge",
+      "lat": 30.458282899999997,
+      "lon": -91.1403196,
+      "population": 229426
+    },
+    {
+      "name": "Reno",
+      "lat": 39.5296329,
+      "lon": -119.8138027,
+      "population": 233294
+    },
+    {
+      "name": "North Las Vegas",
+      "lat": 36.1988592,
+      "lon": -115.1175013,
+      "population": 226877
+    },
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4483771,
+      "lon": -112.0740373,
+      "population": 1513367
+    },
+    {
+      "name": "Norfolk",
+      "lat": 36.8507689,
+      "lon": -76.28587259999999,
+      "population": 246139
+    },
+    {
+      "name": "Glendale",
+      "lat": 33.538652299999995,
+      "lon": -112.1859866,
+      "population": 234632
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522342,
+      "lon": -118.24368490000002,
+      "population": 3884307
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Detroit",
+      "lat": 42.331427000000005,
+      "lon": -83.0457538,
+      "population": 688701
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736,
+      "population": 599164
+    },
+    {
+      "name": "Garland",
+      "lat": 32.912624,
+      "lon": -96.6388833,
+      "population": 234566
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    },
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999,
+      "population": 8405837
+    },
+    {
+      "name": "Hialeah",
+      "lat": 25.8575963,
+      "lon": -80.2781057,
+      "population": 233394
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 30.3321838,
+      "lon": -81.655651,
+      "population": 842583
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068,
+      "population": 214237
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "El Paso",
+      "lat": 31.7775757,
+      "lon": -106.4424559,
+      "population": 674433
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "Corpus Christi",
+      "lat": 27.800582799999997,
+      "lon": -97.396381,
+      "population": 316381
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 34.1083449,
+      "lon": -117.2897652,
+      "population": 213708
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 40.398357218123536,
+      "lon": -74.51781262462008
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 34.22502402273735,
+      "lon": -115.29825221775913
+    },
+    {
+      "name": "Atlanta",
+      "lat": 31.53807706812452,
+      "lon": -86.98792267086013
+    },
+    {
+      "name": "Detroit",
+      "lat": 42.018564535484565,
+      "lon": -85.47186611841819
+    }
+  ]
+}

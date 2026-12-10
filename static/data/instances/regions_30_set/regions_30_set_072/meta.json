@@ -1,0 +1,333 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      0,
+      7,
+      10
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      4,
+      6,
+      14,
+      16,
+      18
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      5
+    ],
+    [
+      19
+    ],
+    [
+      3,
+      10,
+      18
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      15
+    ],
+    [
+      3
+    ],
+    [
+      10
+    ],
+    [
+      1,
+      8,
+      10
+    ],
+    [
+      16,
+      19
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7
+    ],
+    [
+      2,
+      14,
+      17
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      14
+    ],
+    [
+      2,
+      16,
+      18
+    ],
+    [
+      2,
+      15,
+      17
+    ],
+    [
+      8
+    ],
+    [
+      7,
+      11,
+      15
+    ],
+    [
+      1
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "regions_30_set_072",
+  "timestamp": "2026-06-05T14:33:44.118302",
+  "seed": 72,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7554883,
+      "lon": -97.3307658,
+      "population": 792727
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736,
+      "population": 599164
+    },
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "Baton Rouge",
+      "lat": 30.458282899999997,
+      "lon": -91.1403196,
+      "population": 229426
+    },
+    {
+      "name": "Winston-Salem",
+      "lat": 36.0998596,
+      "lon": -80.24421600000001,
+      "population": 236441
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522342,
+      "lon": -118.24368490000002,
+      "population": 3884307
+    },
+    {
+      "name": "Fort Wayne",
+      "lat": 41.079273,
+      "lon": -85.13935129999999,
+      "population": 256496
+    },
+    {
+      "name": "Boston",
+      "lat": 42.3600825,
+      "lon": -71.0588801,
+      "population": 645966
+    },
+    {
+      "name": "Long Beach",
+      "lat": 33.770050399999995,
+      "lon": -118.1937395,
+      "population": 469428
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4483771,
+      "lon": -112.0740373,
+      "population": 1513367
+    },
+    {
+      "name": "Garland",
+      "lat": 32.912624,
+      "lon": -96.6388833,
+      "population": 234566
+    },
+    {
+      "name": "El Paso",
+      "lat": 31.7775757,
+      "lon": -106.4424559,
+      "population": 674433
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068,
+      "population": 214237
+    },
+    {
+      "name": "Gilbert",
+      "lat": 33.3528264,
+      "lon": -111.789027,
+      "population": 229972
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382082,
+      "lon": -121.88632859999998,
+      "population": 998537
+    },
+    {
+      "name": "Cincinnati",
+      "lat": 39.1031182,
+      "lon": -84.5120196,
+      "population": 297517
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "St. Petersburg",
+      "lat": 27.773056,
+      "lon": -82.64,
+      "population": 249688
+    },
+    {
+      "name": "Laredo",
+      "lat": 27.530567100000003,
+      "lon": -99.4803241,
+      "population": 248142
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.9525839,
+      "lon": -75.1652215,
+      "population": 1553165
+    },
+    {
+      "name": "Austin",
+      "lat": 30.267153000000004,
+      "lon": -97.7430608,
+      "population": 885400
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Los Angeles",
+      "lat": 35.54659657264818,
+      "lon": -117.47707898114861
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.43550387287002,
+      "lon": -84.92827813297984
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 40.558667018266405,
+      "lon": -75.36798840840358
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.27792598540627,
+      "lon": -98.51315029756137
+    }
+  ]
+}

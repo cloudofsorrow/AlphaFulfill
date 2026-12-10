@@ -1,0 +1,218 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      3,
+      4,
+      10,
+      14,
+      15
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      10
+    ],
+    [
+      1,
+      6,
+      17
+    ],
+    [
+      2,
+      15,
+      16
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      4,
+      9,
+      13,
+      17
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      16
+    ],
+    [
+      12
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      6,
+      12
+    ],
+    [
+      9
+    ],
+    [
+      2
+    ],
+    [
+      14
+    ],
+    [
+      1,
+      11,
+      15
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      6
+    ],
+    [
+      11,
+      13,
+      16,
+      17,
+      18,
+      19
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      1,
+      4,
+      15
+    ],
+    [
+      4,
+      8,
+      18
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      7
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      3
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_010",
+  "timestamp": "2026-06-05T14:33:42.547357",
+  "seed": 10,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801,
+      "population": 653450
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Miami",
+      "lat": 25.7616798,
+      "lon": -80.1917902,
+      "population": 417650
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Newark",
+      "lat": 40.735657,
+      "lon": -74.1723667,
+      "population": 278427
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028,
+      "population": 2195914
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Omaha",
+      "lat": 41.25236339999999,
+      "lon": -95.9979883,
+      "population": 434353
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.3473608555287,
+      "lon": -79.55285071677193
+    },
+    {
+      "name": "Mesa",
+      "lat": 34.39088748433659,
+      "lon": -113.00270303882368
+    },
+    {
+      "name": "Memphis",
+      "lat": 38.58936667483005,
+      "lon": -91.87172657881038
+    }
+  ]
+}

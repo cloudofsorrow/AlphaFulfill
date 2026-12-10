@@ -1,0 +1,206 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4,
+      6
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      11
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2
+    ],
+    [
+      10
+    ],
+    [
+      18
+    ],
+    [
+      3,
+      10,
+      14
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      6,
+      19
+    ],
+    [
+      5,
+      11,
+      19
+    ],
+    [
+      7
+    ],
+    [
+      1,
+      19
+    ],
+    [
+      8,
+      11,
+      16
+    ],
+    [
+      0,
+      17
+    ],
+    [
+      4
+    ],
+    [
+      14
+    ],
+    [
+      16
+    ],
+    [
+      1
+    ],
+    [
+      13
+    ],
+    [
+      3,
+      12,
+      19
+    ],
+    [
+      9
+    ],
+    [
+      10,
+      15,
+      18
+    ],
+    [
+      0,
+      12,
+      15
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "basic_038",
+  "timestamp": "2026-06-05T14:25:08.096679",
+  "seed": 38,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Corpus Christi",
+      "lat": 27.800582799999997,
+      "lon": -97.396381,
+      "population": 316381
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    },
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7554883,
+      "lon": -97.3307658,
+      "population": 792727
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    },
+    {
+      "name": "Detroit",
+      "lat": 42.331427000000005,
+      "lon": -83.0457538,
+      "population": 688701
+    },
+    {
+      "name": "Hialeah",
+      "lat": 25.8575963,
+      "lon": -80.2781057,
+      "population": 233394
+    },
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Hialeah",
+      "lat": 31.279709680831527,
+      "lon": -78.29493966371925
+    },
+    {
+      "name": "Oakland",
+      "lat": 35.98160215600954,
+      "lon": -120.270377922583
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 34.31224699524915,
+      "lon": -99.04492532719036
+    },
+    {
+      "name": "Detroit",
+      "lat": 43.117578689105954,
+      "lon": -86.05698078047325
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "threshold_eligible_count": 512,
+  "selected_count": 258,
+  "reduction_fraction": 0.49609375,
+  "historical_per_run": 5,
+  "rule": {
+    "rule": "all last-archived-population members plus up to 5 non-member eligible candidates with lowest training cost",
+    "historical_per_run": 5,
+    "sampling_is_random": false,
+    "inference": "descriptive sampled evaluation; not a full-search Q(B) probability"
+  },
+  "per_run": [
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-20261027/runs/deepseek-flash-001",
+      "model": "deepseek-flash",
+      "arm": "whole-policy",
+      "final_population_count": 1,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 1,
+      "selected_ids": [
+        1
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-20261027/runs/deepseek-flash-002",
+      "model": "deepseek-flash",
+      "arm": "whole-policy",
+      "final_population_count": 1,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 1,
+      "selected_ids": [
+        1
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-20261027/runs/deepseek-flash-003",
+      "model": "deepseek-flash",
+      "arm": "whole-policy",
+      "final_population_count": 1,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 1,
+      "selected_ids": [
+        1
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-funded-r1/runs/deepseek-flash-001",
+      "model": "deepseek-flash",
+      "arm": "whole-policy",
+      "final_population_count": 1,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 1,
+      "selected_ids": [
+        1
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-funded-r1/runs/deepseek-flash-002",
+      "model": "deepseek-flash",
+      "arm": "whole-policy",
+      "final_population_count": 1,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 1,
+      "selected_ids": [
+        1
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-flash-funded-r1/runs/deepseek-flash-003",
+      "model": "deepseek-flash",
+      "arm": "whole-policy",
+      "final_population_count": 1,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 1,
+      "selected_ids": [
+        1
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-v4-pro-funded-r1/runs/deepseek-v4-pro-001",
+      "model": "deepseek-v4-pro",
+      "arm": "whole-policy",
+      "final_population_count": 6,
+      "historical_sample_count": 1,
+      "evaluated_candidate_count": 7,
+      "selected_ids": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-v4-pro-funded-r1/runs/deepseek-v4-pro-002",
+      "model": "deepseek-v4-pro",
+      "arm": "whole-policy",
+      "final_population_count": 6,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 6,
+      "selected_ids": [
+        1,
+        3,
+        5,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-deepseek-v4-pro-funded-r1/runs/deepseek-v4-pro-003",
+      "model": "deepseek-v4-pro",
+      "arm": "whole-policy",
+      "final_population_count": 4,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 4,
+      "selected_ids": [
+        1,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gemini-20261028/runs/gemini-3-1-pro-preview-001",
+      "model": "gemini-3.1-pro-preview",
+      "arm": "whole-policy",
+      "final_population_count": 6,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 11,
+      "selected_ids": [
+        32,
+        41,
+        45,
+        46,
+        47,
+        49,
+        51,
+        52,
+        53,
+        54,
+        56
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gemini-20261028/runs/gemini-3-1-pro-preview-002",
+      "model": "gemini-3.1-pro-preview",
+      "arm": "whole-policy",
+      "final_population_count": 6,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 6,
+      "selected_ids": [
+        64,
+        81,
+        91,
+        93,
+        103,
+        106
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gemini-retry-20261029/runs/gemini-3-1-pro-preview-001",
+      "model": "gemini-3.1-pro-preview",
+      "arm": "whole-policy",
+      "final_population_count": 3,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 8,
+      "selected_ids": [
+        1,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gpt55-20261023-001/runs/gpt-5-5-001",
+      "model": "gpt-5.5",
+      "arm": "whole-policy",
+      "final_population_count": 6,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 6,
+      "selected_ids": [
+        138,
+        139,
+        143,
+        145,
+        146,
+        147
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gpt55-20261027-002-003/runs/gpt-5-5-002",
+      "model": "gpt-5.5",
+      "arm": "whole-policy",
+      "final_population_count": 6,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 6,
+      "selected_ids": [
+        30,
+        58,
+        94,
+        103,
+        112,
+        115
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/free-policy-nohuman-gpt55-20261027-002-003/runs/gpt-5-5-003",
+      "model": "gpt-5.5",
+      "arm": "whole-policy",
+      "final_population_count": 6,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 6,
+      "selected_ids": [
+        138,
+        139,
+        142,
+        145,
+        146,
+        148
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gemini-two-stage-free-2x2-updated-prompt-20261029/runs/gemini-3-1-pro-preview-two-stage-001",
+      "model": "gemini-3.1-pro-preview",
+      "arm": "two-stage",
+      "final_population_count": 10,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 15,
+      "selected_ids": [
+        68,
+        137,
+        157,
+        158,
+        159,
+        179,
+        183,
+        193,
+        212,
+        218,
+        251,
+        256,
+        276,
+        290,
+        294
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gemini-two-stage-free-2x2-updated-prompt-20261029/runs/gemini-3-1-pro-preview-two-stage-002",
+      "model": "gemini-3.1-pro-preview",
+      "arm": "two-stage",
+      "final_population_count": 10,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 15,
+      "selected_ids": [
+        114,
+        192,
+        202,
+        203,
+        222,
+        241,
+        260,
+        262,
+        266,
+        280,
+        281,
+        297,
+        298,
+        299,
+        301
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-free-pop4-api100-baseline-prompt-v2-20261105/free-001",
+      "model": "gpt-6.1-sol",
+      "arm": "whole-policy",
+      "final_population_count": 12,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 12,
+      "selected_ids": [
+        64,
+        68,
+        79,
+        85,
+        86,
+        88,
+        90,
+        93,
+        96,
+        97,
+        98,
+        100
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-free-pop4-api289-baseline-20261104/free-001",
+      "model": "gpt-6.1-sol",
+      "arm": "whole-policy",
+      "final_population_count": 12,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 12,
+      "selected_ids": [
+        127,
+        128,
+        141,
+        175,
+        181,
+        200,
+        204,
+        213,
+        245,
+        253,
+        256,
+        272
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-paired-20261103/free-001",
+      "model": "gpt-6.1-sol",
+      "arm": "whole-policy",
+      "final_population_count": 12,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 12,
+      "selected_ids": [
+        150,
+        172,
+        270,
+        285,
+        358,
+        368,
+        373,
+        389,
+        396,
+        398,
+        402,
+        410
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-paired-20261103/two-stage-001",
+      "model": "gpt-6.1-sol",
+      "arm": "two-stage",
+      "final_population_count": 11,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 16,
+      "selected_ids": [
+        77,
+        84,
+        85,
+        86,
+        87,
+        92,
+        97,
+        99,
+        101,
+        103,
+        153,
+        163,
+        175,
+        176,
+        183,
+        187
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-two-stage-init12-api100-20261105/two-stage-001",
+      "model": "gpt-6.1-sol",
+      "arm": "two-stage",
+      "final_population_count": 3,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 8,
+      "selected_ids": [
+        1,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-two-stage-free-2x2-updated-prompt-20261102/runs/gpt-6.1-sol-two-stage-001",
+      "model": "gpt-6.1-sol",
+      "arm": "two-stage",
+      "final_population_count": 9,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 14,
+      "selected_ids": [
+        46,
+        77,
+        84,
+        85,
+        86,
+        87,
+        92,
+        94,
+        97,
+        99,
+        101,
+        102,
+        103,
+        105
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/high-reasoning-gpt55-two-stage-free-20261029/runs/gpt-5-5-two-stage-001",
+      "model": "gpt-5.5",
+      "arm": "two-stage",
+      "final_population_count": 11,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 16,
+      "selected_ids": [
+        7,
+        9,
+        13,
+        43,
+        45,
+        74,
+        83,
+        85,
+        110,
+        118,
+        119,
+        120,
+        122,
+        125,
+        134,
+        144
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/medium-gpt55-two-stage-free-2x2-20261029/runs/gpt-5-5-free-001",
+      "model": "gpt-5.5",
+      "arm": "whole-policy",
+      "final_population_count": 12,
+      "historical_sample_count": 0,
+      "evaluated_candidate_count": 12,
+      "selected_ids": [
+        186,
+        198,
+        204,
+        205,
+        214,
+        217,
+        222,
+        230,
+        239,
+        252,
+        259,
+        262
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/medium-gpt55-two-stage-free-2x2-20261029/runs/gpt-5-5-two-stage-001",
+      "model": "gpt-5.5",
+      "arm": "two-stage",
+      "final_population_count": 9,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 14,
+      "selected_ids": [
+        61,
+        80,
+        159,
+        179,
+        202,
+        239,
+        259,
+        260,
+        278,
+        280,
+        318,
+        319,
+        320,
+        357
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/medium-gpt55-two-stage-free-2x2-20261029/runs/gpt-5-5-two-stage-002",
+      "model": "gpt-5.5",
+      "arm": "two-stage",
+      "final_population_count": 10,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 15,
+      "selected_ids": [
+        153,
+        226,
+        241,
+        250,
+        272,
+        273,
+        275,
+        276,
+        292,
+        328,
+        330,
+        332,
+        343,
+        350,
+        351
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/two-stage-exploration-oldcfg-gpt55-5gen-20261028/runs/gpt-5-5-001",
+      "model": "gpt-5.5",
+      "arm": "two-stage",
+      "final_population_count": 11,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 16,
+      "selected_ids": [
+        43,
+        61,
+        78,
+        79,
+        81,
+        82,
+        92,
+        93,
+        98,
+        105,
+        109,
+        116,
+        118,
+        119,
+        121,
+        123
+      ]
+    },
+    {
+      "run_dir": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/two-stage-exploration-oldcfg-gpt55-long-20261028/runs/gpt-5-5-001",
+      "model": "gpt-5.5",
+      "arm": "two-stage",
+      "final_population_count": 10,
+      "historical_sample_count": 5,
+      "evaluated_candidate_count": 15,
+      "selected_ids": [
+        170,
+        172,
+        190,
+        192,
+        193,
+        195,
+        196,
+        217,
+        233,
+        263,
+        265,
+        332,
+        334,
+        344,
+        366
+      ]
+    }
+  ]
+}

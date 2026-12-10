@@ -1,0 +1,9 @@
+tier,algorithm,mode,normalized_cost,virtual_unit_rate,runs,failures
+small_few,v7dir_our_method,frozen,0.9237565131555044,0.050800590816959014,250,0
+small_few,v7dir_our_method,represolve,0.9260944091934995,0.05730990125121207,250,0
+small_many,v7dir_our_method,frozen,0.9241938126319738,0.05051806064228104,250,0
+small_many,v7dir_our_method,represolve,0.9269904092299465,0.05732990648538083,250,0
+large_few,v7dir_our_method,frozen,0.914542129188596,0.063625641842918,250,0
+large_few,v7dir_our_method,represolve,0.9168480174036425,0.07407445914467317,250,0
+large_many,v7dir_our_method,frozen,0.9170515291581708,0.05855648958157582,250,0
+large_many,v7dir_our_method,represolve,0.9215006587643583,0.071480107678386,250,0

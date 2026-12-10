@@ -1,0 +1,332 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      8,
+      15
+    ],
+    [
+      1
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      15,
+      16
+    ],
+    [
+      16
+    ],
+    [
+      13
+    ],
+    [
+      4,
+      19
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      15
+    ],
+    [
+      4,
+      5,
+      11,
+      16,
+      18
+    ],
+    [
+      4
+    ],
+    [
+      11,
+      19
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      5,
+      9
+    ],
+    [
+      3,
+      14,
+      18,
+      19
+    ],
+    [
+      19
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      18
+    ],
+    [
+      0,
+      18
+    ],
+    [
+      0,
+      4,
+      15
+    ],
+    [
+      7
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      12,
+      15
+    ],
+    [
+      9,
+      16,
+      19
+    ],
+    [
+      10
+    ],
+    [
+      1,
+      17
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "regions_30_set_016",
+  "timestamp": "2026-06-05T14:33:43.631951",
+  "seed": 16,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "New Orleans",
+      "lat": 29.9510658,
+      "lon": -90.0715323,
+      "population": 378715
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    },
+    {
+      "name": "Cincinnati",
+      "lat": 39.1031182,
+      "lon": -84.5120196,
+      "population": 297517
+    },
+    {
+      "name": "Reno",
+      "lat": 39.5296329,
+      "lon": -119.8138027,
+      "population": 233294
+    },
+    {
+      "name": "Raleigh",
+      "lat": 35.7795897,
+      "lon": -78.6381787,
+      "population": 431746
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382082,
+      "lon": -121.88632859999998,
+      "population": 998537
+    },
+    {
+      "name": "Cleveland",
+      "lat": 41.49932,
+      "lon": -81.6943605,
+      "population": 390113
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068,
+      "population": 214237
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276,
+      "population": 610613
+    },
+    {
+      "name": "Stockton",
+      "lat": 37.9577016,
+      "lon": -121.29077959999998,
+      "population": 298118
+    },
+    {
+      "name": "St. Louis",
+      "lat": 38.6270025,
+      "lon": -90.1994042,
+      "population": 318416
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Baton Rouge",
+      "lat": 30.458282899999997,
+      "lon": -91.1403196,
+      "population": 229426
+    },
+    {
+      "name": "Winston-Salem",
+      "lat": 36.0998596,
+      "lon": -80.24421600000001,
+      "population": 236441
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.7468422,
+      "lon": -119.7725868,
+      "population": 509924
+    },
+    {
+      "name": "San Francisco",
+      "lat": 37.7749295,
+      "lon": -122.4194155,
+      "population": 837442
+    },
+    {
+      "name": "Plano",
+      "lat": 33.0198431,
+      "lon": -96.6988856,
+      "population": 274409
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4483771,
+      "lon": -112.0740373,
+      "population": 1513367
+    },
+    {
+      "name": "Arlington",
+      "lat": 32.735687,
+      "lon": -97.1080656,
+      "population": 379577
+    },
+    {
+      "name": "Newark",
+      "lat": 40.735657,
+      "lon": -74.1723667,
+      "population": 278427
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 39.768403,
+      "lon": -86.158068,
+      "population": 843393
+    },
+    {
+      "name": "Austin",
+      "lat": 30.267153000000004,
+      "lon": -97.7430608,
+      "population": 885400
+    },
+    {
+      "name": "Garland",
+      "lat": 32.912624,
+      "lon": -96.6388833,
+      "population": 234566
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Winston-Salem",
+      "lat": 38.6359372432528,
+      "lon": -80.85877576890397
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 33.56675329006443,
+      "lon": -114.76450515971277
+    },
+    {
+      "name": "Plano",
+      "lat": 33.49606925864665,
+      "lon": -95.30138302837368
+    },
+    {
+      "name": "Stockton",
+      "lat": 38.01929695965457,
+      "lon": -121.07522702018616
+    }
+  ]
+}

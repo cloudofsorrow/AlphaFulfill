@@ -1,0 +1,329 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      6
+    ],
+    [
+      14
+    ],
+    [
+      8,
+      10,
+      12,
+      13,
+      19
+    ],
+    [
+      15
+    ],
+    [
+      8
+    ],
+    [
+      12
+    ],
+    [
+      4
+    ],
+    [
+      3,
+      17
+    ],
+    [
+      0
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      2
+    ],
+    [
+      16
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      13
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      4,
+      5,
+      6,
+      12,
+      15
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      0,
+      2,
+      13,
+      14
+    ],
+    [
+      11,
+      18
+    ],
+    [
+      7
+    ],
+    [
+      17
+    ],
+    [
+      5
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      4,
+      12,
+      19
+    ],
+    [
+      6,
+      9,
+      17
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "regions_30_set_070",
+  "timestamp": "2026-06-05T14:33:44.101797",
+  "seed": 70,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "New Orleans",
+      "lat": 29.9510658,
+      "lon": -90.0715323,
+      "population": 378715
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Reno",
+      "lat": 39.5296329,
+      "lon": -119.8138027,
+      "population": 233294
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736,
+      "population": 599164
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.7468422,
+      "lon": -119.7725868,
+      "population": 509924
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    },
+    {
+      "name": "Gilbert",
+      "lat": 33.3528264,
+      "lon": -111.789027,
+      "population": 229972
+    },
+    {
+      "name": "Stockton",
+      "lat": 37.9577016,
+      "lon": -121.29077959999998,
+      "population": 298118
+    },
+    {
+      "name": "Lincoln",
+      "lat": 40.8257625,
+      "lon": -96.6851982,
+      "population": 268738
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "Toledo",
+      "lat": 41.6639383,
+      "lon": -83.555212,
+      "population": 282313
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    },
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    },
+    {
+      "name": "Richmond",
+      "lat": 37.5407246,
+      "lon": -77.4360481,
+      "population": 214114
+    },
+    {
+      "name": "Bakersfield",
+      "lat": 35.3732921,
+      "lon": -119.0187125,
+      "population": 363630
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "Aurora",
+      "lat": 39.729431899999994,
+      "lon": -104.8319195,
+      "population": 345803
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028,
+      "population": 2195914
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "El Paso",
+      "lat": 31.7775757,
+      "lon": -106.4424559,
+      "population": 674433
+    },
+    {
+      "name": "Raleigh",
+      "lat": 35.7795897,
+      "lon": -78.6381787,
+      "population": 431746
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382082,
+      "lon": -121.88632859999998,
+      "population": 998537
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Fort Wayne",
+      "lat": 41.079273,
+      "lon": -85.13935129999999,
+      "population": 256496
+    },
+    {
+      "name": "Riverside",
+      "lat": 33.9533487,
+      "lon": -117.3961564,
+      "population": 316619
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Fresno",
+      "lat": 36.302446773776055,
+      "lon": -119.98422976752703
+    },
+    {
+      "name": "Fort Wayne",
+      "lat": 40.10773086654527,
+      "lon": -84.58589866759259
+    },
+    {
+      "name": "Irving",
+      "lat": 32.1858876509319,
+      "lon": -95.29619698113923
+    },
+    {
+      "name": "El Paso",
+      "lat": 33.66108498890461,
+      "lon": -108.14921076429255
+    }
+  ]
+}

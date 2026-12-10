@@ -1,0 +1,341 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      5,
+      6,
+      15,
+      19
+    ],
+    [
+      15
+    ],
+    [
+      0,
+      6,
+      13
+    ],
+    [
+      0,
+      8,
+      15,
+      17
+    ],
+    [
+      7
+    ],
+    [
+      19
+    ],
+    [
+      16
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      1
+    ],
+    [
+      11
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      17
+    ],
+    [
+      2,
+      7,
+      8
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      4,
+      7,
+      10,
+      12,
+      14,
+      15,
+      16
+    ],
+    [
+      8
+    ],
+    [
+      0,
+      1,
+      12
+    ],
+    [
+      0,
+      2,
+      5,
+      7,
+      19
+    ],
+    [
+      2
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      18
+    ],
+    [
+      7,
+      8,
+      11,
+      17,
+      18
+    ],
+    [
+      1,
+      2,
+      4,
+      18
+    ],
+    [
+      9
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "regions_30_set_051",
+  "timestamp": "2026-06-05T14:33:43.930458",
+  "seed": 51,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Miami",
+      "lat": 25.7616798,
+      "lon": -80.1917902,
+      "population": 417650
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 39.768403,
+      "lon": -86.158068,
+      "population": 843393
+    },
+    {
+      "name": "Irvine",
+      "lat": 33.6839473,
+      "lon": -117.7946942,
+      "population": 236716
+    },
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    },
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801,
+      "population": 653450
+    },
+    {
+      "name": "Durham",
+      "lat": 35.99403289999999,
+      "lon": -78.898619,
+      "population": 245475
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.9525839,
+      "lon": -75.1652215,
+      "population": 1553165
+    },
+    {
+      "name": "Norfolk",
+      "lat": 36.8507689,
+      "lon": -76.28587259999999,
+      "population": 246139
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    },
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    },
+    {
+      "name": "Gilbert",
+      "lat": 33.3528264,
+      "lon": -111.789027,
+      "population": 229972
+    },
+    {
+      "name": "St. Louis",
+      "lat": 38.6270025,
+      "lon": -90.1994042,
+      "population": 318416
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    },
+    {
+      "name": "Cleveland",
+      "lat": 41.49932,
+      "lon": -81.6943605,
+      "population": 390113
+    },
+    {
+      "name": "Bakersfield",
+      "lat": 35.3732921,
+      "lon": -119.0187125,
+      "population": 363630
+    },
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999,
+      "population": 8405837
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "Greensboro",
+      "lat": 36.0726354,
+      "lon": -79.79197540000001,
+      "population": 279639
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 30.3321838,
+      "lon": -81.655651,
+      "population": 842583
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "Lubbock",
+      "lat": 33.5778631,
+      "lon": -101.8551665,
+      "population": 239538
+    },
+    {
+      "name": "Newark",
+      "lat": 40.735657,
+      "lon": -74.1723667,
+      "population": 278427
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Baton Rouge",
+      "lat": 30.458282899999997,
+      "lon": -91.1403196,
+      "population": 229426
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 34.1083449,
+      "lon": -117.2897652,
+      "population": 213708
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Newark",
+      "lat": 40.51531595150518,
+      "lon": -74.23185533254158
+    },
+    {
+      "name": "Henderson",
+      "lat": 34.280009538119074,
+      "lon": -114.75911154241143
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 40.16808094601384,
+      "lon": -87.4409456648164
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 31.813628813138507,
+      "lon": -81.54199898154857
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      18
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      2,
+      3,
+      4,
+      7,
+      12,
+      16
+    ],
+    [
+      0
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      17
+    ],
+    [
+      8
+    ],
+    [
+      0,
+      13,
+      15,
+      17
+    ],
+    [
+      6,
+      10,
+      18,
+      19
+    ],
+    [
+      6
+    ],
+    [
+      15
+    ],
+    [
+      3,
+      5,
+      7,
+      13
+    ],
+    [
+      5
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      11
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      14
+    ],
+    [
+      7,
+      8,
+      9,
+      12,
+      13
+    ],
+    [
+      1,
+      2,
+      6
+    ],
+    [
+      12,
+      19
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      9
+    ],
+    [
+      1,
+      5,
+      17
+    ],
+    [
+      12
+    ],
+    [
+      2,
+      5,
+      10,
+      11,
+      13,
+      14,
+      16
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "test_concentrated_10r_5f_20i_s2003",
+  "timestamp": "2026-06-14T22:10:52.249389",
+  "seed": 2003,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "top",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Boston",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "population": 675000
+    },
+    {
+      "name": "Portland",
+      "lat": 45.5152,
+      "lon": -122.6784,
+      "population": 650000
+    },
+    {
+      "name": "Newark",
+      "lat": 40.7357,
+      "lon": -74.1724,
+      "population": 280000
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7282,
+      "lon": -74.0776,
+      "population": 260000
+    },
+    {
+      "name": "Rochester",
+      "lat": 43.1566,
+      "lon": -77.6088,
+      "population": 210000
+    },
+    {
+      "name": "Worcester",
+      "lat": 42.2626,
+      "lon": -71.8023,
+      "population": 200000
+    },
+    {
+      "name": "Bridgeport",
+      "lat": 41.1865,
+      "lon": -73.1952,
+      "population": 150000
+    },
+    {
+      "name": "New Haven",
+      "lat": 41.3083,
+      "lon": -72.9279,
+      "population": 130000
+    },
+    {
+      "name": "Hartford",
+      "lat": 41.7658,
+      "lon": -72.6734,
+      "population": 120000
+    },
+    {
+      "name": "Trenton",
+      "lat": 40.2171,
+      "lon": -74.7429,
+      "population": 90000
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Jersey City",
+      "lat": 40.94642427184466,
+      "lon": -73.72429514563106
+    },
+    {
+      "name": "Portland",
+      "lat": 45.5152,
+      "lon": -122.6784
+    },
+    {
+      "name": "Rochester",
+      "lat": 43.1566,
+      "lon": -77.6088
+    },
+    {
+      "name": "Boston",
+      "lat": 42.33781428571429,
+      "lon": -71.22882
+    }
+  ]
+}

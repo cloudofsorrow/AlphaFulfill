@@ -1,0 +1,16 @@
+{
+  "source": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00679",
+  "individual_id": 679,
+  "generation": 19,
+  "parent_ids": [652],
+  "origin": "human_tag_presolve_mutation",
+  "dispatch_attempt": 4,
+  "training_panel": "static/data/instances/basic_20",
+  "arrival_seeds": [111],
+  "training_cost": 112334.08285640794,
+  "selection_note": "Policy used by the exploratory E1 operating comparison; that comparison used a different panel.",
+  "sha256": {
+    "presolve.py": "3a41db53e45673a64ed6f940e4a7744eda9940012441939d8e0d64fb68528a75",
+    "dispatch.py": "b9383775b1181813819896ead5eecca666c27dec8a7f314933ff4a6bb5461922"
+  }
+}

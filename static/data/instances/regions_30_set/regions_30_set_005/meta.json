@@ -1,0 +1,333 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      0,
+      9,
+      15
+    ],
+    [
+      5
+    ],
+    [
+      11
+    ],
+    [
+      8
+    ],
+    [
+      2
+    ],
+    [
+      15,
+      18
+    ],
+    [
+      15,
+      16,
+      17
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      1,
+      3,
+      7
+    ],
+    [
+      17
+    ],
+    [
+      6,
+      15,
+      16
+    ],
+    [
+      14
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      4
+    ],
+    [
+      2,
+      6,
+      19
+    ],
+    [
+      13
+    ],
+    [
+      1,
+      4,
+      14
+    ],
+    [
+      5,
+      15
+    ],
+    [
+      15
+    ],
+    [
+      0,
+      1,
+      15,
+      16
+    ],
+    [
+      3,
+      5,
+      6,
+      10,
+      17
+    ],
+    [
+      14,
+      18
+    ],
+    [
+      4,
+      18
+    ],
+    [
+      12
+    ],
+    [
+      12,
+      15
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "regions_30_set_005",
+  "timestamp": "2026-06-05T14:33:43.504113",
+  "seed": 5,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Newark",
+      "lat": 40.735657,
+      "lon": -74.1723667,
+      "population": 278427
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    },
+    {
+      "name": "Portland",
+      "lat": 45.523062200000005,
+      "lon": -122.6764816,
+      "population": 609456
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Boston",
+      "lat": 42.3600825,
+      "lon": -71.0588801,
+      "population": 645966
+    },
+    {
+      "name": "Austin",
+      "lat": 30.267153000000004,
+      "lon": -97.7430608,
+      "population": 885400
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "Detroit",
+      "lat": 42.331427000000005,
+      "lon": -83.0457538,
+      "population": 688701
+    },
+    {
+      "name": "Long Beach",
+      "lat": 33.770050399999995,
+      "lon": -118.1937395,
+      "population": 469428
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 34.1083449,
+      "lon": -117.2897652,
+      "population": 213708
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Sacramento",
+      "lat": 38.5815719,
+      "lon": -121.4943996,
+      "population": 479686
+    },
+    {
+      "name": "Raleigh",
+      "lat": 35.7795897,
+      "lon": -78.6381787,
+      "population": 431746
+    },
+    {
+      "name": "Riverside",
+      "lat": 33.9533487,
+      "lon": -117.3961564,
+      "population": 316619
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 30.3321838,
+      "lon": -81.655651,
+      "population": 842583
+    },
+    {
+      "name": "Lincoln",
+      "lat": 40.8257625,
+      "lon": -96.6851982,
+      "population": 268738
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "St. Louis",
+      "lat": 38.6270025,
+      "lon": -90.1994042,
+      "population": 318416
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9071923,
+      "lon": -77.03687070000001,
+      "population": 646449
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "San Francisco",
+      "lat": 37.7749295,
+      "lon": -122.4194155,
+      "population": 837442
+    },
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Reno",
+      "lat": 39.5296329,
+      "lon": -119.8138027,
+      "population": 233294
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Tulsa",
+      "lat": 36.385953373705846,
+      "lon": -97.11300738251117
+    },
+    {
+      "name": "Reno",
+      "lat": 41.68689403876561,
+      "lon": -122.07409443812512
+    },
+    {
+      "name": "Raleigh",
+      "lat": 37.46526809308778,
+      "lon": -79.71817076979985
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 33.40122526981013,
+      "lon": -115.04863750022743
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      3,
+      19
+    ],
+    [
+      12
+    ],
+    [
+      10
+    ],
+    [
+      2,
+      8,
+      12,
+      15,
+      17
+    ],
+    [
+      3
+    ],
+    [
+      6
+    ],
+    [
+      0,
+      1,
+      10,
+      16,
+      19
+    ],
+    [
+      4,
+      14,
+      17
+    ],
+    [
+      1
+    ],
+    [
+      5,
+      16,
+      17
+    ],
+    [
+      17
+    ],
+    [
+      14
+    ],
+    [
+      11
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      2,
+      12
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      15,
+      18
+    ],
+    [
+      6,
+      18
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      8
+    ],
+    [
+      19
+    ],
+    [
+      15
+    ],
+    [
+      8,
+      10,
+      12,
+      16,
+      19
+    ],
+    [
+      2,
+      10,
+      12,
+      13,
+      15,
+      17
+    ],
+    [
+      4,
+      11
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_086",
+  "timestamp": "2026-06-05T14:33:43.187681",
+  "seed": 86,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Reno",
+      "lat": 39.5296329,
+      "lon": -119.8138027,
+      "population": 233294
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801,
+      "population": 653450
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999,
+      "population": 8405837
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028,
+      "population": 2195914
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 40.61476799018471,
+      "lon": -74.1855345545186
+    },
+    {
+      "name": "Houston",
+      "lat": 31.541505500126124,
+      "lon": -94.96027303026622
+    },
+    {
+      "name": "Mesa",
+      "lat": 34.071369611949,
+      "lon": -112.97042200905722
+    },
+    {
+      "name": "Charlotte",
+      "lat": 36.67835593710457,
+      "lon": -80.60728423794038
+    }
+  ]
+}

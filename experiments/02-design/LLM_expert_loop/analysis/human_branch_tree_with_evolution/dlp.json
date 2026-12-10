@@ -1,0 +1,45 @@
+{
+  "panel_key": "39c15ea0a47281da94b7d0b66a2eb4330820e38e8076b8f4cc47438ac386de03",
+  "source_sha256": {
+    "experiments/02-design/LLM_expert_loop/compare_test_populations.py": "07a7dd24f50966a08eee9813a5006860ce40364d05eac59efc6fd205858d3f82",
+    "solver_backend.py": "ca3426085cad7d72a83a227e578051dd7e53beb129bf15e35b91a56b8874ab21",
+    "static/src/base_algorithm/jasin_sinha/__init__.py": "b9ffa83e3c69696c4406263fd1cf8a128d2a6f57d3c46c395c674241c6d9c7a6",
+    "static/src/base_algorithm/jasin_sinha/dlp.py": "0964053b1b1f8e326c617e3d58f7acc8e0e353d6aa0dbf5012106c2101a001d4",
+    "static/src/base_algorithm/jasin_sinha/policies.py": "d8ad75a156ca6867ffe8f21deb0693a6cc81517ea0fe6e76199ded76ad501f23",
+    "static/src/base_algorithm/jasin_sinha/simulator.py": "66bd75da23e0d436143d6ae9fed6f3e0edc9264b55a683ccd938ca46d6b437e6",
+    "static/src/base_algorithm/jasin_sinha/test_smoke.py": "22ddae4a373a2e8ad017937182eda3dea5494eb4d5244a6b89990d76914e08e4",
+    "static/src/evolve_v7/__init__.py": "35e5384ea98f4b6d765677a3d369d808a6540ee8426a4794838ceff26330f23a",
+    "static/src/evolve_v7/artifacts.py": "0bec197d9414763667d05a37172ee603d3c9fe93e7184778ff5c8182b4185f79",
+    "static/src/evolve_v7/baselines.py": "f779f2d355dca1c90e6cc72e6593afa02755d339a649fd39c2b156e2222ecd12",
+    "static/src/evolve_v7/code_extractor.py": "bac91765154ff9ef6e927050a810fabb30d878a16f7481a6c5804ae4bbfd9a94",
+    "static/src/evolve_v7/consistency_checker.py": "eea3875b7741da29e0fa050ba2ff7a3e73be4523493ce786e72db0d088bd1a58",
+    "static/src/evolve_v7/env_spec.py": "22f476e9f6d7e0dc9b93bda9ef63bcddcfa7a642f6c7506d2d2bf57d75cb7d44",
+    "static/src/evolve_v7/eoh/__init__.py": "d116899e4552aaa123ed3e6a1cd1ca126b1783ec8378b227ad3b3bdfdf99b58b",
+    "static/src/evolve_v7/eoh/evolution.py": "0254ad7ff6da832b324e0af3f9b0b2c82981ff15ad90fea7bff4d986944ba6bb",
+    "static/src/evolve_v7/evaluator.py": "f5c94bf12511575632de3084d352eefd2f42d5f4f3684fd31fe32165484256e0",
+    "static/src/evolve_v7/interface.py": "5d6b91f50136fbe48b4ed9a8bb268c2ab8ca5e20ed6297d7dad5c4a4526feee9",
+    "static/src/evolve_v7/namespace.py": "12d8d231fbd607df5edc32a5636eb42daa25db4aeb3702e3c2cb97aa76317eab",
+    "static/src/evolve_v7/population.py": "9bfd8b8809cc6951a94cb818d234fef08eec90160cca133d117fe02993a7625f",
+    "static/src/evolve_v7/prompts.py": "b065e957ee61d3a1851965045d99e28f0d9acfd5acc982e791d8c45a755310a5",
+    "static/src/evolve_v7/run_eoh_v7.py": "1374223cdde50ab6adff4140de9692baf5e48c051f24bb73d9b23c05b8a85e00",
+    "static/src/evolve_v7/test_evolution.py": "7781c615cc22e57eafff5eded647873a0299686846794a3f16d11f95b1967904",
+    "static/src/evolve_v7/types.py": "839e5c246c9697db6b3ef5e9b1b109aa9a3ae2330992790b834c55d9f9cb7ea6",
+    "static/src/scenarios/__init__.py": "4c44f16c0c29f0ec319a7989b3abf4402ca887da1ee107276b22163faeb721a3",
+    "static/src/scenarios/jasin_sinha.py": "d53e69b6448db25cac68ce1d3902c3decd47067f90ec2d357d05ca79e7ab442b",
+    "static/src/utils/process_timeout.py": "1dfff3573fae0a2b3627a70afa5a4dfb06a2fd22c8c6915685ee0d1e99134f4f"
+  },
+  "instances": [
+    "basic_081",
+    "basic_082",
+    "basic_083",
+    "basic_084",
+    "basic_085"
+  ],
+  "costs": [
+    105669.42158165581,
+    107599.41680174024,
+    106718.48122744256,
+    104513.96977953802,
+    114951.63737262909
+  ]
+}

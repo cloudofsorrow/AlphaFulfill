@@ -1,0 +1,202 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      1,
+      3,
+      5,
+      10
+    ],
+    [
+      18
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      9,
+      15
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2
+    ],
+    [
+      17
+    ],
+    [
+      0,
+      4,
+      18
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      17,
+      19
+    ],
+    [
+      0
+    ],
+    [
+      15
+    ],
+    [
+      10
+    ],
+    [
+      4
+    ],
+    [
+      9
+    ],
+    [
+      6,
+      19
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      11
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      19
+    ],
+    [
+      13
+    ],
+    [
+      7
+    ],
+    [
+      5,
+      13
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "basic_046",
+  "timestamp": "2026-06-05T14:25:08.166531",
+  "seed": 46,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    },
+    {
+      "name": "Toledo",
+      "lat": 41.6639383,
+      "lon": -83.555212,
+      "population": 282313
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Austin",
+      "lat": 30.267153000000004,
+      "lon": -97.7430608,
+      "population": 885400
+    },
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "Fort Wayne",
+      "lat": 41.079273,
+      "lon": -85.13935129999999,
+      "population": 256496
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998
+    },
+    {
+      "name": "Nashville",
+      "lat": 37.71081052853806,
+      "lon": -83.76140542568098
+    },
+    {
+      "name": "Mesa",
+      "lat": 34.39088748433659,
+      "lon": -113.0027030388237
+    },
+    {
+      "name": "Austin",
+      "lat": 32.093122414649706,
+      "lon": -97.2001592557465
+    }
+  ]
+}

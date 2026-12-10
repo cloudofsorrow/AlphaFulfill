@@ -1,0 +1,182 @@
+{
+  "version": "dynamic-instance-v3",
+  "horizon": 2100,
+  "n_changes": 20,
+  "change_time_points": [
+    123,
+    206,
+    309,
+    420,
+    504,
+    614,
+    717,
+    786,
+    877,
+    990,
+    1089,
+    1219,
+    1321,
+    1375,
+    1500,
+    1616,
+    1681,
+    1815,
+    1881,
+    1998
+  ],
+  "meta": {
+    "change_type": "combined",
+    "pattern": "monotone_fixed",
+    "seed_change": "fixed",
+    "cumulative": false,
+    "segments": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 123,
+        "kind": "initial",
+        "description": "baseline regime, arrival rate 0.60"
+      },
+      {
+        "index": 1,
+        "start": 123,
+        "end": 206,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 1/20 of cpl_combo treatment"
+      },
+      {
+        "index": 2,
+        "start": 206,
+        "end": 309,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 2/20 of cpl_combo treatment"
+      },
+      {
+        "index": 3,
+        "start": 309,
+        "end": 420,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 3/20 of cpl_combo treatment"
+      },
+      {
+        "index": 4,
+        "start": 420,
+        "end": 504,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 4/20 of cpl_combo treatment"
+      },
+      {
+        "index": 5,
+        "start": 504,
+        "end": 614,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 5/20 of cpl_combo treatment"
+      },
+      {
+        "index": 6,
+        "start": 614,
+        "end": 717,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 6/20 of cpl_combo treatment"
+      },
+      {
+        "index": 7,
+        "start": 717,
+        "end": 786,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 7/20 of cpl_combo treatment"
+      },
+      {
+        "index": 8,
+        "start": 786,
+        "end": 877,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 8/20 of cpl_combo treatment"
+      },
+      {
+        "index": 9,
+        "start": 877,
+        "end": 990,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 9/20 of cpl_combo treatment"
+      },
+      {
+        "index": 10,
+        "start": 990,
+        "end": 1089,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 10/20 of cpl_combo treatment"
+      },
+      {
+        "index": 11,
+        "start": 1089,
+        "end": 1219,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 11/20 of cpl_combo treatment"
+      },
+      {
+        "index": 12,
+        "start": 1219,
+        "end": 1321,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 12/20 of cpl_combo treatment"
+      },
+      {
+        "index": 13,
+        "start": 1321,
+        "end": 1375,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 13/20 of cpl_combo treatment"
+      },
+      {
+        "index": 14,
+        "start": 1375,
+        "end": 1500,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 14/20 of cpl_combo treatment"
+      },
+      {
+        "index": 15,
+        "start": 1500,
+        "end": 1616,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 15/20 of cpl_combo treatment"
+      },
+      {
+        "index": 16,
+        "start": 1616,
+        "end": 1681,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 16/20 of cpl_combo treatment"
+      },
+      {
+        "index": 17,
+        "start": 1681,
+        "end": 1815,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 17/20 of cpl_combo treatment"
+      },
+      {
+        "index": 18,
+        "start": 1815,
+        "end": 1881,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 18/20 of cpl_combo treatment"
+      },
+      {
+        "index": 19,
+        "start": 1881,
+        "end": 1998,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 19/20 of cpl_combo treatment"
+      },
+      {
+        "index": 20,
+        "start": 1998,
+        "end": 2100,
+        "kind": "plus_cpl_rise_combo_20x100",
+        "description": "change 20/20 of cpl_combo treatment"
+      }
+    ]
+  }
+}

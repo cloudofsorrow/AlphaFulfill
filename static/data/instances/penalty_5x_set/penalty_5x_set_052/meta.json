@@ -1,0 +1,218 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4,
+      11
+    ],
+    [
+      10
+    ],
+    [
+      4,
+      19
+    ],
+    [
+      7
+    ],
+    [
+      18
+    ],
+    [
+      1,
+      9,
+      17
+    ],
+    [
+      14
+    ],
+    [
+      19
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      15
+    ],
+    [
+      5,
+      17
+    ],
+    [
+      1,
+      7,
+      10
+    ],
+    [
+      2,
+      4,
+      19
+    ],
+    [
+      3,
+      5,
+      9,
+      14,
+      16,
+      17,
+      18
+    ],
+    [
+      3
+    ],
+    [
+      11
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      6,
+      8,
+      9,
+      13,
+      16,
+      17
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      6,
+      11,
+      17
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      12,
+      19
+    ],
+    [
+      13
+    ],
+    [
+      4,
+      6,
+      10,
+      15
+    ],
+    [
+      17
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "penalty_5x_set_052",
+  "timestamp": "2026-06-05T14:33:42.901078",
+  "seed": 52,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "St. Louis",
+      "lat": 38.6270025,
+      "lon": -90.1994042,
+      "population": 318416
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    },
+    {
+      "name": "Greensboro",
+      "lat": 36.0726354,
+      "lon": -79.79197540000001,
+      "population": 279639
+    },
+    {
+      "name": "Irvine",
+      "lat": 33.6839473,
+      "lon": -117.7946942,
+      "population": 236716
+    },
+    {
+      "name": "Bakersfield",
+      "lat": 35.3732921,
+      "lon": -119.0187125,
+      "population": 363630
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.9525839,
+      "lon": -75.1652215,
+      "population": 1553165
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Las Vegas",
+      "lat": 35.44047181778833,
+      "lon": -116.83352417714319
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.36060302338063,
+      "lon": -75.87114577441348
+    },
+    {
+      "name": "Dallas",
+      "lat": 35.37182263050164,
+      "lon": -97.94908432743873
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.53727122093298,
+      "lon": -87.8991924456488
+    }
+  ]
+}

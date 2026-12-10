@@ -1,0 +1,215 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      11
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      9
+    ],
+    [
+      4,
+      7,
+      8
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      8,
+      13
+    ],
+    [
+      4,
+      10,
+      11
+    ],
+    [
+      2,
+      7,
+      14
+    ],
+    [
+      0
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      15
+    ],
+    [
+      0,
+      15,
+      18
+    ],
+    [
+      13
+    ],
+    [
+      12
+    ],
+    [
+      1,
+      9,
+      13,
+      14
+    ],
+    [
+      4
+    ],
+    [
+      0,
+      2,
+      10
+    ],
+    [
+      9,
+      19
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      16
+    ],
+    [
+      3,
+      6,
+      8,
+      12,
+      16
+    ],
+    [
+      3,
+      4,
+      10,
+      15
+    ],
+    [
+      4,
+      6
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "basic_083",
+  "timestamp": "2026-06-05T14:25:08.488781",
+  "seed": 83,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Garland",
+      "lat": 32.912624,
+      "lon": -96.6388833,
+      "population": 234566
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "Winston-Salem",
+      "lat": 36.0998596,
+      "lon": -80.24421600000001,
+      "population": 236441
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 30.3321838,
+      "lon": -81.655651,
+      "population": 842583
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736,
+      "population": 599164
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Long Beach",
+      "lat": 33.770050399999995,
+      "lon": -118.1937395,
+      "population": 469428
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522342,
+      "lon": -118.24368490000002,
+      "population": 3884307
+    }
+  ],
+  "facilities": [
+    {
+      "name": "San Antonio",
+      "lat": 30.275185615161213,
+      "lon": -98.07259834860317
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.29804476055223,
+      "lon": -118.23038160159763
+    },
+    {
+      "name": "Jacksonville",
+      "lat": 31.596025043408673,
+      "lon": -81.3463704809059
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736
+    }
+  ]
+}

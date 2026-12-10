@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "workflow": "formal_phased_expert",
+  "name": "Astra OM expert: cost-first root-cause review from g005",
+  "generator_model": "deepseek-v4-pro",
+  "expert_model": "Astra, selected in the Codex conversation",
+  "expert_feedback_policy": "independent",
+  "stage_ends": [
+    5,
+    11,
+    15,
+    18,
+    19
+  ],
+  "review_generations": [
+    5,
+    11,
+    15,
+    18
+  ],
+  "review_target_policies": {
+    "5": "any",
+    "11": "any",
+    "15": "any",
+    "18": "any"
+  },
+  "max_tags_per_review": null,
+  "stage_timeout_seconds": 86400,
+  "stall_notice_seconds": 1800,
+  "unresolved_parameters": [],
+  "phases": [
+    {
+      "until_generation": 5,
+      "checker_model": "deepseek-v4-pro",
+      "select_objectives": [
+        "cost"
+      ],
+      "select_tol": 0.0,
+      "max_api_calls": 300,
+      "early_stop_patience": null
+    },
+    {
+      "until_generation": 11,
+      "checker_model": "gpt-5.5",
+      "select_objectives": [
+        "cost"
+      ],
+      "select_tol": 0.0,
+      "max_api_calls": 700,
+      "early_stop_patience": null
+    },
+    {
+      "until_generation": 15,
+      "checker_model": "gpt-5.5",
+      "select_objectives": [
+        "cost"
+      ],
+      "select_tol": 0.0,
+      "max_api_calls": 2000,
+      "early_stop_patience": null
+    },
+    {
+      "until_generation": 18,
+      "checker_model": "gpt-5.5",
+      "select_objectives": [
+        "cost",
+        "dispatch_time",
+        "presolve_time"
+      ],
+      "select_tol": 0.005,
+      "max_api_calls": 1200,
+      "early_stop_patience": 2
+    },
+    {
+      "until_generation": 19,
+      "checker_model": "gpt-5.5",
+      "select_objectives": [
+        "cost",
+        "dispatch_time",
+        "presolve_time"
+      ],
+      "select_tol": 0.005,
+      "max_api_calls": 1300,
+      "early_stop_patience": 2
+    }
+  ],
+  "runner_args": [
+    "--backend",
+    "api",
+    "--model",
+    "deepseek-v4-pro",
+    "--checker-model",
+    "deepseek-v4-pro",
+    "--train-instances-dir",
+    "static/data/instances/basic_20",
+    "--eval-seeds",
+    "111",
+    "--evolution-seed",
+    "2026111101",
+    "--pop-size",
+    "12",
+    "--elite-size",
+    "2",
+    "--n-presolve-init",
+    "6",
+    "--min-presolve-methods",
+    "4",
+    "--presolve-offspring",
+    "4",
+    "--dispatch-offspring",
+    "4",
+    "--dispatch-adapt-batch-size",
+    "4",
+    "--llm-concurrency",
+    "12",
+    "--adapt-concurrency",
+    "12",
+    "--eval-concurrency",
+    "4",
+    "--max-api-calls",
+    "300",
+    "--select-objectives",
+    "cost",
+    "--select-tol",
+    "0",
+    "--evaluation-timeout-seconds",
+    "300",
+    "--llm-timeout-seconds",
+    "600",
+    "--llm-max-retries",
+    "10",
+    "--max-tokens",
+    "80000",
+    "--stream",
+    "--run-kind",
+    "formal",
+    "--experiment",
+    "02-design/LLM_expert_loop",
+    "--arm",
+    "astra-expert",
+    "--replicate",
+    "001",
+    "--presolve-init-guidance",
+    "guided",
+    "--early-stop-min-iters",
+    "3",
+    "--early-stop-tol",
+    "1e-6",
+    "--dlp",
+    "--usage-gate",
+    "--temperature",
+    "0.9",
+    "--reasoning-effort",
+    "high",
+    "--thinking-budget",
+    "16000",
+    "--max-helpers",
+    "5",
+    "--presolve-dispatch-context",
+    "code",
+    "--checker-batch-size",
+    "16",
+    "--disable-early-stopping"
+  ],
+  "reference": "User-provided V7 human-intervention reproduction guide; Astra supplies independent feedback",
+  "expert_protocol": {
+    "review": "OM_cost_first_root_cause_analysis",
+    "secondary_goal": "runtime_when_cost_equal",
+    "tag_revision": true,
+    "tag_scheduling": "rotating_tag_priority_with_presolve_diversity"
+  }
+}

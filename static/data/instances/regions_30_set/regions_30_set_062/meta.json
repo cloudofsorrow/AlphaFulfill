@@ -1,0 +1,334 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      10,
+      14
+    ],
+    [
+      15
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      6,
+      9,
+      16
+    ],
+    [
+      0,
+      5,
+      9
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      12
+    ],
+    [
+      9,
+      11,
+      12
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      5
+    ],
+    [
+      12,
+      14,
+      15
+    ],
+    [
+      10
+    ],
+    [
+      2,
+      13,
+      14,
+      19
+    ],
+    [
+      18
+    ],
+    [
+      19
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      5,
+      7,
+      9,
+      19
+    ],
+    [
+      2,
+      19
+    ],
+    [
+      1
+    ],
+    [
+      2,
+      11,
+      16
+    ],
+    [
+      7,
+      16
+    ],
+    [
+      6,
+      7,
+      18
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      10,
+      18
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "regions_30_set_062",
+  "timestamp": "2026-06-05T14:33:44.033510",
+  "seed": 62,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "St. Petersburg",
+      "lat": 27.773056,
+      "lon": -82.64,
+      "population": 249688
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Stockton",
+      "lat": 37.9577016,
+      "lon": -121.29077959999998,
+      "population": 298118
+    },
+    {
+      "name": "Laredo",
+      "lat": 27.530567100000003,
+      "lon": -99.4803241,
+      "population": 248142
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    },
+    {
+      "name": "Birmingham",
+      "lat": 33.5206608,
+      "lon": -86.80249,
+      "population": 212113
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    },
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Henderson",
+      "lat": 36.0395247,
+      "lon": -114.9817213,
+      "population": 270811
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Arlington",
+      "lat": 32.735687,
+      "lon": -97.1080656,
+      "population": 379577
+    },
+    {
+      "name": "Miami",
+      "lat": 25.7616798,
+      "lon": -80.1917902,
+      "population": 417650
+    },
+    {
+      "name": "Toledo",
+      "lat": 41.6639383,
+      "lon": -83.555212,
+      "population": 282313
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.715738,
+      "lon": -117.1610838,
+      "population": 1355896
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "Cincinnati",
+      "lat": 39.1031182,
+      "lon": -84.5120196,
+      "population": 297517
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068,
+      "population": 214237
+    },
+    {
+      "name": "Fresno",
+      "lat": 36.7468422,
+      "lon": -119.7725868,
+      "population": 509924
+    },
+    {
+      "name": "Wichita",
+      "lat": 37.688889,
+      "lon": -97.336111,
+      "population": 386552
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "Plano",
+      "lat": 33.0198431,
+      "lon": -96.6988856,
+      "population": 274409
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Columbus",
+      "lat": 39.26681887016351,
+      "lon": -81.93981441657107
+    },
+    {
+      "name": "Henderson",
+      "lat": 34.75694962248113,
+      "lon": -116.07763809435122
+    },
+    {
+      "name": "Arlington",
+      "lat": 32.36001513789426,
+      "lon": -98.85285800480314
+    },
+    {
+      "name": "Orlando",
+      "lat": 29.826965751130956,
+      "lon": -82.84289552408137
+    }
+  ]
+}

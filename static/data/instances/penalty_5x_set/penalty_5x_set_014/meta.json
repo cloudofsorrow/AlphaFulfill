@@ -1,0 +1,225 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      1,
+      6,
+      11
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      1,
+      13,
+      15
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      16,
+      19
+    ],
+    [
+      5,
+      19
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      13
+    ],
+    [
+      0
+    ],
+    [
+      17
+    ],
+    [
+      15,
+      16,
+      19
+    ],
+    [
+      4,
+      6,
+      11,
+      15
+    ],
+    [
+      5,
+      15
+    ],
+    [
+      2,
+      3,
+      13
+    ],
+    [
+      0,
+      1,
+      7,
+      9,
+      13,
+      14,
+      18
+    ],
+    [
+      1,
+      4,
+      7
+    ],
+    [
+      6,
+      14
+    ],
+    [
+      0,
+      2,
+      6,
+      13,
+      16,
+      17,
+      19
+    ],
+    [
+      3
+    ],
+    [
+      0,
+      2,
+      6,
+      17
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      1
+    ],
+    [
+      4
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "penalty_5x_set_014",
+  "timestamp": "2026-06-05T14:33:42.592186",
+  "seed": 14,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Long Beach",
+      "lat": 33.770050399999995,
+      "lon": -118.1937395,
+      "population": 469428
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Lubbock",
+      "lat": 33.5778631,
+      "lon": -101.8551665,
+      "population": 239538
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Baton Rouge",
+      "lat": 30.458282899999997,
+      "lon": -91.1403196,
+      "population": 229426
+    },
+    {
+      "name": "Greensboro",
+      "lat": 36.0726354,
+      "lon": -79.79197540000001,
+      "population": 279639
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Long Beach",
+      "lat": 35.1178974317725,
+      "lon": -119.47277808514755
+    },
+    {
+      "name": "Nashville",
+      "lat": 34.340893206572076,
+      "lon": -86.72674463597369
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 36.98081759364609,
+      "lon": -103.77559982227504
+    },
+    {
+      "name": "Greensboro",
+      "lat": 39.34872960445787,
+      "lon": -79.35271156011663
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "state": "completed",
+  "run_batch_count": 29,
+  "completed_run_batches": 29,
+  "threshold_eligible_candidates": 512,
+  "sampled_candidates": 258,
+  "seeds": [
+    111,
+    202,
+    303
+  ],
+  "test_instances": [
+    "basic_081",
+    "basic_090",
+    "basic_100"
+  ],
+  "sampling_rule": "all last-archived-population members plus up to 5 non-member eligible candidates with lowest training cost",
+  "completed_batches": [
+    "005-deepseek-flash-002-runs",
+    "025-gpt-5-5-free-001-runs",
+    "023-gpt-6.1-sol-two-stage-001-runs",
+    "012-gemini-3-1-pro-preview-001-runs",
+    "002-deepseek-flash-002-runs",
+    "009-deepseek-v4-pro-003-runs",
+    "024-gpt-5-5-two-stage-001-runs",
+    "011-gemini-3-1-pro-preview-002-runs",
+    "028-gpt-5-5-001-runs",
+    "008-deepseek-v4-pro-002-runs",
+    "003-deepseek-flash-003-runs",
+    "007-deepseek-v4-pro-001-runs",
+    "029-gpt-5-5-001-runs",
+    "014-gpt-5-5-002-runs",
+    "026-gpt-5-5-two-stage-001-runs",
+    "017-gemini-3-1-pro-preview-two-stage-002-runs",
+    "019-free-001-gpt61-sol-stream-free-pop4-api289-baseline-20261104",
+    "020-free-001-gpt61-sol-stream-paired-20261103",
+    "018-free-001-gpt61-sol-stream-free-pop4-api100-baseline-prompt-v2-20261105",
+    "004-deepseek-flash-001-runs",
+    "006-deepseek-flash-003-runs",
+    "016-gemini-3-1-pro-preview-two-stage-001-runs",
+    "015-gpt-5-5-003-runs",
+    "001-deepseek-flash-001-runs",
+    "022-two-stage-001-gpt61-sol-stream-two-stage-init12-api100-20261105",
+    "021-two-stage-001-gpt61-sol-stream-paired-20261103",
+    "010-gemini-3-1-pro-preview-001-runs",
+    "027-gpt-5-5-two-stage-002-runs",
+    "013-gpt-5-5-001-runs"
+  ],
+  "all_valid_candidates": 2971,
+  "failed_or_incomplete_batches": []
+}

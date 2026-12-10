@@ -1,0 +1,228 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 8,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      8,
+      13,
+      18
+    ],
+    [
+      0
+    ],
+    [
+      6,
+      11,
+      13
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      14
+    ],
+    [
+      0,
+      5,
+      15
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      0,
+      5,
+      9
+    ],
+    [
+      7
+    ],
+    [
+      3,
+      14
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      16
+    ],
+    [
+      11
+    ],
+    [
+      6,
+      10,
+      18
+    ],
+    [
+      7,
+      19
+    ],
+    [
+      5
+    ],
+    [
+      1,
+      8,
+      14
+    ],
+    [
+      2
+    ],
+    [
+      0,
+      5,
+      16
+    ],
+    [
+      13,
+      15,
+      16
+    ],
+    [
+      12
+    ],
+    [
+      10
+    ],
+    [
+      17
+    ],
+    [
+      2,
+      5,
+      11,
+      12
+    ],
+    [
+      6,
+      16,
+      17
+    ],
+    [
+      1
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "test_many_facilities_10r_8f_20i_s2008",
+  "timestamp": "2026-06-14T22:10:52.300338",
+  "seed": 2008,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "top",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "population": 8400000
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "population": 3900000
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "population": 2700000
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604,
+      "lon": -95.3698,
+      "population": 2300000
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4484,
+      "lon": -112.074,
+      "population": 1700000
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.9526,
+      "lon": -75.1652,
+      "population": 1600000
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241,
+      "lon": -98.4936,
+      "population": 1500000
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.7157,
+      "lon": -117.1611,
+      "population": 1400000
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7767,
+      "lon": -96.797,
+      "population": 1300000
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382,
+      "lon": -121.8863,
+      "population": 1000000
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 40.591168,
+      "lon": -74.191472
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 33.69916226415094,
+      "lon": -117.95773018867925
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7767,
+      "lon": -96.797
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4484,
+      "lon": -112.074
+    },
+    {
+      "name": "Houston",
+      "lat": 29.627650000000003,
+      "lon": -96.60287894736842
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382,
+      "lon": -121.8863
+    }
+  ]
+}

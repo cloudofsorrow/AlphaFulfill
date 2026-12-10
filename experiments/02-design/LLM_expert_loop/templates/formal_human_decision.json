@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "workflow": "formal_phased_expert",
+  "name": "Human trajectory forks: Astra-high cost decisions v3",
+  "generator_model": "deepseek-v4-pro",
+  "expert_model": "Astra; reasoning effort high; selected in Codex",
+  "expert_feedback_policy": "independent",
+  "stage_ends": [
+    5,
+    11,
+    15,
+    19
+  ],
+  "review_generations": [
+    5,
+    11,
+    15
+  ],
+  "review_target_policies": {
+    "5": "any",
+    "11": "any",
+    "15": "any"
+  },
+  "max_tags_per_review": null,
+  "stage_timeout_seconds": 86400,
+  "stall_notice_seconds": 1800,
+  "unresolved_parameters": [],
+  "phases": [
+    {
+      "until_generation": 5,
+      "checker_model": "gpt-6.1-sol",
+      "select_objectives": [
+        "cost"
+      ],
+      "select_tol": 0.0,
+      "max_api_calls": 300,
+      "early_stop_patience": null
+    },
+    {
+      "until_generation": 11,
+      "checker_model": "gpt-6.1-sol",
+      "select_objectives": [
+        "cost"
+      ],
+      "select_tol": 0.0,
+      "max_api_calls": 700,
+      "early_stop_patience": null
+    },
+    {
+      "until_generation": 15,
+      "checker_model": "gpt-6.1-sol",
+      "select_objectives": [
+        "cost"
+      ],
+      "select_tol": 0.0,
+      "max_api_calls": 2000,
+      "early_stop_patience": null
+    },
+    {
+      "until_generation": 19,
+      "checker_model": "gpt-6.1-sol",
+      "select_objectives": [
+        "cost",
+        "dispatch_time",
+        "presolve_time"
+      ],
+      "select_tol": 0.005,
+      "max_api_calls": 1300,
+      "early_stop_patience": 2
+    }
+  ],
+  "runner_args": [
+    "--backend",
+    "api",
+    "--model",
+    "deepseek-v4-pro",
+    "--checker-model",
+    "gpt-6.1-sol",
+    "--train-instances-dir",
+    "static/data/instances/basic_20",
+    "--eval-seeds",
+    "111",
+    "--evolution-seed",
+    "2026111101",
+    "--pop-size",
+    "12",
+    "--elite-size",
+    "2",
+    "--n-presolve-init",
+    "6",
+    "--min-presolve-methods",
+    "4",
+    "--presolve-offspring",
+    "4",
+    "--dispatch-offspring",
+    "4",
+    "--dispatch-adapt-batch-size",
+    "4",
+    "--llm-concurrency",
+    "12",
+    "--adapt-concurrency",
+    "12",
+    "--eval-concurrency",
+    "4",
+    "--max-api-calls",
+    "300",
+    "--select-objectives",
+    "cost",
+    "--select-tol",
+    "0",
+    "--evaluation-timeout-seconds",
+    "300",
+    "--llm-timeout-seconds",
+    "600",
+    "--llm-max-retries",
+    "10",
+    "--max-tokens",
+    "80000",
+    "--stream",
+    "--run-kind",
+    "formal",
+    "--experiment",
+    "02-design/LLM_expert_loop",
+    "--arm",
+    "astra-expert",
+    "--replicate",
+    "001",
+    "--presolve-init-guidance",
+    "guided",
+    "--early-stop-min-iters",
+    "3",
+    "--early-stop-tol",
+    "1e-6",
+    "--dlp",
+    "--usage-gate",
+    "--temperature",
+    "0.9",
+    "--reasoning-effort",
+    "high",
+    "--thinking-budget",
+    "16000",
+    "--max-helpers",
+    "5",
+    "--presolve-dispatch-context",
+    "code",
+    "--checker-batch-size",
+    "16",
+    "--disable-early-stopping"
+  ],
+  "reference": "Human legacy trajectory; fork before intervention; no g018 review. Final cumulative ordinary budget 1300 and patience=2 after g015.",
+  "expert_protocol": {
+    "review": "OM_cost_first_research_decisions",
+    "secondary_goal": "runtime_when_cost_equal",
+    "tag_revision": true,
+    "tag_scheduling": "additional_scoped_expert_mutations",
+    "prompt_version": "v3-cost-decisions",
+    "tag_closure": "consistency_checker_only",
+    "directed_calls_charge_budget": false,
+    "trend_panel": "training_only"
+  }
+}

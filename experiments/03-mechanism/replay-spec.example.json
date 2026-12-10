@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "reviewer": "expert-review-to-be-filled",
+  "reference_arm": "no-action",
+  "arms": [
+    {"name": "no-action", "decision": "keep"},
+    {
+      "name": "feedback",
+      "decision": "replace",
+      "targets": [
+        {
+          "individual_id": 1,
+          "tags": [
+            {
+              "id": "review-g005-01",
+              "scope": "both",
+              "title": "EXAMPLE ONLY — replace with reviewed feedback",
+              "instruction": "EXAMPLE ONLY — fill the actual reviewed instruction before preparing a real comparison.",
+              "rationale": "Placeholder; perturbation contents are deliberately not prescribed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      3,
+      16,
+      19
+    ],
+    [
+      0
+    ],
+    [
+      7
+    ],
+    [
+      5,
+      9,
+      14,
+      15,
+      19
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      6
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      10
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      4,
+      5,
+      14,
+      17,
+      18
+    ],
+    [
+      11
+    ],
+    [
+      2,
+      17
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      13
+    ],
+    [
+      5,
+      10,
+      11,
+      16,
+      18
+    ],
+    [
+      1,
+      12,
+      15
+    ],
+    [
+      4,
+      8,
+      10,
+      17,
+      18
+    ],
+    [
+      5,
+      7,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      11,
+      16
+    ],
+    [
+      4,
+      11,
+      12
+    ],
+    [
+      4,
+      5,
+      7
+    ],
+    [
+      14,
+      17,
+      18
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      2,
+      4,
+      14
+    ],
+    [
+      2
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_028",
+  "timestamp": "2026-06-05T14:33:42.708599",
+  "seed": 28,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736,
+      "population": 599164
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999,
+      "population": 8405837
+    },
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "San Francisco",
+      "lat": 37.7749295,
+      "lon": -122.4194155,
+      "population": 837442
+    },
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    },
+    {
+      "name": "Garland",
+      "lat": 32.912624,
+      "lon": -96.6388833,
+      "population": 234566
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 40.71324038275348,
+      "lon": -74.00807117915137
+    },
+    {
+      "name": "Fremont",
+      "lat": 36.19174654147728,
+      "lon": -119.80357814362267
+    },
+    {
+      "name": "Columbus",
+      "lat": 41.2582432147618,
+      "lon": -85.06707137472718
+    },
+    {
+      "name": "Kansas City",
+      "lat": 37.031112278792804,
+      "lon": -95.26741906974
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "n_items": 3,
+  "n_regions": 2,
+  "n_facilities": 2,
+  "n_order_types": 3,
+  "T": 20,
+  "order_types": [
+    [
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "calm-deer-20261111-175533",
+  "timestamp": "2026-11-11T17:55:33.603494",
+  "seed": 88001,
+  "theta": 1,
+  "base_T": 20,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 2,
+  "fictitious_penalty": 2.0,
+  "city_selection": "top",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999,
+      "population": 8405837
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522342,
+      "lon": -118.24368490000002,
+      "population": 3884307
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 38.607713242998315,
+      "lon": -87.9873053206075
+    }
+  ]
+}

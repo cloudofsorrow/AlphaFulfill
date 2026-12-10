@@ -1,0 +1,220 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      9
+    ],
+    [
+      7,
+      9,
+      12
+    ],
+    [
+      17
+    ],
+    [
+      10
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      16
+    ],
+    [
+      3,
+      9,
+      11,
+      16
+    ],
+    [
+      19
+    ],
+    [
+      3
+    ],
+    [
+      18
+    ],
+    [
+      13
+    ],
+    [
+      0,
+      6,
+      9,
+      17,
+      19
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      11
+    ],
+    [
+      10,
+      11,
+      12
+    ],
+    [
+      2,
+      5,
+      11,
+      13,
+      16
+    ],
+    [
+      16,
+      19
+    ],
+    [
+      7
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      1
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      4,
+      6,
+      7,
+      17,
+      19
+    ],
+    [
+      4,
+      6,
+      9,
+      10,
+      14
+    ],
+    [
+      1,
+      11,
+      13,
+      19
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_071",
+  "timestamp": "2026-06-05T14:33:43.059389",
+  "seed": 71,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Omaha",
+      "lat": 41.25236339999999,
+      "lon": -95.9979883,
+      "population": 434353
+    },
+    {
+      "name": "Winston-Salem",
+      "lat": 36.0998596,
+      "lon": -80.24421600000001,
+      "population": 236441
+    },
+    {
+      "name": "San Bernardino",
+      "lat": 34.1083449,
+      "lon": -117.2897652,
+      "population": 213708
+    },
+    {
+      "name": "Raleigh",
+      "lat": 35.7795897,
+      "lon": -78.6381787,
+      "population": 431746
+    },
+    {
+      "name": "St. Petersburg",
+      "lat": 27.773056,
+      "lon": -82.64,
+      "population": 249688
+    },
+    {
+      "name": "Baltimore",
+      "lat": 39.2903848,
+      "lon": -76.6121893,
+      "population": 622104
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Memphis",
+      "lat": 35.1495343,
+      "lon": -90.0489801,
+      "population": 653450
+    },
+    {
+      "name": "Tampa",
+      "lat": 27.950575,
+      "lon": -82.4571776,
+      "population": 352957
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Las Vegas",
+      "lat": 35.630805396495816,
+      "lon": -115.70206734615245
+    },
+    {
+      "name": "Baltimore",
+      "lat": 38.08850916677054,
+      "lon": -78.34659857769645
+    },
+    {
+      "name": "Memphis",
+      "lat": 37.58635615843604,
+      "lon": -92.42438222583951
+    },
+    {
+      "name": "Tampa",
+      "lat": 27.877025291511586,
+      "lon": -82.53292461426412
+    }
+  ]
+}

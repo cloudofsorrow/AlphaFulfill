@@ -1,0 +1,76 @@
+{
+  "n_items": 3,
+  "n_regions": 2,
+  "n_facilities": 3,
+  "n_order_types": 7,
+  "T": 6000,
+  "order_types": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      2
+    ],
+    [
+      1
+    ]
+  ],
+  "lam0": 0.3999999999999999,
+  "name": "base_mini_mix_up_5x1000_theta1000_T6",
+  "timestamp": "2026-08-10T14:30:09.682315",
+  "seed": 42001,
+  "theta": 1000,
+  "base_T": 6,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.6,
+  "max_order_size": 3,
+  "fictitious_penalty": 2.0,
+  "city_selection": "top",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999,
+      "population": 8405837
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522342,
+      "lon": -118.24368490000002,
+      "population": 3884307
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522342,
+      "lon": -118.24368490000002
+    }
+  ]
+}

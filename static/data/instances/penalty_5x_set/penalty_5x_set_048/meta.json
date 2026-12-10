@@ -1,0 +1,215 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      9
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      16
+    ],
+    [
+      2
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      3
+    ],
+    [
+      14,
+      18
+    ],
+    [
+      14
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      4
+    ],
+    [
+      3,
+      12,
+      18
+    ],
+    [
+      0
+    ],
+    [
+      19
+    ],
+    [
+      5,
+      16
+    ],
+    [
+      2,
+      10,
+      14,
+      16
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      5
+    ],
+    [
+      1
+    ],
+    [
+      0,
+      1,
+      7,
+      9,
+      12,
+      16
+    ],
+    [
+      3,
+      5,
+      10,
+      12,
+      18
+    ],
+    [
+      6,
+      10,
+      13,
+      17
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      0,
+      3,
+      4
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_048",
+  "timestamp": "2026-06-05T14:33:42.869266",
+  "seed": 48,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4483771,
+      "lon": -112.0740373,
+      "population": 1513367
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382082,
+      "lon": -121.88632859999998,
+      "population": 998537
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 39.768403,
+      "lon": -86.158068,
+      "population": 843393
+    },
+    {
+      "name": "Durham",
+      "lat": 35.99403289999999,
+      "lon": -78.898619,
+      "population": 245475
+    },
+    {
+      "name": "Lincoln",
+      "lat": 40.8257625,
+      "lon": -96.6851982,
+      "population": 268738
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    },
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    }
+  ],
+  "facilities": [
+    {
+      "name": "San Jose",
+      "lat": 37.3382082,
+      "lon": -121.88632859999998
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 39.03565287047385,
+      "lon": -82.89387204689461
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.45434814729938,
+      "lon": -112.05474129331304
+    },
+    {
+      "name": "Dallas",
+      "lat": 35.935846971046246,
+      "lon": -96.18031121638238
+    }
+  ]
+}

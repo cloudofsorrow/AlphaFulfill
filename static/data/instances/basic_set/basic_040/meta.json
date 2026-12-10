@@ -1,0 +1,205 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      0,
+      13
+    ],
+    [
+      18
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      9
+    ],
+    [
+      14,
+      19
+    ],
+    [
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0
+    ],
+    [
+      3
+    ],
+    [
+      2,
+      3,
+      13
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      15
+    ],
+    [
+      7
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      16
+    ],
+    [
+      4
+    ],
+    [
+      8
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      6
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      7,
+      13
+    ],
+    [
+      4,
+      7,
+      8,
+      11,
+      12,
+      18
+    ],
+    [
+      11
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      14,
+      18
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "basic_040",
+  "timestamp": "2026-06-05T14:25:08.113160",
+  "seed": 40,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Bakersfield",
+      "lat": 35.3732921,
+      "lon": -119.0187125,
+      "population": 363630
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Minneapolis",
+      "lat": 44.977753,
+      "lon": -93.2650108,
+      "population": 400070
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    },
+    {
+      "name": "Plano",
+      "lat": 33.0198431,
+      "lon": -96.6988856,
+      "population": 274409
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 39.768403,
+      "lon": -86.158068,
+      "population": 843393
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Toledo",
+      "lat": 41.6639383,
+      "lon": -83.555212,
+      "population": 282313
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Stockton",
+      "lat": 37.9577016,
+      "lon": -121.29077959999998,
+      "population": 298118
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Bakersfield",
+      "lat": 36.53757063400539,
+      "lon": -120.0422805345355
+    },
+    {
+      "name": "Madison",
+      "lat": 41.703492391845494,
+      "lon": -87.79597757225332
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.26687234219693,
+      "lon": -80.49125096196194
+    },
+    {
+      "name": "Plano",
+      "lat": 33.0198431,
+      "lon": -96.6988856
+    }
+  ]
+}

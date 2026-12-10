@@ -1,0 +1,3300 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0
+    ],
+    [
+      1,
+      3,
+      4,
+      7,
+      11,
+      12,
+      14
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      10,
+      12,
+      16
+    ],
+    [
+      5,
+      9,
+      15
+    ],
+    [
+      1,
+      5,
+      8
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      19
+    ],
+    [
+      14
+    ],
+    [
+      8,
+      10,
+      15
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      6,
+      18,
+      19
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      2
+    ],
+    [
+      4,
+      18,
+      19
+    ],
+    [
+      8,
+      9,
+      16
+    ],
+    [
+      4,
+      11,
+      16
+    ],
+    [
+      15
+    ],
+    [
+      1,
+      14,
+      18
+    ],
+    [
+      5
+    ],
+    [
+      9
+    ],
+    [
+      8,
+      9,
+      12,
+      15,
+      17
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "test_balanced_10r_5f_20i_s2001",
+  "timestamp": "2026-06-14T22:10:52.228919",
+  "seed": 2001,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "top",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "population": 8400000
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "population": 3900000
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "population": 2700000
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604,
+      "lon": -95.3698,
+      "population": 2300000
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4484,
+      "lon": -112.074,
+      "population": 1700000
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.9526,
+      "lon": -75.1652,
+      "population": 1600000
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241,
+      "lon": -98.4936,
+      "population": 1500000
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.7157,
+      "lon": -117.1611,
+      "population": 1400000
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7767,
+      "lon": -96.797,
+      "population": 1300000
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382,
+      "lon": -121.8863,
+      "population": 1000000
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 40.591168,
+      "lon": -74.191472
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.100755,
+      "lon": -117.19850875
+    },
+    {
+      "name": "Houston",
+      "lat": 30.430349019607842,
+      "lon": -96.65236078431373
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298
+    }
+  ],
+  "version": "dynamic-instance-v2",
+  "horizon": 10000,
+  "n_changes": 200,
+  "change_time_points": [
+    43,
+    89,
+    132,
+    168,
+    216,
+    253,
+    304,
+    351,
+    409,
+    491,
+    538,
+    597,
+    636,
+    685,
+    749,
+    793,
+    838,
+    883,
+    932,
+    998,
+    1030,
+    1092,
+    1139,
+    1164,
+    1220,
+    1293,
+    1336,
+    1362,
+    1439,
+    1490,
+    1545,
+    1575,
+    1605,
+    1694,
+    1719,
+    1778,
+    1806,
+    1865,
+    1925,
+    1972,
+    2021,
+    2052,
+    2101,
+    2157,
+    2201,
+    2284,
+    2331,
+    2385,
+    2420,
+    2481,
+    2540,
+    2578,
+    2625,
+    2700,
+    2745,
+    2800,
+    2834,
+    2887,
+    2949,
+    2991,
+    3045,
+    3091,
+    3140,
+    3179,
+    3245,
+    3274,
+    3329,
+    3387,
+    3444,
+    3485,
+    3525,
+    3566,
+    3622,
+    3675,
+    3736,
+    3796,
+    3823,
+    3897,
+    3937,
+    3975,
+    4034,
+    4083,
+    4118,
+    4167,
+    4236,
+    4284,
+    4330,
+    4370,
+    4439,
+    4478,
+    4518,
+    4595,
+    4628,
+    4663,
+    4736,
+    4785,
+    4811,
+    4855,
+    4919,
+    4992,
+    5030,
+    5091,
+    5127,
+    5163,
+    5240,
+    5296,
+    5323,
+    5353,
+    5434,
+    5473,
+    5529,
+    5561,
+    5644,
+    5683,
+    5746,
+    5794,
+    5841,
+    5874,
+    5939,
+    5965,
+    6029,
+    6073,
+    6150,
+    6180,
+    6248,
+    6275,
+    6332,
+    6382,
+    6446,
+    6479,
+    6546,
+    6591,
+    6647,
+    6677,
+    6739,
+    6798,
+    6824,
+    6869,
+    6932,
+    6961,
+    7026,
+    7082,
+    7140,
+    7198,
+    7234,
+    7277,
+    7325,
+    7398,
+    7428,
+    7476,
+    7503,
+    7572,
+    7648,
+    7690,
+    7727,
+    7800,
+    7840,
+    7899,
+    7924,
+    7974,
+    8042,
+    8092,
+    8130,
+    8177,
+    8222,
+    8277,
+    8313,
+    8390,
+    8417,
+    8471,
+    8515,
+    8587,
+    8641,
+    8690,
+    8748,
+    8799,
+    8828,
+    8858,
+    8907,
+    8987,
+    9049,
+    9099,
+    9142,
+    9199,
+    9247,
+    9272,
+    9306,
+    9394,
+    9421,
+    9500,
+    9546,
+    9599,
+    9633,
+    9664,
+    9726,
+    9799,
+    9833,
+    9896,
+    9932,
+    9992
+  ],
+  "dynamic_seed_change": 0,
+  "dynamic_change_type": "hetero",
+  "dynamic_amplitude": 0.8,
+  "dynamic_region_weight": 0.65,
+  "dynamic_order_mix_weight": 0.25,
+  "dynamic_city_fall_weight": 0.1,
+  "dynamic_top_share": 0.8,
+  "dynamic_p_up": 0.5,
+  "dynamic_coef_bounds": [
+    0.25,
+    4.0
+  ],
+  "dynamic_city_floor": 0.6,
+  "dynamic_min_gap": 25,
+  "dynamic_top_regions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "dynamic_change_log": [
+    {
+      "period": 43,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.4164
+    },
+    {
+      "period": 89,
+      "kind": "order_mix",
+      "region": 5,
+      "fraction": 0.6,
+      "source_types": [
+        2,
+        11,
+        14,
+        24,
+        20,
+        4,
+        1,
+        0,
+        25,
+        10,
+        19,
+        6,
+        21
+      ],
+      "target_types": [
+        9,
+        3,
+        15,
+        18,
+        8,
+        16,
+        22,
+        12,
+        23,
+        13,
+        7,
+        5,
+        17
+      ]
+    },
+    {
+      "period": 132,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.7989
+    },
+    {
+      "period": 168,
+      "kind": "order_mix",
+      "region": 2,
+      "fraction": 0.6,
+      "source_types": [
+        16,
+        25,
+        18,
+        8,
+        7,
+        20,
+        5,
+        4,
+        14,
+        24,
+        10,
+        2,
+        9
+      ],
+      "target_types": [
+        19,
+        22,
+        13,
+        11,
+        12,
+        6,
+        3,
+        1,
+        23,
+        17,
+        21,
+        15,
+        0
+      ]
+    },
+    {
+      "period": 216,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.4601
+    },
+    {
+      "period": 253,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.5873,
+      "source_types": [
+        19,
+        1,
+        15,
+        20,
+        21,
+        22,
+        5,
+        17,
+        3,
+        13,
+        23,
+        7,
+        12
+      ],
+      "target_types": [
+        24,
+        16,
+        6,
+        4,
+        14,
+        9,
+        2,
+        10,
+        18,
+        0,
+        11,
+        8,
+        25
+      ]
+    },
+    {
+      "period": 304,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.7031
+    },
+    {
+      "period": 351,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "down",
+      "magnitude": 0.5659
+    },
+    {
+      "period": 409,
+      "kind": "order_mix",
+      "region": 5,
+      "fraction": 0.5418,
+      "source_types": [
+        10,
+        14,
+        8,
+        1,
+        11,
+        13,
+        12,
+        21,
+        25,
+        6,
+        23,
+        4,
+        20
+      ],
+      "target_types": [
+        15,
+        7,
+        17,
+        19,
+        0,
+        9,
+        24,
+        2,
+        18,
+        5,
+        22,
+        3,
+        16
+      ]
+    },
+    {
+      "period": 491,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.4162
+    },
+    {
+      "period": 538,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.6877
+    },
+    {
+      "period": 597,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.6,
+      "source_types": [
+        25,
+        11,
+        16,
+        12,
+        21,
+        9,
+        4,
+        24,
+        0,
+        20,
+        8,
+        1,
+        7
+      ],
+      "target_types": [
+        22,
+        19,
+        5,
+        13,
+        2,
+        3,
+        14,
+        6,
+        23,
+        17,
+        18,
+        10,
+        15
+      ]
+    },
+    {
+      "period": 636,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.7272
+    },
+    {
+      "period": 685,
+      "kind": "city_fall",
+      "magnitude": 0.5478
+    },
+    {
+      "period": 749,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.7393
+    },
+    {
+      "period": 793,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.4172
+    },
+    {
+      "period": 838,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.404
+    },
+    {
+      "period": 883,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "down",
+      "magnitude": 0.5095
+    },
+    {
+      "period": 932,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "up",
+      "magnitude": 0.4238
+    },
+    {
+      "period": 998,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.7906
+    },
+    {
+      "period": 1030,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.7452
+    },
+    {
+      "period": 1092,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "up",
+      "magnitude": 0.5264
+    },
+    {
+      "period": 1139,
+      "kind": "order_mix",
+      "region": 4,
+      "fraction": 0.6,
+      "source_types": [
+        14,
+        3,
+        5,
+        6,
+        7,
+        20,
+        13,
+        24,
+        0,
+        19,
+        17,
+        15,
+        8
+      ],
+      "target_types": [
+        16,
+        21,
+        1,
+        12,
+        11,
+        25,
+        2,
+        23,
+        22,
+        4,
+        10,
+        18,
+        9
+      ]
+    },
+    {
+      "period": 1164,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.7091
+    },
+    {
+      "period": 1220,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.669
+    },
+    {
+      "period": 1293,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.785
+    },
+    {
+      "period": 1336,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.4709
+    },
+    {
+      "period": 1362,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.558
+    },
+    {
+      "period": 1439,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.7064
+    },
+    {
+      "period": 1490,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.4281
+    },
+    {
+      "period": 1545,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.4654
+    },
+    {
+      "period": 1575,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.5841
+    },
+    {
+      "period": 1605,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.6,
+      "source_types": [
+        21,
+        22,
+        17,
+        18,
+        3,
+        4,
+        14,
+        25,
+        8,
+        1,
+        6,
+        15,
+        5
+      ],
+      "target_types": [
+        13,
+        0,
+        7,
+        24,
+        19,
+        10,
+        20,
+        23,
+        11,
+        16,
+        9,
+        12,
+        2
+      ]
+    },
+    {
+      "period": 1694,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.6,
+      "source_types": [
+        18,
+        3,
+        13,
+        1,
+        2,
+        12,
+        11,
+        7,
+        16,
+        24,
+        19,
+        15,
+        4
+      ],
+      "target_types": [
+        6,
+        17,
+        8,
+        23,
+        14,
+        25,
+        21,
+        9,
+        22,
+        0,
+        20,
+        5,
+        10
+      ]
+    },
+    {
+      "period": 1719,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.48,
+      "source_types": [
+        1,
+        14,
+        7,
+        11,
+        5,
+        17,
+        3,
+        25,
+        2,
+        13,
+        23,
+        12,
+        15
+      ],
+      "target_types": [
+        4,
+        22,
+        8,
+        16,
+        0,
+        18,
+        24,
+        19,
+        9,
+        6,
+        10,
+        20,
+        21
+      ]
+    },
+    {
+      "period": 1778,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "down",
+      "magnitude": 0.4491
+    },
+    {
+      "period": 1806,
+      "kind": "order_mix",
+      "region": 4,
+      "fraction": 0.6,
+      "source_types": [
+        18,
+        14,
+        11,
+        16,
+        4,
+        13,
+        17,
+        2,
+        9,
+        25,
+        21,
+        23,
+        3
+      ],
+      "target_types": [
+        15,
+        22,
+        19,
+        0,
+        20,
+        5,
+        10,
+        1,
+        8,
+        7,
+        24,
+        12,
+        6
+      ]
+    },
+    {
+      "period": 1865,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.7595
+    },
+    {
+      "period": 1925,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.6,
+      "source_types": [
+        16,
+        12,
+        23,
+        13,
+        14,
+        18,
+        17,
+        22,
+        1,
+        8,
+        9,
+        4,
+        0
+      ],
+      "target_types": [
+        2,
+        7,
+        6,
+        10,
+        21,
+        19,
+        11,
+        24,
+        15,
+        25,
+        5,
+        3,
+        20
+      ]
+    },
+    {
+      "period": 1972,
+      "kind": "order_mix",
+      "region": 2,
+      "fraction": 0.5676,
+      "source_types": [
+        5,
+        9,
+        21,
+        18,
+        12,
+        2,
+        6,
+        13,
+        8,
+        25,
+        1,
+        16,
+        17
+      ],
+      "target_types": [
+        14,
+        11,
+        22,
+        24,
+        23,
+        19,
+        4,
+        0,
+        20,
+        10,
+        3,
+        7,
+        15
+      ]
+    },
+    {
+      "period": 2021,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.4291
+    },
+    {
+      "period": 2052,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "up",
+      "magnitude": 0.443
+    },
+    {
+      "period": 2101,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6995
+    },
+    {
+      "period": 2157,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.3403,
+      "source_types": [
+        17,
+        22,
+        11,
+        16,
+        2,
+        4,
+        9,
+        10,
+        15,
+        23,
+        0,
+        7,
+        1
+      ],
+      "target_types": [
+        13,
+        25,
+        20,
+        19,
+        8,
+        3,
+        6,
+        21,
+        24,
+        12,
+        14,
+        5,
+        18
+      ]
+    },
+    {
+      "period": 2201,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.6,
+      "source_types": [
+        15,
+        14,
+        16,
+        20,
+        19,
+        23,
+        9,
+        5,
+        6,
+        25,
+        2,
+        1,
+        4
+      ],
+      "target_types": [
+        21,
+        10,
+        22,
+        12,
+        17,
+        11,
+        13,
+        8,
+        7,
+        3,
+        18,
+        0,
+        24
+      ]
+    },
+    {
+      "period": 2284,
+      "kind": "order_mix",
+      "region": 2,
+      "fraction": 0.4006,
+      "source_types": [
+        22,
+        21,
+        12,
+        8,
+        5,
+        11,
+        18,
+        6,
+        4,
+        19,
+        1,
+        3,
+        13
+      ],
+      "target_types": [
+        17,
+        20,
+        7,
+        14,
+        0,
+        16,
+        23,
+        10,
+        2,
+        9,
+        25,
+        15,
+        24
+      ]
+    },
+    {
+      "period": 2331,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.6783
+    },
+    {
+      "period": 2385,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.7365
+    },
+    {
+      "period": 2420,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.4625
+    },
+    {
+      "period": 2481,
+      "kind": "order_mix",
+      "region": 2,
+      "fraction": 0.3059,
+      "source_types": [
+        9,
+        16,
+        6,
+        10,
+        20,
+        15,
+        13,
+        19,
+        11,
+        2,
+        12,
+        14,
+        18
+      ],
+      "target_types": [
+        25,
+        17,
+        7,
+        5,
+        21,
+        23,
+        4,
+        24,
+        1,
+        3,
+        0,
+        8,
+        22
+      ]
+    },
+    {
+      "period": 2540,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.4868
+    },
+    {
+      "period": 2578,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.427
+    },
+    {
+      "period": 2625,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.582,
+      "source_types": [
+        15,
+        7,
+        4,
+        13,
+        1,
+        17,
+        21,
+        9,
+        24,
+        0,
+        16,
+        10,
+        25
+      ],
+      "target_types": [
+        6,
+        14,
+        18,
+        12,
+        23,
+        19,
+        3,
+        11,
+        22,
+        20,
+        5,
+        8,
+        2
+      ]
+    },
+    {
+      "period": 2700,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.7943
+    },
+    {
+      "period": 2745,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.4862,
+      "source_types": [
+        2,
+        4,
+        9,
+        17,
+        6,
+        7,
+        19,
+        1,
+        10,
+        13,
+        24,
+        14,
+        15
+      ],
+      "target_types": [
+        0,
+        23,
+        11,
+        12,
+        18,
+        3,
+        5,
+        25,
+        21,
+        8,
+        20,
+        22,
+        16
+      ]
+    },
+    {
+      "period": 2800,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.5268,
+      "source_types": [
+        20,
+        23,
+        0,
+        2,
+        24,
+        19,
+        16,
+        6,
+        18,
+        4,
+        17,
+        9,
+        12
+      ],
+      "target_types": [
+        3,
+        14,
+        22,
+        15,
+        7,
+        21,
+        8,
+        5,
+        10,
+        25,
+        1,
+        11,
+        13
+      ]
+    },
+    {
+      "period": 2834,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.7474
+    },
+    {
+      "period": 2887,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.689
+    },
+    {
+      "period": 2949,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.6273
+    },
+    {
+      "period": 2991,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.5226
+    },
+    {
+      "period": 3045,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.4393,
+      "source_types": [
+        2,
+        20,
+        10,
+        8,
+        4,
+        3,
+        11,
+        14,
+        12,
+        1,
+        15,
+        24,
+        18
+      ],
+      "target_types": [
+        23,
+        25,
+        17,
+        22,
+        5,
+        13,
+        0,
+        7,
+        19,
+        21,
+        6,
+        9,
+        16
+      ]
+    },
+    {
+      "period": 3091,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7707
+    },
+    {
+      "period": 3140,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "down",
+      "magnitude": 0.6657
+    },
+    {
+      "period": 3179,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.7182
+    },
+    {
+      "period": 3245,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.5292
+    },
+    {
+      "period": 3274,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.5839
+    },
+    {
+      "period": 3329,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.5269
+    },
+    {
+      "period": 3387,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6885
+    },
+    {
+      "period": 3444,
+      "kind": "order_mix",
+      "region": 3,
+      "fraction": 0.6,
+      "source_types": [
+        23,
+        6,
+        10,
+        3,
+        11,
+        15,
+        1,
+        8,
+        0,
+        19,
+        24,
+        7,
+        14
+      ],
+      "target_types": [
+        25,
+        22,
+        4,
+        9,
+        2,
+        16,
+        20,
+        21,
+        5,
+        17,
+        13,
+        12,
+        18
+      ]
+    },
+    {
+      "period": 3485,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "up",
+      "magnitude": 0.7006
+    },
+    {
+      "period": 3525,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.4968
+    },
+    {
+      "period": 3566,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.489
+    },
+    {
+      "period": 3622,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7225
+    },
+    {
+      "period": 3675,
+      "kind": "order_mix",
+      "region": 2,
+      "fraction": 0.5062,
+      "source_types": [
+        14,
+        23,
+        22,
+        10,
+        24,
+        20,
+        9,
+        2,
+        3,
+        1,
+        5,
+        4,
+        11
+      ],
+      "target_types": [
+        6,
+        13,
+        0,
+        8,
+        7,
+        18,
+        12,
+        19,
+        15,
+        16,
+        17,
+        25,
+        21
+      ]
+    },
+    {
+      "period": 3736,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.4974
+    },
+    {
+      "period": 3796,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "down",
+      "magnitude": 0.5835
+    },
+    {
+      "period": 3823,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.4111
+    },
+    {
+      "period": 3897,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.7181
+    },
+    {
+      "period": 3937,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.5904
+    },
+    {
+      "period": 3975,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.7561
+    },
+    {
+      "period": 4034,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.5814
+    },
+    {
+      "period": 4083,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.5334,
+      "source_types": [
+        8,
+        20,
+        25,
+        15,
+        9,
+        17,
+        4,
+        5,
+        24,
+        22,
+        16,
+        23,
+        1
+      ],
+      "target_types": [
+        19,
+        13,
+        2,
+        21,
+        7,
+        12,
+        6,
+        14,
+        10,
+        3,
+        0,
+        11,
+        18
+      ]
+    },
+    {
+      "period": 4118,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.7769
+    },
+    {
+      "period": 4167,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.5085
+    },
+    {
+      "period": 4236,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.7418
+    },
+    {
+      "period": 4284,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.716
+    },
+    {
+      "period": 4330,
+      "kind": "order_mix",
+      "region": 2,
+      "fraction": 0.6,
+      "source_types": [
+        24,
+        3,
+        19,
+        5,
+        0,
+        18,
+        20,
+        2,
+        14,
+        6,
+        22,
+        7,
+        15
+      ],
+      "target_types": [
+        13,
+        12,
+        16,
+        17,
+        8,
+        21,
+        23,
+        11,
+        25,
+        10,
+        1,
+        9,
+        4
+      ]
+    },
+    {
+      "period": 4370,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.5879
+    },
+    {
+      "period": 4439,
+      "kind": "order_mix",
+      "region": 4,
+      "fraction": 0.3026,
+      "source_types": [
+        9,
+        15,
+        6,
+        25,
+        10,
+        4,
+        22,
+        14,
+        1,
+        19,
+        13,
+        5,
+        17
+      ],
+      "target_types": [
+        0,
+        21,
+        23,
+        16,
+        2,
+        20,
+        24,
+        3,
+        12,
+        11,
+        7,
+        8,
+        18
+      ]
+    },
+    {
+      "period": 4478,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.4048
+    },
+    {
+      "period": 4518,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7763
+    },
+    {
+      "period": 4595,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "up",
+      "magnitude": 0.5459
+    },
+    {
+      "period": 4628,
+      "kind": "order_mix",
+      "region": 3,
+      "fraction": 0.6,
+      "source_types": [
+        6,
+        18,
+        5,
+        20,
+        16,
+        2,
+        8,
+        13,
+        24,
+        19,
+        21,
+        14,
+        12
+      ],
+      "target_types": [
+        7,
+        25,
+        23,
+        0,
+        11,
+        22,
+        10,
+        1,
+        3,
+        9,
+        4,
+        17,
+        15
+      ]
+    },
+    {
+      "period": 4663,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.7969
+    },
+    {
+      "period": 4736,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.5622
+    },
+    {
+      "period": 4785,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "up",
+      "magnitude": 0.6302
+    },
+    {
+      "period": 4811,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.6577
+    },
+    {
+      "period": 4855,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7636
+    },
+    {
+      "period": 4919,
+      "kind": "order_mix",
+      "region": 5,
+      "fraction": 0.2421,
+      "source_types": [
+        17,
+        5,
+        25,
+        22,
+        23,
+        1,
+        16,
+        6,
+        4,
+        21,
+        3,
+        10,
+        24
+      ],
+      "target_types": [
+        13,
+        0,
+        7,
+        8,
+        20,
+        12,
+        15,
+        18,
+        19,
+        11,
+        2,
+        14,
+        9
+      ]
+    },
+    {
+      "period": 4992,
+      "kind": "order_mix",
+      "region": 3,
+      "fraction": 0.6,
+      "source_types": [
+        20,
+        12,
+        1,
+        10,
+        0,
+        9,
+        14,
+        4,
+        11,
+        5,
+        3,
+        21,
+        25
+      ],
+      "target_types": [
+        8,
+        2,
+        23,
+        15,
+        6,
+        22,
+        17,
+        24,
+        19,
+        18,
+        13,
+        7,
+        16
+      ]
+    },
+    {
+      "period": 5030,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "down",
+      "magnitude": 0.5645
+    },
+    {
+      "period": 5091,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.3405,
+      "source_types": [
+        20,
+        6,
+        21,
+        12,
+        14,
+        16,
+        5,
+        2,
+        9,
+        15,
+        25,
+        19,
+        1
+      ],
+      "target_types": [
+        22,
+        17,
+        4,
+        0,
+        23,
+        13,
+        18,
+        3,
+        10,
+        24,
+        8,
+        11,
+        7
+      ]
+    },
+    {
+      "period": 5127,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.7764
+    },
+    {
+      "period": 5163,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.7055
+    },
+    {
+      "period": 5240,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.5163
+    },
+    {
+      "period": 5296,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "up",
+      "magnitude": 0.5185
+    },
+    {
+      "period": 5323,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.5826
+    },
+    {
+      "period": 5353,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.593
+    },
+    {
+      "period": 5434,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.7361
+    },
+    {
+      "period": 5473,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.5909,
+      "source_types": [
+        9,
+        11,
+        24,
+        25,
+        17,
+        19,
+        3,
+        22,
+        1,
+        18,
+        0,
+        12,
+        20
+      ],
+      "target_types": [
+        4,
+        6,
+        8,
+        23,
+        5,
+        21,
+        16,
+        13,
+        15,
+        14,
+        7,
+        10,
+        2
+      ]
+    },
+    {
+      "period": 5529,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.4494
+    },
+    {
+      "period": 5561,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.6687
+    },
+    {
+      "period": 5644,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "down",
+      "magnitude": 0.6091
+    },
+    {
+      "period": 5683,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.6258
+    },
+    {
+      "period": 5746,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.7295
+    },
+    {
+      "period": 5794,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6229
+    },
+    {
+      "period": 5841,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.2521,
+      "source_types": [
+        1,
+        14,
+        22,
+        18,
+        12,
+        19,
+        2,
+        5,
+        6,
+        25,
+        24,
+        0,
+        13
+      ],
+      "target_types": [
+        9,
+        16,
+        8,
+        10,
+        4,
+        17,
+        3,
+        7,
+        23,
+        11,
+        15,
+        21,
+        20
+      ]
+    },
+    {
+      "period": 5874,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.4312
+    },
+    {
+      "period": 5939,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.4052
+    },
+    {
+      "period": 5965,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.6407
+    },
+    {
+      "period": 6029,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.4198
+    },
+    {
+      "period": 6073,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.4735
+    },
+    {
+      "period": 6150,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.7883
+    },
+    {
+      "period": 6180,
+      "kind": "order_mix",
+      "region": 2,
+      "fraction": 0.5541,
+      "source_types": [
+        10,
+        19,
+        7,
+        4,
+        15,
+        17,
+        12,
+        1,
+        22,
+        20,
+        18,
+        3,
+        0
+      ],
+      "target_types": [
+        21,
+        13,
+        25,
+        23,
+        9,
+        8,
+        24,
+        6,
+        14,
+        11,
+        16,
+        5,
+        2
+      ]
+    },
+    {
+      "period": 6248,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.6,
+      "source_types": [
+        15,
+        3,
+        16,
+        8,
+        17,
+        22,
+        23,
+        14,
+        13,
+        11,
+        5,
+        21,
+        12
+      ],
+      "target_types": [
+        2,
+        19,
+        24,
+        25,
+        10,
+        20,
+        6,
+        4,
+        1,
+        18,
+        0,
+        9,
+        7
+      ]
+    },
+    {
+      "period": 6275,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7482
+    },
+    {
+      "period": 6332,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "down",
+      "magnitude": 0.5584
+    },
+    {
+      "period": 6382,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.7265
+    },
+    {
+      "period": 6446,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.4,
+      "source_types": [
+        16,
+        13,
+        11,
+        15,
+        17,
+        1,
+        8,
+        12,
+        3,
+        4,
+        10,
+        2,
+        18
+      ],
+      "target_types": [
+        22,
+        7,
+        14,
+        0,
+        19,
+        9,
+        21,
+        25,
+        24,
+        23,
+        6,
+        5,
+        20
+      ]
+    },
+    {
+      "period": 6479,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.2696,
+      "source_types": [
+        9,
+        0,
+        13,
+        15,
+        3,
+        16,
+        19,
+        24,
+        2,
+        10,
+        14,
+        22,
+        7
+      ],
+      "target_types": [
+        4,
+        1,
+        25,
+        17,
+        8,
+        18,
+        12,
+        11,
+        20,
+        5,
+        23,
+        6,
+        21
+      ]
+    },
+    {
+      "period": 6546,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.4632,
+      "source_types": [
+        18,
+        17,
+        19,
+        25,
+        9,
+        1,
+        0,
+        22,
+        7,
+        15,
+        13,
+        21,
+        2
+      ],
+      "target_types": [
+        10,
+        24,
+        8,
+        3,
+        20,
+        14,
+        4,
+        16,
+        12,
+        23,
+        6,
+        11,
+        5
+      ]
+    },
+    {
+      "period": 6591,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6767
+    },
+    {
+      "period": 6647,
+      "kind": "order_mix",
+      "region": 5,
+      "fraction": 0.4472,
+      "source_types": [
+        22,
+        24,
+        8,
+        12,
+        10,
+        15,
+        17,
+        0,
+        1,
+        19,
+        7,
+        16,
+        9
+      ],
+      "target_types": [
+        21,
+        11,
+        2,
+        14,
+        13,
+        3,
+        18,
+        6,
+        20,
+        4,
+        5,
+        25,
+        23
+      ]
+    },
+    {
+      "period": 6677,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6159
+    },
+    {
+      "period": 6739,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.7365
+    },
+    {
+      "period": 6798,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "up",
+      "magnitude": 0.6812
+    },
+    {
+      "period": 6824,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "down",
+      "magnitude": 0.581
+    },
+    {
+      "period": 6869,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "down",
+      "magnitude": 0.5292
+    },
+    {
+      "period": 6932,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6585
+    },
+    {
+      "period": 6961,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7389
+    },
+    {
+      "period": 7026,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.3727,
+      "source_types": [
+        5,
+        13,
+        23,
+        17,
+        19,
+        15,
+        18,
+        0,
+        3,
+        14,
+        6,
+        11,
+        21
+      ],
+      "target_types": [
+        9,
+        20,
+        25,
+        7,
+        1,
+        12,
+        4,
+        2,
+        24,
+        8,
+        10,
+        22,
+        16
+      ]
+    },
+    {
+      "period": 7082,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.663
+    },
+    {
+      "period": 7140,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.5324
+    },
+    {
+      "period": 7198,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.522
+    },
+    {
+      "period": 7234,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.678
+    },
+    {
+      "period": 7277,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.6,
+      "source_types": [
+        0,
+        21,
+        1,
+        3,
+        20,
+        23,
+        19,
+        25,
+        15,
+        6,
+        7,
+        5,
+        10
+      ],
+      "target_types": [
+        16,
+        17,
+        9,
+        14,
+        12,
+        22,
+        24,
+        4,
+        8,
+        18,
+        13,
+        2,
+        11
+      ]
+    },
+    {
+      "period": 7325,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.4861
+    },
+    {
+      "period": 7398,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.6,
+      "source_types": [
+        10,
+        1,
+        25,
+        24,
+        6,
+        5,
+        12,
+        15,
+        18,
+        22,
+        9,
+        2,
+        16
+      ],
+      "target_types": [
+        0,
+        8,
+        7,
+        14,
+        21,
+        11,
+        17,
+        13,
+        23,
+        4,
+        19,
+        3,
+        20
+      ]
+    },
+    {
+      "period": 7428,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "down",
+      "magnitude": 0.4029
+    },
+    {
+      "period": 7476,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6369
+    },
+    {
+      "period": 7503,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.6835
+    },
+    {
+      "period": 7572,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "down",
+      "magnitude": 0.4413
+    },
+    {
+      "period": 7648,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.2856,
+      "source_types": [
+        10,
+        7,
+        17,
+        13,
+        8,
+        4,
+        5,
+        0,
+        24,
+        9,
+        25,
+        18,
+        11
+      ],
+      "target_types": [
+        6,
+        2,
+        14,
+        22,
+        1,
+        19,
+        16,
+        12,
+        20,
+        23,
+        21,
+        3,
+        15
+      ]
+    },
+    {
+      "period": 7690,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.4015
+    },
+    {
+      "period": 7727,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.5337
+    },
+    {
+      "period": 7800,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.587
+    },
+    {
+      "period": 7840,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.4891
+    },
+    {
+      "period": 7899,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.4953
+    },
+    {
+      "period": 7924,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "up",
+      "magnitude": 0.4981
+    },
+    {
+      "period": 7974,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.5555
+    },
+    {
+      "period": 8042,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.6057
+    },
+    {
+      "period": 8092,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.4059
+    },
+    {
+      "period": 8130,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.6,
+      "source_types": [
+        3,
+        17,
+        11,
+        6,
+        9,
+        18,
+        16,
+        19,
+        2,
+        8,
+        14,
+        1,
+        20
+      ],
+      "target_types": [
+        7,
+        10,
+        4,
+        21,
+        13,
+        22,
+        15,
+        5,
+        0,
+        23,
+        24,
+        25,
+        12
+      ]
+    },
+    {
+      "period": 8177,
+      "kind": "order_mix",
+      "region": 1,
+      "fraction": 0.4872,
+      "source_types": [
+        7,
+        13,
+        8,
+        20,
+        14,
+        6,
+        3,
+        23,
+        5,
+        9,
+        0,
+        17,
+        19
+      ],
+      "target_types": [
+        18,
+        1,
+        11,
+        22,
+        15,
+        21,
+        24,
+        12,
+        10,
+        25,
+        4,
+        2,
+        16
+      ]
+    },
+    {
+      "period": 8222,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.7612
+    },
+    {
+      "period": 8277,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.7992
+    },
+    {
+      "period": 8313,
+      "kind": "order_mix",
+      "region": 5,
+      "fraction": 0.4464,
+      "source_types": [
+        24,
+        16,
+        14,
+        21,
+        11,
+        23,
+        17,
+        22,
+        9,
+        8,
+        12,
+        13,
+        19
+      ],
+      "target_types": [
+        2,
+        25,
+        20,
+        15,
+        0,
+        5,
+        10,
+        4,
+        1,
+        7,
+        3,
+        18,
+        6
+      ]
+    },
+    {
+      "period": 8390,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.7985
+    },
+    {
+      "period": 8417,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "up",
+      "magnitude": 0.685
+    },
+    {
+      "period": 8471,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.4119
+    },
+    {
+      "period": 8515,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6624
+    },
+    {
+      "period": 8587,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.4915
+    },
+    {
+      "period": 8641,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.7901
+    },
+    {
+      "period": 8690,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.5738
+    },
+    {
+      "period": 8748,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.6,
+      "source_types": [
+        11,
+        17,
+        7,
+        13,
+        9,
+        25,
+        0,
+        21,
+        12,
+        22,
+        18,
+        8,
+        20
+      ],
+      "target_types": [
+        4,
+        6,
+        10,
+        19,
+        15,
+        2,
+        24,
+        23,
+        5,
+        16,
+        1,
+        14,
+        3
+      ]
+    },
+    {
+      "period": 8799,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7218
+    },
+    {
+      "period": 8828,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "down",
+      "magnitude": 0.7654
+    },
+    {
+      "period": 8858,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "up",
+      "magnitude": 0.7165
+    },
+    {
+      "period": 8907,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.4222
+    },
+    {
+      "period": 8987,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6206
+    },
+    {
+      "period": 9049,
+      "kind": "order_mix",
+      "region": 2,
+      "fraction": 0.4523,
+      "source_types": [
+        12,
+        19,
+        22,
+        21,
+        16,
+        8,
+        25,
+        24,
+        15,
+        1,
+        13,
+        7,
+        4
+      ],
+      "target_types": [
+        11,
+        6,
+        5,
+        18,
+        14,
+        2,
+        3,
+        20,
+        23,
+        0,
+        10,
+        9,
+        17
+      ]
+    },
+    {
+      "period": 9099,
+      "kind": "order_mix",
+      "region": 2,
+      "fraction": 0.2836,
+      "source_types": [
+        4,
+        0,
+        16,
+        3,
+        1,
+        9,
+        10,
+        22,
+        21,
+        13,
+        25,
+        8,
+        12
+      ],
+      "target_types": [
+        20,
+        17,
+        24,
+        14,
+        2,
+        6,
+        7,
+        5,
+        18,
+        23,
+        15,
+        11,
+        19
+      ]
+    },
+    {
+      "period": 9142,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.3317,
+      "source_types": [
+        20,
+        0,
+        19,
+        9,
+        16,
+        8,
+        24,
+        23,
+        21,
+        6,
+        14,
+        2,
+        5
+      ],
+      "target_types": [
+        7,
+        13,
+        22,
+        12,
+        15,
+        11,
+        4,
+        1,
+        17,
+        3,
+        25,
+        18,
+        10
+      ]
+    },
+    {
+      "period": 9199,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "up",
+      "magnitude": 0.4476
+    },
+    {
+      "period": 9247,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.5345
+    },
+    {
+      "period": 9272,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "up",
+      "magnitude": 0.4597
+    },
+    {
+      "period": 9306,
+      "kind": "order_mix",
+      "region": 3,
+      "fraction": 0.5607,
+      "source_types": [
+        16,
+        17,
+        21,
+        8,
+        13,
+        14,
+        11,
+        5,
+        19,
+        22,
+        9,
+        15,
+        0
+      ],
+      "target_types": [
+        7,
+        18,
+        23,
+        3,
+        1,
+        20,
+        10,
+        4,
+        25,
+        2,
+        6,
+        12,
+        24
+      ]
+    },
+    {
+      "period": 9394,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "down",
+      "magnitude": 0.5948
+    },
+    {
+      "period": 9421,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.4941
+    },
+    {
+      "period": 9500,
+      "kind": "order_mix",
+      "region": 0,
+      "fraction": 0.6,
+      "source_types": [
+        4,
+        0,
+        22,
+        16,
+        11,
+        1,
+        9,
+        3,
+        12,
+        23,
+        21,
+        15,
+        24
+      ],
+      "target_types": [
+        10,
+        20,
+        14,
+        2,
+        8,
+        19,
+        5,
+        13,
+        18,
+        25,
+        6,
+        7,
+        17
+      ]
+    },
+    {
+      "period": 9546,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.5957
+    },
+    {
+      "period": 9599,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7347
+    },
+    {
+      "period": 9633,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.4994
+    },
+    {
+      "period": 9664,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.5623
+    },
+    {
+      "period": 9726,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "up",
+      "magnitude": 0.6856
+    },
+    {
+      "period": 9799,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.5641
+    },
+    {
+      "period": 9833,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.4478
+    },
+    {
+      "period": 9896,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.7634
+    },
+    {
+      "period": 9932,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "down",
+      "magnitude": 0.5308
+    },
+    {
+      "period": 9992,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "down",
+      "magnitude": 0.4981
+    }
+  ],
+  "dynamic_seed_order": 0
+}

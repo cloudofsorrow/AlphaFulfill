@@ -1,0 +1,217 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      13,
+      16
+    ],
+    [
+      6
+    ],
+    [
+      2,
+      18
+    ],
+    [
+      14
+    ],
+    [
+      5,
+      19
+    ],
+    [
+      2,
+      11,
+      14
+    ],
+    [
+      18
+    ],
+    [
+      17
+    ],
+    [
+      4
+    ],
+    [
+      4,
+      6,
+      9,
+      16
+    ],
+    [
+      6,
+      12,
+      14,
+      15,
+      16
+    ],
+    [
+      1,
+      4,
+      5
+    ],
+    [
+      5
+    ],
+    [
+      3
+    ],
+    [
+      13
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      6,
+      15
+    ],
+    [
+      0,
+      8,
+      16
+    ],
+    [
+      10,
+      11,
+      13
+    ],
+    [
+      2,
+      7,
+      9
+    ],
+    [
+      6,
+      18
+    ],
+    [
+      11
+    ],
+    [
+      7
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      0,
+      3,
+      6,
+      8,
+      9,
+      11,
+      15
+    ],
+    [
+      9
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_015",
+  "timestamp": "2026-06-05T14:33:42.600528",
+  "seed": 15,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Winston-Salem",
+      "lat": 36.0998596,
+      "lon": -80.24421600000001,
+      "population": 236441
+    },
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "Riverside",
+      "lat": 33.9533487,
+      "lon": -117.3961564,
+      "population": 316619
+    },
+    {
+      "name": "Bakersfield",
+      "lat": 35.3732921,
+      "lon": -119.0187125,
+      "population": 363630
+    },
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    },
+    {
+      "name": "Laredo",
+      "lat": 27.530567100000003,
+      "lon": -99.4803241,
+      "population": 248142
+    },
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "Columbus",
+      "lat": 39.9611755,
+      "lon": -82.9987942,
+      "population": 822553
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 39.768403,
+      "lon": -86.158068,
+      "population": 843393
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Columbus",
+      "lat": 39.20673849034755,
+      "lon": -84.119364816772
+    },
+    {
+      "name": "Riverside",
+      "lat": 34.407662180387405,
+      "lon": -116.67825650032552
+    },
+    {
+      "name": "Kansas City",
+      "lat": 37.74413183038707,
+      "lon": -95.22936753248294
+    },
+    {
+      "name": "Laredo",
+      "lat": 27.530567100000003,
+      "lon": -99.4803241
+    }
+  ]
+}

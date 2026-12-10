@@ -1,0 +1,106 @@
+{
+  "complete": true,
+  "completed_scenarios": 200,
+  "total_scenarios": 200,
+  "evaluation_rows": 2000,
+  "failed_updates": 0,
+  "reference": "myopic_js:frozen",
+  "tiers": {
+    "large_few": {
+      "n_instances": 50,
+      "n_bases": 10,
+      "algorithms": {
+        "v7dir_our_method": {
+          "frozen": {
+            "n_runs": 250,
+            "n_failed": 0,
+            "failure_rate": 0.0,
+            "n_invalid_reference": 0,
+            "normalized_cost": 0.914542129188596,
+            "fictitious_unit_rate": 0.063625641842918
+          },
+          "represolve": {
+            "n_runs": 250,
+            "n_failed": 0,
+            "failure_rate": 0.0,
+            "n_invalid_reference": 0,
+            "normalized_cost": 0.9168480174036425,
+            "fictitious_unit_rate": 0.07407445914467317
+          }
+        }
+      }
+    },
+    "large_many": {
+      "n_instances": 50,
+      "n_bases": 10,
+      "algorithms": {
+        "v7dir_our_method": {
+          "frozen": {
+            "n_runs": 250,
+            "n_failed": 0,
+            "failure_rate": 0.0,
+            "n_invalid_reference": 0,
+            "normalized_cost": 0.9170515291581708,
+            "fictitious_unit_rate": 0.05855648958157582
+          },
+          "represolve": {
+            "n_runs": 250,
+            "n_failed": 0,
+            "failure_rate": 0.0,
+            "n_invalid_reference": 0,
+            "normalized_cost": 0.9215006587643583,
+            "fictitious_unit_rate": 0.071480107678386
+          }
+        }
+      }
+    },
+    "small_few": {
+      "n_instances": 50,
+      "n_bases": 10,
+      "algorithms": {
+        "v7dir_our_method": {
+          "frozen": {
+            "n_runs": 250,
+            "n_failed": 0,
+            "failure_rate": 0.0,
+            "n_invalid_reference": 0,
+            "normalized_cost": 0.9237565131555044,
+            "fictitious_unit_rate": 0.050800590816959014
+          },
+          "represolve": {
+            "n_runs": 250,
+            "n_failed": 0,
+            "failure_rate": 0.0,
+            "n_invalid_reference": 0,
+            "normalized_cost": 0.9260944091934995,
+            "fictitious_unit_rate": 0.05730990125121207
+          }
+        }
+      }
+    },
+    "small_many": {
+      "n_instances": 50,
+      "n_bases": 10,
+      "algorithms": {
+        "v7dir_our_method": {
+          "frozen": {
+            "n_runs": 250,
+            "n_failed": 0,
+            "failure_rate": 0.0,
+            "n_invalid_reference": 0,
+            "normalized_cost": 0.9241938126319738,
+            "fictitious_unit_rate": 0.05051806064228104
+          },
+          "represolve": {
+            "n_runs": 250,
+            "n_failed": 0,
+            "failure_rate": 0.0,
+            "n_invalid_reference": 0,
+            "normalized_cost": 0.9269904092299465,
+            "fictitious_unit_rate": 0.05732990648538083
+          }
+        }
+      }
+    }
+  }
+}

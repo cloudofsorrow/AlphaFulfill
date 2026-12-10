@@ -1,0 +1,209 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4,
+      15
+    ],
+    [
+      14
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      19
+    ],
+    [
+      6,
+      7,
+      8,
+      16
+    ],
+    [
+      6
+    ],
+    [
+      11
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      12
+    ],
+    [
+      7
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      7,
+      17
+    ],
+    [
+      15
+    ],
+    [
+      8
+    ],
+    [
+      1
+    ],
+    [
+      1,
+      2,
+      12,
+      19
+    ],
+    [
+      1,
+      5,
+      6
+    ],
+    [
+      10
+    ],
+    [
+      3
+    ],
+    [
+      3,
+      5,
+      13
+    ],
+    [
+      12,
+      14,
+      17
+    ],
+    [
+      2
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      0,
+      1,
+      18
+    ],
+    [
+      0,
+      1,
+      19
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_089",
+  "timestamp": "2026-06-05T14:33:43.211222",
+  "seed": 89,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Greensboro",
+      "lat": 36.0726354,
+      "lon": -79.79197540000001,
+      "population": 279639
+    },
+    {
+      "name": "Denver",
+      "lat": 39.7392358,
+      "lon": -104.990251,
+      "population": 649495
+    },
+    {
+      "name": "Reno",
+      "lat": 39.5296329,
+      "lon": -119.8138027,
+      "population": 233294
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Tulsa",
+      "lat": 36.1539816,
+      "lon": -95.992775,
+      "population": 398121
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Oakland",
+      "lat": 37.8043637,
+      "lon": -122.27111370000002,
+      "population": 406253
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 40.440624799999995,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4483771,
+      "lon": -112.0740373,
+      "population": 1513367
+    }
+  ],
+  "facilities": [
+    {
+      "name": "San Antonio",
+      "lat": 30.906740000215645,
+      "lon": -97.94267908878714
+    },
+    {
+      "name": "Phoenix",
+      "lat": 35.33748573076632,
+      "lon": -109.94681707840542
+    },
+    {
+      "name": "Oakland",
+      "lat": 36.77394013098646,
+      "lon": -120.14558053204902
+    },
+    {
+      "name": "Greensboro",
+      "lat": 35.372277244806135,
+      "lon": -80.34834062862754
+    }
+  ]
+}

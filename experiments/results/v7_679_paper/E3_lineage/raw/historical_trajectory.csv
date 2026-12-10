@@ -1,0 +1,12 @@
+individual_id,parent_id,generation,origin,mutation_label,historical_cost,historical_regret,historical_dispatch_sec,historical_presolve_sec
+19,,0,init_presolve_6,initial static cost-minimizing target rates,113034.28708817724,1.0097727989707574,,
+30,19,1,presolve_mutation,capacity-aware Lagrangian fluid rates,112530.75639901788,1.0052741143742925,,
+50,30,2,presolve_mutation,shadow-price-calibrated target rates,112534.38828667943,1.0053168750629,,
+94,50,4,presolve_mutation,multi-scenario stochastic shadow prices,112462.31209445503,1.0046750525276855,,
+131,94,6,human_tag_dispatch_mutation,dispatch shadow-cap scale alignment,112458.22788851298,1.0046398744296625,,
+174,131,8,human_tag_presolve_mutation,sample-average LP duals with stored shadow cap,112334.57440987272,1.0035393856856216,,
+268,174,10,presolve_mutation,tighter opportunity cap and horizon decoding,112330.7931916415,1.003503907313837,,
+312,268,12,human_tag_presolve_mutation,exact assignment-pattern fluid LP,112328.30397537348,1.0034794278933974,,
+435,312,15,human_tag_presolve_mutation,scenario-augmented pattern LP and horizon contract,112288.82659077423,1.0031247324595955,0.38402662095322737,0.5421488082003634
+652,435,18,human_tag_presolve_mutation,simplified aggregate LP and bounded beam search,112299.96841652687,1.003223511031971,0.15139589574973797,0.08279392495023785
+679,652,19,human_tag_presolve_mutation,full fallback-fee cap and one-scenario simplification,112334.08285640794,1.0035325478449784,0.1550275874993531,0.03072034369834

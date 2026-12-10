@@ -1,0 +1,23 @@
+# Core scientific / data stack
+numpy==2.2.5
+pandas==2.2.3
+scipy==1.16.1; python_version >= "3.11"
+scipy==1.15.3; python_version < "3.11"
+
+# Machine learning / clustering
+scikit-learn==1.7.1
+
+# Plotting
+matplotlib==3.10.5
+seaborn==0.13.2
+
+# HTTP client
+requests==2.32.3
+
+# Testing
+pytest>=8.0.0
+
+# OR / optimization solvers
+coptpy>=8.0.7,<9
+cvxpy>=1.5.0
+pulp>=2.9.0

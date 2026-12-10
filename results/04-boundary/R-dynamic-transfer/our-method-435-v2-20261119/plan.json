@@ -1,0 +1,93 @@
+{
+  "bases": [
+    "basic_081",
+    "basic_082",
+    "basic_083",
+    "basic_084",
+    "basic_085",
+    "basic_086",
+    "basic_087",
+    "basic_088",
+    "basic_089",
+    "basic_090"
+  ],
+  "tiers": [
+    "small_few",
+    "small_many",
+    "large_few",
+    "large_many"
+  ],
+  "change_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "order_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "algorithms": [
+    "v7dir_our_method"
+  ],
+  "modes": [
+    "frozen",
+    "represolve"
+  ],
+  "recipe": {
+    "generator_version": "mixed-demand-v2",
+    "amplitude_factors": {
+      "small": 1.5,
+      "large": 3.0
+    },
+    "event_counts": {
+      "few": 6,
+      "many": 18
+    },
+    "event_kinds": [
+      "city_total",
+      "region_share",
+      "order_mix"
+    ],
+    "event_kind_sampling": "equal counts, uniformly shuffled",
+    "step_probability": 0.5,
+    "event_time_fraction": [
+      0.1,
+      0.9
+    ],
+    "time_bucket_jitter_fraction": [
+      -0.25,
+      0.25
+    ],
+    "ramp_duration_fraction_of_next_gap": 0.5,
+    "ramp_steps": 20,
+    "target_sampling": "initial-relative log weights, U(-log(f),log(f))",
+    "city_transform": "odds of arrival_mass / 0.99",
+    "arrival_mass_ceiling": 0.99,
+    "rng": "PCG64; SeedSequence(change_seed, base_sha256_words)"
+  },
+  "segment_len": 500,
+  "estimate_window": 1000,
+  "estimator": "blend",
+  "prior_strength": 50,
+  "presolve_timeout": 10,
+  "solver_threads": 1,
+  "baseline_panel": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/04-boundary/R-dynamic-transfer/baseline-panel-v2-20261119",
+  "our_method": {
+    "source": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00435",
+    "terminal_summary": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/summary.json",
+    "terminal_summary_sha256": "26631ccaa9e0f035765d512966b792430797d222c835b987368081bf6046ac92",
+    "terminal_generation": 19,
+    "individual_id": 435,
+    "training_cost": 112288.82659077423,
+    "selection": "minimum cost_real in the original Human expert final population",
+    "sha256": {
+      "presolve.py": "d07b2617f2cc40b7f8b9b69cdb9eb9db168a33527df2f614d736e3261af04727",
+      "dispatch.py": "378aaa8ac75d82775285ed761b01c81a04438315f14b6a822ae604854c702d0c"
+    }
+  }
+}

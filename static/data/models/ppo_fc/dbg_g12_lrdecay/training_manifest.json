@@ -1,0 +1,60 @@
+{
+  "algo": "ppo_fc_order",
+  "train_instance_seeds": [
+    91001
+  ],
+  "train_pool_size": 10000,
+  "train_seed_base": 93000,
+  "n_envs": 8,
+  "test_instance_seeds": [
+    92012,
+    92013,
+    92014
+  ],
+  "hyperparams": {
+    "gamma": 0.999,
+    "gae_lambda": 0.995,
+    "clip": 0.2,
+    "value_clip": 0.0,
+    "lr": 0.0003,
+    "rollout_steps": 8192,
+    "n_envs": 8,
+    "epochs": 4,
+    "minibatch": 1024,
+    "ent_coef": 0.01,
+    "reward_scale": 0.002,
+    "total_steps": 20000000
+  },
+  "hidden": 128,
+  "depth": 2,
+  "feat_dim": 20,
+  "total_steps": 20004864,
+  "n_updates": 2442,
+  "wallclock_sec": 6588.971534040989,
+  "final_metrics": {
+    "type": "train",
+    "update": 2442,
+    "total_steps": 20004864,
+    "avg_order_cost": 17.976310033779544,
+    "n_orders": 8192,
+    "actor_loss": -2.8005160856992006e-08,
+    "critic_loss": 0.8312116973102093,
+    "entropy": 0.4966519456356764,
+    "wallclock_sec": 6588.9714118749835
+  },
+  "val_reference": {
+    "dpfc": {
+      "regret_vs_dlp": 1.0675527256595299
+    },
+    "myopic": {
+      "regret_vs_dlp": 1.101129572579007
+    }
+  },
+  "best_val_regret_vs_dlp": 1.098210912696571,
+  "val_every": 10,
+  "val_arrival_seeds": [
+    147,
+    505,
+    973
+  ]
+}

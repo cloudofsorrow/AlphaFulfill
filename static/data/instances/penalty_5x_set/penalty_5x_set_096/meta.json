@@ -1,0 +1,213 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      14,
+      15
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      4,
+      5,
+      9,
+      16
+    ],
+    [
+      19
+    ],
+    [
+      3,
+      7,
+      11,
+      13
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      9
+    ],
+    [
+      17
+    ],
+    [
+      18
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      0,
+      1,
+      10,
+      12,
+      18
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      16
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      0,
+      7,
+      19
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      7,
+      8,
+      9
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      14
+    ],
+    [
+      5
+    ],
+    [
+      2
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      0,
+      19
+    ],
+    [
+      12,
+      18
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "penalty_5x_set_096",
+  "timestamp": "2026-06-05T14:33:43.267825",
+  "seed": 96,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Detroit",
+      "lat": 42.331427000000005,
+      "lon": -83.0457538,
+      "population": 688701
+    },
+    {
+      "name": "Aurora",
+      "lat": 39.729431899999994,
+      "lon": -104.8319195,
+      "population": 345803
+    },
+    {
+      "name": "Birmingham",
+      "lat": 33.5206608,
+      "lon": -86.80249,
+      "population": 212113
+    },
+    {
+      "name": "Hialeah",
+      "lat": 25.8575963,
+      "lon": -80.2781057,
+      "population": 233394
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    },
+    {
+      "name": "Washington",
+      "lat": 38.9071923,
+      "lon": -77.03687070000001,
+      "population": 646449
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736,
+      "population": 599164
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Detroit",
+      "lat": 41.24397816566396,
+      "lon": -85.45218613654865
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 35.275237151380225,
+      "lon": -119.52543249896611
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.137031736731664,
+      "lon": -80.13835601733192
+    },
+    {
+      "name": "Aurora",
+      "lat": 39.729431899999994,
+      "lon": -104.8319195
+    }
+  ]
+}

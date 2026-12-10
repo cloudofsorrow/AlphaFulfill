@@ -1,0 +1,207 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      1,
+      18
+    ],
+    [
+      4
+    ],
+    [
+      6
+    ],
+    [
+      9
+    ],
+    [
+      6,
+      8,
+      15
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      6,
+      15,
+      16
+    ],
+    [
+      11
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      7
+    ],
+    [
+      8,
+      15,
+      16
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      10
+    ],
+    [
+      5
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      12
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      11,
+      17
+    ],
+    [
+      1,
+      14,
+      16
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      1
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      0,
+      18
+    ],
+    [
+      12,
+      14,
+      17
+    ],
+    [
+      0,
+      15
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "basic_095",
+  "timestamp": "2026-06-05T14:25:08.582568",
+  "seed": 95,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Irving",
+      "lat": 32.814017699999994,
+      "lon": -96.9488945,
+      "population": 228653
+    },
+    {
+      "name": "Jersey City",
+      "lat": 40.7281575,
+      "lon": -74.0776417,
+      "population": 257342
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522342,
+      "lon": -118.24368490000002,
+      "population": 3884307
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382082,
+      "lon": -121.88632859999998,
+      "population": 998537
+    },
+    {
+      "name": "Fremont",
+      "lat": 37.548269700000006,
+      "lon": -121.9885719,
+      "population": 224922
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7554883,
+      "lon": -97.3307658,
+      "population": 792727
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Riverside",
+      "lat": 33.9533487,
+      "lon": -117.3961564,
+      "population": 316619
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Los Angeles",
+      "lat": 34.796317241422116,
+      "lon": -119.02004542012153
+    },
+    {
+      "name": "Charlotte",
+      "lat": 33.59702973949826,
+      "lon": -80.97377733508043
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.768591085347474,
+      "lon": -97.24527752104515
+    },
+    {
+      "name": "Buffalo",
+      "lat": 41.81068191664591,
+      "lon": -76.48552298433762
+    }
+  ]
+}

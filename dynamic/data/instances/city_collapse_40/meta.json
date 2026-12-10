@@ -1,0 +1,568 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      4
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0
+    ],
+    [
+      1,
+      3,
+      4,
+      7,
+      11,
+      12,
+      14
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      10,
+      12,
+      16
+    ],
+    [
+      5,
+      9,
+      15
+    ],
+    [
+      1,
+      5,
+      8
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      19
+    ],
+    [
+      14
+    ],
+    [
+      8,
+      10,
+      15
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      6,
+      18,
+      19
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      2
+    ],
+    [
+      4,
+      18,
+      19
+    ],
+    [
+      8,
+      9,
+      16
+    ],
+    [
+      4,
+      11,
+      16
+    ],
+    [
+      15
+    ],
+    [
+      1,
+      14,
+      18
+    ],
+    [
+      5
+    ],
+    [
+      9
+    ],
+    [
+      8,
+      9,
+      12,
+      15,
+      17
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "test_balanced_10r_5f_20i_s2001",
+  "timestamp": "2026-06-14T22:10:52.228919",
+  "seed": 2001,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "top",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "population": 8400000
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "population": 3900000
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "population": 2700000
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604,
+      "lon": -95.3698,
+      "population": 2300000
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4484,
+      "lon": -112.074,
+      "population": 1700000
+    },
+    {
+      "name": "Philadelphia",
+      "lat": 39.9526,
+      "lon": -75.1652,
+      "population": 1600000
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241,
+      "lon": -98.4936,
+      "population": 1500000
+    },
+    {
+      "name": "San Diego",
+      "lat": 32.7157,
+      "lon": -117.1611,
+      "population": 1400000
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7767,
+      "lon": -96.797,
+      "population": 1300000
+    },
+    {
+      "name": "San Jose",
+      "lat": 37.3382,
+      "lon": -121.8863,
+      "population": 1000000
+    }
+  ],
+  "facilities": [
+    {
+      "name": "New York",
+      "lat": 40.591168,
+      "lon": -74.191472
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.100755,
+      "lon": -117.19850875
+    },
+    {
+      "name": "Houston",
+      "lat": 30.430349019607842,
+      "lon": -96.65236078431373
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298
+    }
+  ],
+  "version": "dynamic-instance-v2",
+  "horizon": 10000,
+  "n_changes": 40,
+  "change_time_points": [
+    213,
+    414,
+    628,
+    818,
+    1077,
+    1261,
+    1519,
+    1755,
+    2044,
+    2454,
+    2664,
+    2979,
+    3140,
+    3402,
+    3743,
+    3944,
+    4159,
+    4386,
+    4640,
+    4984,
+    5094,
+    5454,
+    5669,
+    5751,
+    6099,
+    6465,
+    6645,
+    6759,
+    7192,
+    7433,
+    7712,
+    7803,
+    8023,
+    8466,
+    8521,
+    8886,
+    9021,
+    9325,
+    9621,
+    9856
+  ],
+  "dynamic_seed_change": 0,
+  "dynamic_change_type": "hetero",
+  "dynamic_amplitude": 1.0,
+  "dynamic_region_weight": 0.2,
+  "dynamic_order_mix_weight": 0.0,
+  "dynamic_city_fall_weight": 0.8,
+  "dynamic_top_share": 0.8,
+  "dynamic_p_up": 0.5,
+  "dynamic_coef_bounds": [
+    0.25,
+    4.0
+  ],
+  "dynamic_city_floor": 0.3,
+  "dynamic_min_gap": 50,
+  "dynamic_top_regions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "dynamic_change_log": [
+    {
+      "period": 213,
+      "kind": "city_fall",
+      "magnitude": 0.6349
+    },
+    {
+      "period": 414,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.9066
+    },
+    {
+      "period": 628,
+      "kind": "city_fall",
+      "magnitude": 0.8647
+    },
+    {
+      "period": 818,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "down",
+      "magnitude": 0.5014
+    },
+    {
+      "period": 1077,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.5878
+    },
+    {
+      "period": 1261,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.5142
+    },
+    {
+      "period": 1519,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "down",
+      "magnitude": 0.6918
+    },
+    {
+      "period": 1755,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.8442
+    },
+    {
+      "period": 2044,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.6551
+    },
+    {
+      "period": 2454,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7858
+    },
+    {
+      "period": 2664,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.9451
+    },
+    {
+      "period": 2979,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.8935
+    },
+    {
+      "period": 3140,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.5751
+    },
+    {
+      "period": 3402,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.7023
+    },
+    {
+      "period": 3743,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "down",
+      "magnitude": 0.6493
+    },
+    {
+      "period": 3944,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "up",
+      "magnitude": 0.6826
+    },
+    {
+      "period": 4159,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.9773
+    },
+    {
+      "period": 4386,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "up",
+      "magnitude": 0.9745
+    },
+    {
+      "period": 4640,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.8929
+    },
+    {
+      "period": 4984,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.5575
+    },
+    {
+      "period": 5094,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.9318
+    },
+    {
+      "period": 5454,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "down",
+      "magnitude": 0.945
+    },
+    {
+      "period": 5669,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.9618
+    },
+    {
+      "period": 5751,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.5203
+    },
+    {
+      "period": 6099,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "down",
+      "magnitude": 0.508
+    },
+    {
+      "period": 6465,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.9207
+    },
+    {
+      "period": 6645,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "up",
+      "magnitude": 0.7811
+    },
+    {
+      "period": 6759,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.5623
+    },
+    {
+      "period": 7192,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.7802
+    },
+    {
+      "period": 7433,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.9795
+    },
+    {
+      "period": 7712,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "up",
+      "magnitude": 0.5727
+    },
+    {
+      "period": 7803,
+      "kind": "region_total",
+      "region": 4,
+      "direction": "down",
+      "magnitude": 0.7077
+    },
+    {
+      "period": 8023,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.5393
+    },
+    {
+      "period": 8466,
+      "kind": "region_total",
+      "region": 6,
+      "direction": "down",
+      "magnitude": 0.5634
+    },
+    {
+      "period": 8521,
+      "kind": "region_total",
+      "region": 1,
+      "direction": "up",
+      "magnitude": 0.7149
+    },
+    {
+      "period": 8886,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "down",
+      "magnitude": 0.6349
+    },
+    {
+      "period": 9021,
+      "kind": "region_total",
+      "region": 0,
+      "direction": "up",
+      "magnitude": 0.9975
+    },
+    {
+      "period": 9325,
+      "kind": "region_total",
+      "region": 5,
+      "direction": "down",
+      "magnitude": 0.9062
+    },
+    {
+      "period": 9621,
+      "kind": "region_total",
+      "region": 3,
+      "direction": "up",
+      "magnitude": 0.9304
+    },
+    {
+      "period": 9856,
+      "kind": "region_total",
+      "region": 2,
+      "direction": "up",
+      "magnitude": 0.8573
+    }
+  ],
+  "dynamic_seed_order": 0
+}

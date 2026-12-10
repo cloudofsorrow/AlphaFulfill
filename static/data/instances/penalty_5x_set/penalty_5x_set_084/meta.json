@@ -1,0 +1,225 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      3,
+      18
+    ],
+    [
+      4,
+      6,
+      13
+    ],
+    [
+      5,
+      17
+    ],
+    [
+      2,
+      4,
+      5
+    ],
+    [
+      1
+    ],
+    [
+      6
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      10
+    ],
+    [
+      0
+    ],
+    [
+      3,
+      6,
+      13
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      4
+    ],
+    [
+      16
+    ],
+    [
+      0,
+      3,
+      9,
+      11,
+      13,
+      17
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      2,
+      3,
+      5,
+      7,
+      8,
+      11,
+      16
+    ],
+    [
+      10,
+      16,
+      18
+    ],
+    [
+      17
+    ],
+    [
+      6,
+      16
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      0,
+      6,
+      7,
+      8,
+      12,
+      13
+    ],
+    [
+      2,
+      3,
+      13
+    ],
+    [
+      0,
+      2,
+      6,
+      10,
+      16,
+      17
+    ],
+    [
+      3
+    ],
+    [
+      2
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "penalty_5x_set_084",
+  "timestamp": "2026-06-05T14:33:43.172256",
+  "seed": 84,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 5.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Fort Wayne",
+      "lat": 41.079273,
+      "lon": -85.13935129999999,
+      "population": 256496
+    },
+    {
+      "name": "Santa Ana",
+      "lat": 33.7455731,
+      "lon": -117.8678338,
+      "population": 334227
+    },
+    {
+      "name": "Durham",
+      "lat": 35.99403289999999,
+      "lon": -78.898619,
+      "population": 245475
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522342,
+      "lon": -118.24368490000002,
+      "population": 3884307
+    },
+    {
+      "name": "Chandler",
+      "lat": 33.3061605,
+      "lon": -111.8412502,
+      "population": 249146
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 39.768403,
+      "lon": -86.158068,
+      "population": 843393
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "San Antonio",
+      "lat": 29.4241219,
+      "lon": -98.4936282,
+      "population": 1409019
+    },
+    {
+      "name": "Plano",
+      "lat": 33.0198431,
+      "lon": -96.6988856,
+      "population": 274409
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Los Angeles",
+      "lat": 34.027937982529735,
+      "lon": -118.21390688100107
+    },
+    {
+      "name": "Dallas",
+      "lat": 31.193222975128794,
+      "lon": -97.60065831247947
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 39.32965141397755,
+      "lon": -84.63928943750078
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.570242255533486,
+      "lon": -111.2204590807923
+    }
+  ]
+}
