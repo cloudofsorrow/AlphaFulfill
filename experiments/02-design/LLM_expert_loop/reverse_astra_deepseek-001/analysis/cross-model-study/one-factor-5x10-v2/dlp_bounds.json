@@ -1,0 +1,302 @@
+{
+  "warehouses_20_8901": {
+    "cost": 106293.11515700677,
+    "seconds": 9.483313342556357,
+    "status": "optimal"
+  },
+  "warehouses_12_8901": {
+    "cost": 106587.14246179366,
+    "seconds": 4.099143216386437,
+    "status": "optimal"
+  },
+  "warehouses_4_8901": {
+    "cost": 111279.80898407708,
+    "seconds": 0.962659390643239,
+    "status": "optimal"
+  },
+  "cities_99_8901": {
+    "cost": 114261.31995308623,
+    "seconds": 2.510878998786211,
+    "status": "optimal"
+  },
+  "cities_30_8901": {
+    "cost": 112255.40838053207,
+    "seconds": 0.6360371727496386,
+    "status": "optimal"
+  },
+  "order_types_260_8901": {
+    "cost": 111887.42517534753,
+    "seconds": 2.864265574142337,
+    "status": "optimal"
+  },
+  "order_types_78_8901": {
+    "cost": 110669.2563785266,
+    "seconds": 0.6710112076252699,
+    "status": "optimal"
+  },
+  "max_basket_70_8901": {
+    "cost": 123140.50136114826,
+    "seconds": 0.4131705705076456,
+    "status": "optimal"
+  },
+  "max_basket_21_8901": {
+    "cost": 121952.24879126223,
+    "seconds": 0.2549052480608225,
+    "status": "optimal"
+  },
+  "sku_90_8901": {
+    "cost": 121627.41335914968,
+    "seconds": 0.22070994786918163,
+    "status": "optimal"
+  },
+  "sku_60_8901": {
+    "cost": 114862.19773347217,
+    "seconds": 0.2228886689990759,
+    "status": "optimal"
+  },
+  "basic_8901": {
+    "cost": 115950.28659632696,
+    "seconds": 0.2260726299136877,
+    "status": "optimal"
+  },
+  "warehouses_20_8902": {
+    "cost": 109841.77046595844,
+    "seconds": 11.703765884041786,
+    "status": "optimal"
+  },
+  "warehouses_12_8902": {
+    "cost": 117281.62809110647,
+    "seconds": 3.4803176932036877,
+    "status": "optimal"
+  },
+  "warehouses_4_8902": {
+    "cost": 122113.93153466607,
+    "seconds": 0.8255185838788748,
+    "status": "optimal"
+  },
+  "cities_99_8902": {
+    "cost": 121051.33043944412,
+    "seconds": 2.1898575350642204,
+    "status": "optimal"
+  },
+  "cities_30_8902": {
+    "cost": 122091.40231057146,
+    "seconds": 0.5980432722717524,
+    "status": "optimal"
+  },
+  "order_types_260_8902": {
+    "cost": 113855.78438007079,
+    "seconds": 2.7242495361715555,
+    "status": "optimal"
+  },
+  "warehouses_12_8903": {
+    "cost": 109521.52670823921,
+    "seconds": 3.6617825999855995,
+    "status": "optimal"
+  },
+  "warehouses_4_8903": {
+    "cost": 116546.22975616861,
+    "seconds": 0.9038048200309277,
+    "status": "optimal"
+  },
+  "warehouses_12_8904": {
+    "cost": 110856.25276480484,
+    "seconds": 3.0822975244373083,
+    "status": "optimal"
+  },
+  "warehouses_4_8904": {
+    "cost": 117217.70379278566,
+    "seconds": 0.9694216363132,
+    "status": "optimal"
+  },
+  "warehouses_12_8905": {
+    "cost": 110164.97741213514,
+    "seconds": 4.123945167288184,
+    "status": "optimal"
+  },
+  "warehouses_4_8905": {
+    "cost": 113640.8031537482,
+    "seconds": 0.8590626176446676,
+    "status": "optimal"
+  },
+  "sku_90_8902": {
+    "cost": 115948.81268116382,
+    "seconds": 0.2573051992803812,
+    "status": "optimal"
+  },
+  "max_basket_21_8902": {
+    "cost": 116577.09252222953,
+    "seconds": 0.3048751875758171,
+    "status": "optimal"
+  },
+  "max_basket_70_8902": {
+    "cost": 116796.02328636097,
+    "seconds": 0.5025605726987123,
+    "status": "optimal"
+  },
+  "order_types_78_8902": {
+    "cost": 117172.12296203003,
+    "seconds": 0.6751458160579205,
+    "status": "optimal"
+  },
+  "sku_60_8902": {
+    "cost": 116540.72754906351,
+    "seconds": 0.23115045949816704,
+    "status": "optimal"
+  },
+  "basic_8902": {
+    "cost": 119672.86468559329,
+    "seconds": 0.19853254407644272,
+    "status": "optimal"
+  },
+  "warehouses_20_8903": {
+    "cost": 105578.90899700193,
+    "seconds": 13.609636895358562,
+    "status": "optimal"
+  },
+  "cities_99_8903": {
+    "cost": 116566.57582772068,
+    "seconds": 2.3429991379380226,
+    "status": "optimal"
+  },
+  "cities_30_8903": {
+    "cost": 116808.84709324161,
+    "seconds": 0.5142614152282476,
+    "status": "optimal"
+  },
+  "order_types_78_8903": {
+    "cost": 109307.21176569638,
+    "seconds": 0.7500509284436703,
+    "status": "optimal"
+  },
+  "order_types_260_8903": {
+    "cost": 106901.39047507761,
+    "seconds": 2.8545240871608257,
+    "status": "optimal"
+  },
+  "max_basket_70_8903": {
+    "cost": 115019.9749903548,
+    "seconds": 0.3703595530241728,
+    "status": "optimal"
+  },
+  "max_basket_21_8903": {
+    "cost": 114931.02373135892,
+    "seconds": 0.301286356523633,
+    "status": "optimal"
+  },
+  "sku_90_8903": {
+    "cost": 114259.66239538541,
+    "seconds": 0.18184366822242737,
+    "status": "optimal"
+  },
+  "sku_60_8903": {
+    "cost": 114264.09681606792,
+    "seconds": 0.1952410228550434,
+    "status": "optimal"
+  },
+  "basic_8903": {
+    "cost": 113368.05994426418,
+    "seconds": 0.21718418039381504,
+    "status": "optimal"
+  },
+  "warehouses_20_8904": {
+    "cost": 108078.39989161001,
+    "seconds": 6.5675425454974174,
+    "status": "optimal"
+  },
+  "cities_99_8904": {
+    "cost": 118937.66880832378,
+    "seconds": 1.8689702171832323,
+    "status": "optimal"
+  },
+  "cities_30_8904": {
+    "cost": 117341.71843650514,
+    "seconds": 0.6534007526934147,
+    "status": "optimal"
+  },
+  "order_types_260_8904": {
+    "cost": 112386.71770439282,
+    "seconds": 1.8979316633194685,
+    "status": "optimal"
+  },
+  "order_types_78_8904": {
+    "cost": 113257.2603755371,
+    "seconds": 0.5105941519141197,
+    "status": "optimal"
+  },
+  "max_basket_70_8904": {
+    "cost": 117962.56236748189,
+    "seconds": 0.49772340431809425,
+    "status": "optimal"
+  },
+  "max_basket_21_8904": {
+    "cost": 116688.53582405811,
+    "seconds": 0.195801867172122,
+    "status": "optimal"
+  },
+  "sku_90_8904": {
+    "cost": 116349.63458742399,
+    "seconds": 0.1446143165230751,
+    "status": "optimal"
+  },
+  "sku_60_8904": {
+    "cost": 120726.59193680019,
+    "seconds": 0.17639502324163914,
+    "status": "optimal"
+  },
+  "basic_8904": {
+    "cost": 115195.0560248309,
+    "seconds": 0.23440768010914326,
+    "status": "optimal"
+  },
+  "warehouses_20_8905": {
+    "cost": 104195.41087257955,
+    "seconds": 6.084302442148328,
+    "status": "optimal"
+  },
+  "cities_30_8905": {
+    "cost": 115984.33360410867,
+    "seconds": 0.4746775049716234,
+    "status": "optimal"
+  },
+  "cities_99_8905": {
+    "cost": 117638.75132143743,
+    "seconds": 1.741228275001049,
+    "status": "optimal"
+  },
+  "order_types_260_8905": {
+    "cost": 109565.90388234312,
+    "seconds": 2.738306000828743,
+    "status": "optimal"
+  },
+  "order_types_78_8905": {
+    "cost": 113148.69980722903,
+    "seconds": 0.5134759731590748,
+    "status": "optimal"
+  },
+  "max_basket_70_8905": {
+    "cost": 125125.40682847482,
+    "seconds": 0.5019638482481241,
+    "status": "optimal"
+  },
+  "max_basket_21_8905": {
+    "cost": 124141.77470010819,
+    "seconds": 0.17363151162862778,
+    "status": "optimal"
+  },
+  "sku_90_8905": {
+    "cost": 123646.0552355571,
+    "seconds": 0.19884138368070126,
+    "status": "optimal"
+  },
+  "sku_60_8905": {
+    "cost": 120746.72955430788,
+    "seconds": 0.130739601328969,
+    "status": "optimal"
+  },
+  "basic_8905": {
+    "cost": 118798.78431955948,
+    "seconds": 0.1463765650987625,
+    "status": "optimal"
+  }
+}

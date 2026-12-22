@@ -111,7 +111,9 @@ class Instance:
     # ------------------------------------------------------------------
     # Persistence
     # ------------------------------------------------------------------
-    def save(self, root_dir: Path | str, name: str | None = None) -> Path:
+    def save(
+        self, root_dir: Path | str, name: str | None = None, *, compact_costs: bool = False,
+    ) -> Path:
         """Serialize instance to disk and write a business-card README.
 
         Returns the output directory path.
@@ -119,15 +121,21 @@ class Instance:
         out_dir = Path(root_dir) / name
         out_dir.mkdir(parents=True, exist_ok=True)
 
-        # Numpy arrays
+        # A broadcast cost tensor repeats the same warehouse-region cost for each SKU.
+        if compact_costs:
+            if self.n_items > 1 and self.c.strides[1] != 0:
+                raise ValueError("compact_costs requires costs broadcast across SKUs")
+            costs = {"c_per_facility_region": self.c[:, 0, :]}
+        else:
+            costs = {"c": self.c}
         np.savez_compressed(
             out_dir / "arrays.npz",
             lam=self.lam,
             S=self.S,
-            c=self.c,
             b=self.b,
             d=self.d,
             region_pop=self.region_pop,
+            **costs,
         )
 
         # JSON-serializable metadata
@@ -155,23 +163,34 @@ class Instance:
         with open(dpath / "meta.json", "r", encoding="utf-8") as f:
             meta = json.load(f)
 
-        ar = np.load(dpath / "arrays.npz")
-        return cls(
-            n_items=meta["n_items"],
-            n_regions=meta["n_regions"],
-            n_facilities=meta["n_facilities"],
-            n_order_types=meta["n_order_types"],
-            T=meta["T"],
-            order_types=[tuple(q) for q in meta["order_types"]],
-            lam=ar["lam"],
-            lam0=meta["lam0"],
-            S=ar["S"],
-            c=ar["c"],
-            b=ar["b"],
-            d=ar["d"],
-            region_pop=ar["region_pop"],
-            meta=meta,
-        )
+        with np.load(dpath / "arrays.npz") as ar:
+            if "c" in ar.files:
+                costs = ar["c"]
+            else:
+                per_route = ar["c_per_facility_region"]
+                route_shape = (meta["n_facilities"], meta["n_regions"])
+                if per_route.shape != route_shape:
+                    raise ValueError(f"expected costs for {route_shape} warehouse-region pairs")
+                costs = np.broadcast_to(
+                    per_route[:, None, :],
+                    (meta["n_facilities"], meta["n_items"], meta["n_regions"]),
+                )
+            return cls(
+                n_items=meta["n_items"],
+                n_regions=meta["n_regions"],
+                n_facilities=meta["n_facilities"],
+                n_order_types=meta["n_order_types"],
+                T=meta["T"],
+                order_types=[tuple(q) for q in meta["order_types"]],
+                lam=ar["lam"],
+                lam0=meta["lam0"],
+                S=ar["S"],
+                c=costs,
+                b=ar["b"],
+                d=ar["d"],
+                region_pop=ar["region_pop"],
+                meta=meta,
+            )
 
 
 # ---------------------------------------------------------------------------
@@ -244,7 +263,7 @@ def _write_instance_card(out_dir: Path, name: str, meta: dict) -> None:
         "",
         "## Files",
         "",
-        f"- `arrays.npz` — serialized numpy arrays (lam, S, c, b, d, region_pop)",
+        "- `arrays.npz` — serialized arrays (lam, S, costs, b, d, region_pop)",
         f"- `meta.json` — full metadata including order_types and provenance",
         f"- `README.md` — this file",
         "",

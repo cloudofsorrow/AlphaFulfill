@@ -1,0 +1,66 @@
+[
+  {
+    "method": "astra_deepseek",
+    "generation": 5,
+    "candidate_id": 53,
+    "code_key": "a65000604acb830b6ee381362fc93cc4c4a8e9d6ce6571a42de45be5553090b4",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018",
+    "original_mean_cost": 108066.39862858373
+  },
+  {
+    "method": "astra_deepseek",
+    "generation": 11,
+    "candidate_id": 277,
+    "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018",
+    "original_mean_cost": 108071.4445960497
+  },
+  {
+    "method": "astra_deepseek",
+    "generation": 15,
+    "candidate_id": 277,
+    "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018",
+    "original_mean_cost": 108071.4445960497
+  },
+  {
+    "method": "astra_deepseek",
+    "generation": 18,
+    "candidate_id": 513,
+    "code_key": "ef995a921926bac3ca1556b39666a4833b758b7b1509c142e598d48c44a97321",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018",
+    "original_mean_cost": 108062.27953911711
+  },
+  {
+    "method": "deepseek_astra",
+    "generation": 5,
+    "candidate_id": 104,
+    "code_key": "1e6053220a5680a9944d2413ec6f653364705fda75bcbebee8ad474b9fc55eec",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution",
+    "original_mean_cost": 108282.71017051619
+  },
+  {
+    "method": "deepseek_astra",
+    "generation": 11,
+    "candidate_id": 278,
+    "code_key": "47256bfb46c498d06f284149edc18bfa5705d9ad4aa234fde19ad1e49a59b9aa",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution",
+    "original_mean_cost": 108142.53421685689
+  },
+  {
+    "method": "deepseek_astra",
+    "generation": 15,
+    "candidate_id": 453,
+    "code_key": "9836affc8bd78dc8057c6758e433b8407979059aae7a3bd6f13b3d636d89efb7",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution",
+    "original_mean_cost": 108110.2415697141
+  },
+  {
+    "method": "deepseek_astra",
+    "generation": 18,
+    "candidate_id": 453,
+    "code_key": "9836affc8bd78dc8057c6758e433b8407979059aae7a3bd6f13b3d636d89efb7",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution",
+    "original_mean_cost": 108110.2415697141
+  }
+]

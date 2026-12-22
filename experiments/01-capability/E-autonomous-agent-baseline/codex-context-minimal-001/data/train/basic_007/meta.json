@@ -1,0 +1,210 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      12,
+      17
+    ],
+    [
+      15
+    ],
+    [
+      5
+    ],
+    [
+      17
+    ],
+    [
+      2,
+      15,
+      19
+    ],
+    [
+      6
+    ],
+    [
+      19
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      6,
+      9,
+      10,
+      11,
+      14,
+      15,
+      18
+    ],
+    [
+      0
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      8,
+      17
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      7
+    ],
+    [
+      2,
+      10,
+      11
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      6,
+      12,
+      19
+    ],
+    [
+      1
+    ],
+    [
+      4
+    ],
+    [
+      2,
+      7,
+      19
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      12,
+      19
+    ],
+    [
+      8
+    ]
+  ],
+  "lam0": 0.09999999999999987,
+  "name": "basic_007",
+  "timestamp": "2026-06-05T14:25:07.752508",
+  "seed": 7,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Seattle",
+      "lat": 47.6062095,
+      "lon": -122.33207079999998,
+      "population": 652405
+    },
+    {
+      "name": "Buffalo",
+      "lat": 42.8864468,
+      "lon": -78.8783689,
+      "population": 258959
+    },
+    {
+      "name": "Laredo",
+      "lat": 27.530567100000003,
+      "lon": -99.4803241,
+      "population": 248142
+    },
+    {
+      "name": "Cincinnati",
+      "lat": 39.1031182,
+      "lon": -84.5120196,
+      "population": 297517
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068,
+      "population": 214237
+    },
+    {
+      "name": "Charlotte",
+      "lat": 35.2270869,
+      "lon": -80.8431267,
+      "population": 792862
+    },
+    {
+      "name": "Anaheim",
+      "lat": 33.8352932,
+      "lon": -117.9145036,
+      "population": 345012
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.4151843,
+      "lon": -111.8314724,
+      "population": 457587
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276,
+      "population": 610613
+    },
+    {
+      "name": "Greensboro",
+      "lat": 36.0726354,
+      "lon": -79.79197540000001,
+      "population": 279639
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Seattle",
+      "lat": 46.6204854206984,
+      "lon": -120.81981183382018
+    },
+    {
+      "name": "Greensboro",
+      "lat": 37.29776912670897,
+      "lon": -81.02043024413746
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 33.174122209164196,
+      "lon": -98.0839063399235
+    },
+    {
+      "name": "Mesa",
+      "lat": 33.595775867902276,
+      "lon": -114.44637568342597
+    }
+  ]
+}

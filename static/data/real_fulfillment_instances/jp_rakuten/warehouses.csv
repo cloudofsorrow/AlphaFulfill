@@ -1,0 +1,11 @@
+id,name,lat,lon,address,reverse_geocode
+RFC流山,流山市,35.887527,139.897837,千葉県流山市森のロジスティクスパーク3丁目261,[大字南（12220）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.887527&lon=139.897837)
+RFC習志野,習志野市,35.701766,140.074946,千葉県習志野市東習志野7丁目3-1,[東習志野七丁目（12216）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.701766&lon=140.074946)
+RFC松戸,松戸市,35.783245,139.926735,千葉県松戸市稔台5丁目1-1,[稔台五丁目（12207）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.783245&lon=139.926735)
+RFC所沢,所沢市,35.833729,139.477709,埼玉県所沢市下富1348-1,[大字下富（11208）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.833729&lon=139.477709)
+RFC中央林間,大和市,35.502402,139.453112,神奈川県大和市中央林間7丁目12-2,[中央林間七丁目（14213）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.502402&lon=139.453112)
+RFC相模原,相模原市,35.561581,139.345059,神奈川県相模原市中央区田名字赤坂3700-1,[田名（14152）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=35.561581&lon=139.345059)
+RFC枚方,枚方市,34.826619,135.700148,大阪府枚方市長尾谷町1丁目2-1,[長尾谷町一丁目（27210）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=34.826619&lon=135.700148)
+RFC八尾,八尾市,34.623025,135.631775,大阪府八尾市郡川1丁目557,[郡川一丁目（27212）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=34.623025&lon=135.631775)
+RFC茨木,茨木市,34.80064,135.558181,大阪府茨木市丑寅1丁目1-1,[丑寅一丁目（27211）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=34.800640&lon=135.558181)
+RFC福岡,粕屋町,33.633577,130.494732,福岡県糟屋郡粕屋町大字上大隈字部木原758,[大字上大隈（40349）](https://mreversegeocoder.gsi.go.jp/reverse-geocoder/LonLatToAddress?lat=33.633577&lon=130.494732)

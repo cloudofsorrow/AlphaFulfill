@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "review_id": "astra-deepseek-001-g00005",
+  "generation": 5,
+  "checkpoint_sha256": "9009193b6ae1eb894a7aa61464f9a7f6e72368de879a5f10d0c529be6e610511",
+  "decision": "tag",
+  "tags": [
+    {
+      "id": "tighten-dual-convergence",
+      "candidate_ids": [53, 107, 46],
+      "scope": "presolve",
+      "title": "提高资源价格对偶拟合的收敛精度",
+      "instruction": "在 presolve.py 的 _ne_fit 与 presolve() 外层循环中收紧收敛：把外层 presolve() 的 `for _ in range(5)` 增至 range(8)，内层 _ne_fit 的 sweeps 上限从 `max(3, min(10, int(700000/work)))` 提到 `max(3, min(14, int(1000000/work)))`，并把收敛门槛从 `largest_change <= max(1e-10, 0.008 * temperature)` 收紧到 `max(1e-12, 0.003 * temperature)`。保留收敛即提前 break 的逻辑（_ne_fit 与 presolve() 外层 `if not added: break`），确保价格收敛后不再无谓耗时；若 presolve_time 明显上升导致 evaluate_pair 逼近 300s 超时，优先以更多 sweeps 换取价格收敛而非新增更多 item/面。",
+      "rationale": "最优个体 regret=1.00376（仅 0.376% 高于 DLP 下界），剩余 gap 主要来自机会成本模型的一阶线性近似误差。当前 _ne_fit 的坐标上升 sweeps 被 min(10, int(700000/work)) 封顶、外层仅迭代 5 次，资源价格可能未收敛到运输对偶最优，导致机会成本系统性偏差。提高收敛精度是直接、低风险、纯针对 cost 的手段；用提前 break 控制耗时避免触达 300s 评估超时。"
+    },
+    {
+      "id": "cache-envelope-decode",
+      "candidate_ids": [53, 81, 101],
+      "scope": "dispatch",
+      "title": "缓存信封解码，削减每次到达的重复 blob 解析",
+      "instruction": "在 dispatch.py 的 dispatch() 与 _jie_opportunities 中，把只依赖 artifact 的逐面解码与依赖当前 S 的求值分离：对每个 item 的 record，一次性解析出 (facilities, price_unit, mean_unit, noise_unit, per-face prices 列表, per-face mean_word, per-face deviation_words)，在 dispatch() 内按 item 建 dict 缓存（例如局部变量 models 旁再建 decode_cache），后续每次到达对同一 item 复用该解码；`inventory_term = sum(price[g] * S[facilities[g], item])` 与 `V(s)-V(s-e_g)` 有限差分仍须每单用当前 S 现算。缓存只能存 artifact 的确定性解码（不含 S、不含跨订单状态），遵守 R2 不跨订单泄漏信息。不要用模块级可变全局缓存。",
+      "rationale": "最优个体 dispatch_time=6.48s，是 id=18(0.50s)/id=62(0.58s) 的约 13 倍，主要成本是每到达、每 item 都重新解析整段 blob（F 面 × (G+1+B) 个 word）。这使 g003–g005 多个更复杂的 presolve 变异（bellman_network_values、online_pooled_values、pooled_online_values 等）因 evaluate_pair 超过 300s 被判 all_attempts_crashed，可能更优的模型根本没被评估。降 dispatch 时间可让 presolve 在相同超时预算内容纳更多面（更精确的联合库存包络）从而间接降 cost，同时直接服务 g015 的缩短时间目标。"
+    },
+    {
+      "id": "tilt-faces-to-high-impact",
+      "candidate_ids": [53, 107],
+      "scope": "presolve",
+      "title": "向高 impact item 倾斜面预算而非均摊",
+      "instruction": "在 presolve.py 的面预算分配段（specifications 按 -impact 排序后、available=224000 字节预算与 44 次加面循环），把高 impact item 的初始 faces 从统一 4 提升：对排序后前 1/3 的 specification 设 faces=8，中间 1/3 设 faces=4，末尾 1/3 设 faces=2；44 次加面循环改为按 impact 降序优先给高 impact item 加面（每轮给 impact 最高的、stride 仍装得下的 item 加 1 面）而非遍历均摊。整体仍受 available 字节预算约束，低 impact item 可以少面或直接不入选。",
+      "rationale": "机会成本在高库存区的非线性（分片线性包络的转折）越粗，稀缺物品边际价值偏差越大。当前每 item 初始 faces=4 再逐面均摊，导致高稀缺度/高 impact item 的面数与其价值不成比例。稀缺物品的联合库存包络面数不足会直接放大其机会成本误差，是 0.376% gap 的可压缩成分。倾斜面预算在相同字节预算下让边际价值最敏感的物品更准。"
+    }
+  ],
+  "rationale": "cost 已在 112353.79（0.376% 高于 DLP）停滞 4 代，路由精确，剩余 gap 来自机会成本模型精度与评估超时对搜索的限制。三条 tag 分别针对：对偶收敛精度（直接降 cost）、dispatch 解码缓存（消除评估超时对更优模型的扼杀 + 服务 g015 运行时）、高 impact item 面倾斜（相同预算下更准的稀缺边际价值）。"
+}

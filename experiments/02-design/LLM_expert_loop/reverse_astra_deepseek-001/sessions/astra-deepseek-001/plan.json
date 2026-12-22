@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "workflow": "formal_phased_expert",
+  "name": "Astra with DeepSeek V4 Pro expert",
+  "generator_model": "gpt-6-astra",
+  "expert_model": "DeepSeek V4 Pro via DSH",
+  "expert_feedback_policy": "independent",
+  "stage_ends": [
+    5,
+    11,
+    15,
+    19
+  ],
+  "review_generations": [
+    5,
+    11,
+    15
+  ],
+  "review_target_policies": {
+    "5": "any",
+    "11": "any",
+    "15": "any"
+  },
+  "max_tags_per_review": null,
+  "stage_timeout_seconds": 86400,
+  "stall_notice_seconds": 3600,
+  "unresolved_parameters": [],
+  "phases": [
+    {
+      "until_generation": 5,
+      "checker_model": "gpt-6.1-sol",
+      "select_objectives": [
+        "cost"
+      ],
+      "select_tol": 0.0,
+      "max_api_calls": 300,
+      "early_stop_patience": null
+    },
+    {
+      "until_generation": 11,
+      "checker_model": "gpt-6.1-sol",
+      "select_objectives": [
+        "cost"
+      ],
+      "select_tol": 0.0,
+      "max_api_calls": 700,
+      "early_stop_patience": null
+    },
+    {
+      "until_generation": 15,
+      "checker_model": "gpt-6.1-sol",
+      "select_objectives": [
+        "cost"
+      ],
+      "select_tol": 0.0,
+      "max_api_calls": 2000,
+      "early_stop_patience": null
+    },
+    {
+      "until_generation": 19,
+      "checker_model": "gpt-6.1-sol",
+      "select_objectives": [
+        "cost",
+        "dispatch_time",
+        "presolve_time"
+      ],
+      "select_tol": 0.005,
+      "max_api_calls": 1300,
+      "early_stop_patience": 2
+    }
+  ],
+  "runner_args": [
+    "--backend",
+    "api",
+    "--model",
+    "gpt-6-astra",
+    "--checker-model",
+    "gpt-6.1-sol",
+    "--train-instances-dir",
+    "static/data/instances/basic_20",
+    "--eval-seeds",
+    "111",
+    "--evolution-seed",
+    "2026111101",
+    "--pop-size",
+    "12",
+    "--elite-size",
+    "2",
+    "--n-presolve-init",
+    "6",
+    "--min-presolve-methods",
+    "4",
+    "--presolve-offspring",
+    "4",
+    "--dispatch-offspring",
+    "4",
+    "--dispatch-adapt-batch-size",
+    "4",
+    "--llm-concurrency",
+    "12",
+    "--adapt-concurrency",
+    "12",
+    "--eval-concurrency",
+    "4",
+    "--max-api-calls",
+    "300",
+    "--select-objectives",
+    "cost",
+    "--select-tol",
+    "0",
+    "--evaluation-timeout-seconds",
+    "300",
+    "--llm-timeout-seconds",
+    "600",
+    "--llm-max-retries",
+    "10",
+    "--stream",
+    "--run-kind",
+    "formal",
+    "--experiment",
+    "02-design/reverse_astra_deepseek",
+    "--arm",
+    "deepseek-expert",
+    "--replicate",
+    "001",
+    "--presolve-init-guidance",
+    "guided",
+    "--early-stop-min-iters",
+    "3",
+    "--early-stop-tol",
+    "1e-6",
+    "--dlp",
+    "--usage-gate",
+    "--temperature",
+    "0.9",
+    "--reasoning-effort",
+    "high",
+    "--max-helpers",
+    "5",
+    "--presolve-dispatch-context",
+    "code",
+    "--checker-batch-size",
+    "16",
+    "--disable-early-stopping"
+  ],
+  "reference": "Native guided mainline plus three pre-review unguided continuations",
+  "expert_protocol": {
+    "review": "OM_cost_first_research_decisions",
+    "secondary_goal": "runtime_when_cost_equal",
+    "tag_revision": true,
+    "tag_scheduling": "additional_scoped_expert_mutations",
+    "prompt_version": "v3-cost-decisions",
+    "tag_closure": "consistency_checker_only",
+    "directed_calls_charge_budget": false,
+    "trend_panel": "training_only"
+  },
+  "astra_transport": {
+    "base_url": "https://api.openai.com/v1",
+    "endpoint": "/responses",
+    "reasoning_effort": "high",
+    "read_timeout_seconds": 2400,
+    "max_output_tokens": null,
+    "key_slots": 2
+  },
+  "review_goals": {
+    "5": "主目标是降低履约 cost。依据当前代码和训练证据判断最值得尝试的改动。",
+    "11": "主目标仍是降低履约 cost。结合当前种群、历史进展和已尝试方向，独立决定下一段要改什么。",
+    "15": "尽量维持现有 cost，同时缩短 P/D 运行时间并简化代码。优先保留有效决策逻辑，说明成本与时间的取舍。选择容差 0.5% 是引擎设置。"
+  },
+  "rules_sha256": "f840f8324c682ee303450c77f8db8a4fb83c5dd16b676c28eabcef53c04f6982"
+}

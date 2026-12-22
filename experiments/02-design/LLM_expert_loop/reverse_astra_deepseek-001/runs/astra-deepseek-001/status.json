@@ -1,0 +1,9 @@
+{
+  "state": "completed",
+  "updated_at": "2026-12-11T13:09:35.413305+00:00",
+  "error": null,
+  "generation": 19,
+  "phase_target": 19,
+  "stop_reason": "stage_limit",
+  "attempt_id": "20261211T122236-31cb6ee4"
+}

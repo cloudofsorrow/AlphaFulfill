@@ -1,0 +1,371 @@
+{
+  "n_items": 20,
+  "n_regions": 30,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      11
+    ],
+    [
+      2
+    ],
+    [
+      5
+    ],
+    [
+      14
+    ],
+    [
+      0
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      9,
+      19
+    ],
+    [
+      10,
+      18
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      13,
+      15,
+      17
+    ],
+    [
+      0,
+      4,
+      6
+    ],
+    [
+      1,
+      3,
+      19
+    ],
+    [
+      3,
+      6,
+      14
+    ],
+    [
+      2,
+      10,
+      15,
+      16
+    ],
+    [
+      3,
+      9,
+      15,
+      18
+    ],
+    [
+      1,
+      11,
+      17,
+      19
+    ],
+    [
+      10,
+      13,
+      16,
+      17
+    ],
+    [
+      0,
+      8,
+      14,
+      15,
+      16
+    ],
+    [
+      0,
+      3,
+      6,
+      12,
+      13
+    ],
+    [
+      7,
+      14,
+      16,
+      18,
+      19
+    ],
+    [
+      5,
+      6,
+      7,
+      8,
+      13,
+      14
+    ],
+    [
+      3,
+      5,
+      6,
+      7,
+      15,
+      19
+    ],
+    [
+      1,
+      2,
+      7,
+      9,
+      11,
+      18
+    ],
+    [
+      0,
+      2,
+      4,
+      5,
+      8,
+      14,
+      16
+    ],
+    [
+      2,
+      4,
+      9,
+      12,
+      16,
+      18,
+      19
+    ]
+  ],
+  "lam0": 0.09999999999999998,
+  "name": "cities_30_8905",
+  "timestamp": "2026-12-14T16:36:57.726499",
+  "seed": 8905,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "fictitious_penalty": 2.0,
+  "city_selection": "random",
+  "order_size_strategy": "fixed-size-strata",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Pittsburgh",
+      "lat": 40.4406248,
+      "lon": -79.9958864,
+      "population": 305841
+    },
+    {
+      "name": "Lexington-Fayette",
+      "lat": 38.040583700000006,
+      "lon": -84.50371640000002,
+      "population": 308428
+    },
+    {
+      "name": "Lubbock",
+      "lat": 33.5778631,
+      "lon": -101.8551665,
+      "population": 239538
+    },
+    {
+      "name": "Miami",
+      "lat": 25.7616798,
+      "lon": -80.1917902,
+      "population": 417650
+    },
+    {
+      "name": "Houston",
+      "lat": 29.7604267,
+      "lon": -95.3698028,
+      "population": 2195914
+    },
+    {
+      "name": "Virginia Beach",
+      "lat": 36.8529263,
+      "lon": -75.977985,
+      "population": 448479
+    },
+    {
+      "name": "Glendale",
+      "lat": 33.538652299999995,
+      "lon": -112.1859866,
+      "population": 234632
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068,
+      "population": 214237
+    },
+    {
+      "name": "Kansas City",
+      "lat": 39.0997265,
+      "lon": -94.5785667,
+      "population": 467007
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.8338816,
+      "lon": -104.8213634,
+      "population": 439886
+    },
+    {
+      "name": "Greensboro",
+      "lat": 36.0726354,
+      "lon": -79.79197540000001,
+      "population": 279639
+    },
+    {
+      "name": "St. Paul",
+      "lat": 44.9537029,
+      "lon": -93.0899578,
+      "population": 294873
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "Lincoln",
+      "lat": 40.8257625,
+      "lon": -96.6851982,
+      "population": 268738
+    },
+    {
+      "name": "Portland",
+      "lat": 45.523062200000005,
+      "lon": -122.6764816,
+      "population": 609456
+    },
+    {
+      "name": "Indianapolis",
+      "lat": 39.768403,
+      "lon": -86.158068,
+      "population": 843393
+    },
+    {
+      "name": "Omaha",
+      "lat": 41.25236339999999,
+      "lon": -95.9979883,
+      "population": 434353
+    },
+    {
+      "name": "Minneapolis",
+      "lat": 44.977753,
+      "lon": -93.2650108,
+      "population": 400070
+    },
+    {
+      "name": "Laredo",
+      "lat": 27.530567100000003,
+      "lon": -99.4803241,
+      "population": 248142
+    },
+    {
+      "name": "Tucson",
+      "lat": 32.2217429,
+      "lon": -110.926479,
+      "population": 526116
+    },
+    {
+      "name": "New York",
+      "lat": 40.7127837,
+      "lon": -74.00594129999999,
+      "population": 8405837
+    },
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Scottsdale",
+      "lat": 33.494170399999994,
+      "lon": -111.9260519,
+      "population": 226918
+    },
+    {
+      "name": "Aurora",
+      "lat": 39.7294319,
+      "lon": -104.8319195,
+      "population": 345803
+    },
+    {
+      "name": "Corpus Christi",
+      "lat": 27.8005828,
+      "lon": -97.396381,
+      "population": 316381
+    },
+    {
+      "name": "Madison",
+      "lat": 43.07305170000001,
+      "lon": -89.4012302,
+      "population": 243344
+    },
+    {
+      "name": "Birmingham",
+      "lat": 33.5206608,
+      "lon": -86.80249,
+      "population": 212113
+    },
+    {
+      "name": "Las Vegas",
+      "lat": 36.1699412,
+      "lon": -115.13982959999998,
+      "population": 603488
+    },
+    {
+      "name": "Newark",
+      "lat": 40.735657,
+      "lon": -74.1723667,
+      "population": 278427
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Houston",
+      "lat": 31.578174844618683,
+      "lon": -95.7777252728473
+    },
+    {
+      "name": "Pittsburgh",
+      "lat": 38.23008447249781,
+      "lon": -79.60858535522684
+    },
+    {
+      "name": "Colorado Springs",
+      "lat": 38.58933398413353,
+      "lon": -109.51200430435294
+    },
+    {
+      "name": "Miami",
+      "lat": 25.7616798,
+      "lon": -80.1917902
+    }
+  ],
+  "scenario": "cities_30"
+}

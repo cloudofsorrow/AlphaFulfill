@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "review_id": "astra-deepseek-001-g00011",
+  "generation": 11,
+  "checkpoint_sha256": "1a4908c81c60c0e0148e0ab554e82c2908273d1b063c09745abd7e27999337dd",
+  "decision": "tag",
+  "tags": [
+    {
+      "id": "enable-online-bellman-full-horizon",
+      "candidate_ids": [244, 277, 263],
+      "scope": "presolve",
+      "title": "为满 horizon(T=10000) 启用 online Bellman 表",
+      "instruction": "在 presolve.py 的 kind 选择段中放宽 horizon 门控：把 scalar 分支的 `1 <= horizon <= 8000` 改为 `1 <= horizon <= 20000`（其工作量 horizon*(cap+1) 已由 `dp_work <= 5000000` 真正约束，T=10000 且 cap 很小时几乎免费）；把 joint 分支的 `1 <= horizon <= 5000` 改为 `1 <= horizon <= 10000`，保留 `state_count <= 128` 与 `dp_work <= 10000000` 作为真实门限；当某 item 的 joint 表 dp_work 超预算时，用更稀疏的 times 快照网格（减少 len(times)）而非整体放弃该表。务必保持 scalar 表存边际值（dispatch 直接查表）、joint 表存原值（dispatch 做 stock 维有限差分）的既有语义不变。",
+      "rationale": "全部 20 个训练实例 T=10000，而当前 scalar 门控 horizon<=8000、joint 门控 horizon<=5000，两个条件恒为假，导致 online_joint_values_v2 的头号创新（online Bellman 表）对所有 item 都是死代码，实际全部退回 envelope 的线性时间缩放 h*mean+sqrt(h)*noise。Bellman 递归 V_h=V_{h-1}+E[(R−Delta V_{h-1})_+] 能精确捕捉延续价值的非线性时间依赖，尤其在库存接近耗尽、每单位边际价值随 h 急剧上升时比线性近似更准。g005→g011 的收益来自分层面预算与对偶收敛，时间感知仍是未利用的潜力；启用后应能进一步压缩 0.317% 的 gap。"
+    },
+    {
+      "id": "densify-bellman-time-stock-grid",
+      "candidate_ids": [244, 277, 263],
+      "scope": "presolve",
+      "title": "加密 Bellman 表的早期时间与局部库存网格",
+      "instruction": "在 Bellman 表启用后，把 times 网格在 h 较小处加密：固定点从 {1,2,3,4,6,8} 扩展为 {1..16, 24, 32, 48, 64}，再叠加现有 power 网格 horizon**(a/21) 覆盖尾部；同时把 nodes（scalar）或 caps 网格在“当前库存附近”加密：加入 {n-1, n, n+1}（n=当前库存，受 cap 上界约束），使 dispatch 的库存 bracket / 有限差分在策略实际运作的库存水平处局部更准。总字节与 dp_work 仍受既有 available 与 dp_work_remaining 预算约束，超出时优先保留小 h 与局部库存节点、削减尾部节点。",
+      "rationale": "延续价值的曲率集中在 h→0（剩余期短时每单位边际价值陡升）与当前库存水平附近（策略在此处做有限差分/插值）。当前 times 仅有 {1,2,3,4,6,8}+power 网格，早期 h 与局部库存分辨率不足，会让机会成本在这些敏感区产生插值偏差。加密这两处网格以几乎零额外字节换取更准的边际价值，直接服务降 cost。"
+    }
+  ],
+  "rationale": "cost 已收敛到 0.317% 高于 DLP 并停滞 4 代。最优方向 online_joint_values 的 online Bellman 表因 horizon 门控(8000/5000)对 T=10000 全部失效，实际退回线性 envelope。两条 tag 分别：放宽门控启用时间感知表（主要杠杆）、加密早期时间与局部库存网格（提升插值精度），并以既有字节/工作量预算约束防止评估超时。"
+}

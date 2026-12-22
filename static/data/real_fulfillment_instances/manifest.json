@@ -1,0 +1,36 @@
+{
+  "source": "four_fulfillment_instances.md",
+  "source_sha256": "3a157f2ad1baf8adc4f59c2494da9a9a6201828f0a06995436f05191d09c6fd2",
+  "instances": [
+    {
+      "name": "cn_cainiao",
+      "seed": 0,
+      "horizon": 10000,
+      "regions": 300,
+      "real_warehouses": 50,
+      "skus": 60000,
+      "order_types": 125594,
+      "max_basket_size": 37
+    },
+    {
+      "name": "us_amazon",
+      "seed": 0,
+      "horizon": 10000,
+      "regions": 387,
+      "real_warehouses": 200,
+      "skus": 90000,
+      "order_types": 90000,
+      "max_basket_size": 10
+    },
+    {
+      "name": "jp_rakuten",
+      "seed": 0,
+      "horizon": 10000,
+      "regions": 793,
+      "real_warehouses": 10,
+      "skus": 9159,
+      "order_types": 9159,
+      "max_basket_size": 10
+    }
+  ]
+}

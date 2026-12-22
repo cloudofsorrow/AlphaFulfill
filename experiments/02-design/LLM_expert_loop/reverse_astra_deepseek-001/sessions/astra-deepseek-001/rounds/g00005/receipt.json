@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "review_id": "astra-deepseek-001-g00005",
+  "committed": true,
+  "feedback_sha256": "9411d549ae6daf83bc8b4b5f3930a6d7245175e84f365d6d024482718bad32f2",
+  "checkpoint_sha256": "77bbc661874ae39219f1d3ff2c812dba677790eed6f74eddc11629242577a249",
+  "generation": 5,
+  "code_and_metrics_unchanged": true,
+  "committed_at": "2026-12-06T20:07:11.447465+00:00",
+  "offline": false
+}

@@ -1,0 +1,912 @@
+{
+  "arrival_seeds": [
+    147,
+    505,
+    973,
+    1681,
+    2857,
+    4697,
+    5508,
+    6827,
+    8388,
+    9672
+  ],
+  "instance_dimensions": [
+    {
+      "tier": "basic",
+      "instance": "basic_081",
+      "origin": "original_basic",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_081",
+      "generator_seed": 81,
+      "regions": 10,
+      "items": 20,
+      "items_in_orders": 19,
+      "order_types": 26,
+      "mean_basket_size": 2.0384615384615383,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "c653343a252b82b133121895b924d10c5f2fc2d1d65d4f5dc146149fc8bce23e"
+    },
+    {
+      "tier": "basic",
+      "instance": "basic_082",
+      "origin": "original_basic",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_082",
+      "generator_seed": 82,
+      "regions": 10,
+      "items": 20,
+      "items_in_orders": 18,
+      "order_types": 26,
+      "mean_basket_size": 2.076923076923077,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "c6492a6d174a0dd0cc732d39ad56a7f5e8e859b6a0ee864bf8fc30f4b54e13c6"
+    },
+    {
+      "tier": "basic",
+      "instance": "basic_083",
+      "origin": "original_basic",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_083",
+      "generator_seed": 83,
+      "regions": 10,
+      "items": 20,
+      "items_in_orders": 19,
+      "order_types": 26,
+      "mean_basket_size": 2.1538461538461537,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "a50180a244e71319f6c55068f172b48d6497f0d459e704e5b303381d9f23f941"
+    },
+    {
+      "tier": "basic",
+      "instance": "basic_084",
+      "origin": "original_basic",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_084",
+      "generator_seed": 84,
+      "regions": 10,
+      "items": 20,
+      "items_in_orders": 17,
+      "order_types": 26,
+      "mean_basket_size": 2.5,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "6fdf3c318d5553fd53b1c21c784191eec7bbc46c8930472e2ac83a0c7f5839dd"
+    },
+    {
+      "tier": "basic",
+      "instance": "basic_085",
+      "origin": "original_basic",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_085",
+      "generator_seed": 85,
+      "regions": 10,
+      "items": 20,
+      "items_in_orders": 20,
+      "order_types": 26,
+      "mean_basket_size": 2.3076923076923075,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "5ffa8934609e0de2f66c8111f98d3dbb36ed7f33d9d00aa8bcb952d41e980a85"
+    },
+    {
+      "tier": "high",
+      "instance": "high_081",
+      "origin": "pilot",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/high/high_081",
+      "generator_seed": 81,
+      "regions": 20,
+      "items": 60,
+      "items_in_orders": 57,
+      "order_types": 78,
+      "mean_basket_size": 2.076923076923077,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "2cda6e85809c34621211d2f2ec57d9dd06b94e850878e337acd5e447e6b732a2"
+    },
+    {
+      "tier": "high",
+      "instance": "high_082",
+      "origin": "pilot",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/high/high_082",
+      "generator_seed": 82,
+      "regions": 20,
+      "items": 60,
+      "items_in_orders": 57,
+      "order_types": 78,
+      "mean_basket_size": 2.0384615384615383,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "2f4c3f4af241b6e800b79130a1f5b533675111404f9490d09dce91697eab07f2"
+    },
+    {
+      "tier": "high",
+      "instance": "high_083",
+      "origin": "pilot",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/high/high_083",
+      "generator_seed": 83,
+      "regions": 20,
+      "items": 60,
+      "items_in_orders": 58,
+      "order_types": 78,
+      "mean_basket_size": 2.0641025641025643,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "dc04fe6cf7ee85d1f1630632361606f4600f9ff0d775db2834f7e43e0757bb72"
+    },
+    {
+      "tier": "high",
+      "instance": "high_084",
+      "origin": "new",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/high/high_084",
+      "generator_seed": 84,
+      "regions": 20,
+      "items": 60,
+      "items_in_orders": 59,
+      "order_types": 78,
+      "mean_basket_size": 2.423076923076923,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "672257b615fa2dd617d6c956a16c30222f5cd36b91e0bbc7618e0a05623173fa"
+    },
+    {
+      "tier": "high",
+      "instance": "high_085",
+      "origin": "new",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/high/high_085",
+      "generator_seed": 85,
+      "regions": 20,
+      "items": 60,
+      "items_in_orders": 56,
+      "order_types": 78,
+      "mean_basket_size": 2.2564102564102564,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "18a7054dc7162e419b0596c813f77b9f1a1b7689cd235488dc2b299f87594e64"
+    },
+    {
+      "tier": "max",
+      "instance": "max_081",
+      "origin": "pilot",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/max/max_081",
+      "generator_seed": 81,
+      "regions": 40,
+      "items": 200,
+      "items_in_orders": 187,
+      "order_types": 260,
+      "mean_basket_size": 2.0615384615384613,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "4601c615da1167d99082d857101f14e5608b9f84e68f745594ef638d99c3182f"
+    },
+    {
+      "tier": "max",
+      "instance": "max_082",
+      "origin": "pilot",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/max/max_082",
+      "generator_seed": 82,
+      "regions": 40,
+      "items": 200,
+      "items_in_orders": 187,
+      "order_types": 260,
+      "mean_basket_size": 2.05,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "6b18235b4f4940258c4a26b08d7f31166967ea63bf2519c49a99bb37ef0fc6ef"
+    },
+    {
+      "tier": "max",
+      "instance": "max_083",
+      "origin": "pilot",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/max/max_083",
+      "generator_seed": 83,
+      "regions": 40,
+      "items": 200,
+      "items_in_orders": 188,
+      "order_types": 260,
+      "mean_basket_size": 2.0653846153846156,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "afe79f6fee14922ddc52bc6f38c41a56fae023796506b7ffbb941ff576fe189b"
+    },
+    {
+      "tier": "max",
+      "instance": "max_084",
+      "origin": "new",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/max/max_084",
+      "generator_seed": 84,
+      "regions": 40,
+      "items": 200,
+      "items_in_orders": 191,
+      "order_types": 260,
+      "mean_basket_size": 2.269230769230769,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "69879476c648999cde578d9752621742f4ef1c5964a3261324536d37b8443673"
+    },
+    {
+      "tier": "max",
+      "instance": "max_085",
+      "origin": "new",
+      "path": "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/scale-5x10/max/max_085",
+      "generator_seed": 85,
+      "regions": 40,
+      "items": 200,
+      "items_in_orders": 191,
+      "order_types": 260,
+      "mean_basket_size": 2.207692307692308,
+      "facilities": 5,
+      "horizon": 10000,
+      "max_order_size": 7,
+      "instance_sha256": "d93ff78398aeba79c37cb9aafb778637b32a3b06b9e0e876e095250f546c13be"
+    }
+  ],
+  "simulator_source_sha256": {
+    "experiments/02-design/LLM_expert_loop/compare_test_populations.py": "07a7dd24f50966a08eee9813a5006860ce40364d05eac59efc6fd205858d3f82",
+    "solver_backend.py": "ca3426085cad7d72a83a227e578051dd7e53beb129bf15e35b91a56b8874ab21",
+    "static/src/base_algorithm/jasin_sinha/__init__.py": "b9ffa83e3c69696c4406263fd1cf8a128d2a6f57d3c46c395c674241c6d9c7a6",
+    "static/src/base_algorithm/jasin_sinha/dlp.py": "0964053b1b1f8e326c617e3d58f7acc8e0e353d6aa0dbf5012106c2101a001d4",
+    "static/src/base_algorithm/jasin_sinha/policies.py": "d8ad75a156ca6867ffe8f21deb0693a6cc81517ea0fe6e76199ded76ad501f23",
+    "static/src/base_algorithm/jasin_sinha/simulator.py": "66bd75da23e0d436143d6ae9fed6f3e0edc9264b55a683ccd938ca46d6b437e6",
+    "static/src/base_algorithm/jasin_sinha/test_smoke.py": "22ddae4a373a2e8ad017937182eda3dea5494eb4d5244a6b89990d76914e08e4",
+    "static/src/evolve_v7/__init__.py": "35e5384ea98f4b6d765677a3d369d808a6540ee8426a4794838ceff26330f23a",
+    "static/src/evolve_v7/artifacts.py": "0bec197d9414763667d05a37172ee603d3c9fe93e7184778ff5c8182b4185f79",
+    "static/src/evolve_v7/baselines.py": "f779f2d355dca1c90e6cc72e6593afa02755d339a649fd39c2b156e2222ecd12",
+    "static/src/evolve_v7/code_extractor.py": "bac91765154ff9ef6e927050a810fabb30d878a16f7481a6c5804ae4bbfd9a94",
+    "static/src/evolve_v7/consistency_checker.py": "eea3875b7741da29e0fa050ba2ff7a3e73be4523493ce786e72db0d088bd1a58",
+    "static/src/evolve_v7/env_spec.py": "22f476e9f6d7e0dc9b93bda9ef63bcddcfa7a642f6c7506d2d2bf57d75cb7d44",
+    "static/src/evolve_v7/eoh/__init__.py": "d116899e4552aaa123ed3e6a1cd1ca126b1783ec8378b227ad3b3bdfdf99b58b",
+    "static/src/evolve_v7/eoh/evolution.py": "0254ad7ff6da832b324e0af3f9b0b2c82981ff15ad90fea7bff4d986944ba6bb",
+    "static/src/evolve_v7/evaluator.py": "f5c94bf12511575632de3084d352eefd2f42d5f4f3684fd31fe32165484256e0",
+    "static/src/evolve_v7/interface.py": "5d6b91f50136fbe48b4ed9a8bb268c2ab8ca5e20ed6297d7dad5c4a4526feee9",
+    "static/src/evolve_v7/namespace.py": "12d8d231fbd607df5edc32a5636eb42daa25db4aeb3702e3c2cb97aa76317eab",
+    "static/src/evolve_v7/population.py": "9bfd8b8809cc6951a94cb818d234fef08eec90160cca133d117fe02993a7625f",
+    "static/src/evolve_v7/prompts.py": "b065e957ee61d3a1851965045d99e28f0d9acfd5acc982e791d8c45a755310a5",
+    "static/src/evolve_v7/run_eoh_v7.py": "1374223cdde50ab6adff4140de9692baf5e48c051f24bb73d9b23c05b8a85e00",
+    "static/src/evolve_v7/test_evolution.py": "7781c615cc22e57eafff5eded647873a0299686846794a3f16d11f95b1967904",
+    "static/src/evolve_v7/types.py": "839e5c246c9697db6b3ef5e9b1b109aa9a3ae2330992790b834c55d9f9cb7ea6",
+    "static/src/scenarios/__init__.py": "4c44f16c0c29f0ec319a7989b3abf4402ca887da1ee107276b22163faeb721a3",
+    "static/src/scenarios/jasin_sinha.py": "d53e69b6448db25cac68ce1d3902c3decd47067f90ec2d357d05ca79e7ab442b",
+    "static/src/utils/process_timeout.py": "1dfff3573fae0a2b3627a70afa5a4dfb06a2fd22c8c6915685ee0d1e99134f4f"
+  },
+  "no_counterfactuals": true,
+  "members": [
+    {
+      "method": "astra_deepseek",
+      "generation": 5,
+      "candidate_id": 53,
+      "code_key": "a65000604acb830b6ee381362fc93cc4c4a8e9d6ce6571a42de45be5553090b4",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 5,
+      "candidate_id": 81,
+      "code_key": "1b4ad83e6218d01683bc94b63110eaba3f954483f17996eca8e61a4aeb31e2f4",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 5,
+      "candidate_id": 101,
+      "code_key": "57d8a41d7a7adf4536163f2970d36511c3d44ade0cf720cde28ebfb166340b02",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 5,
+      "candidate_id": 107,
+      "code_key": "1bc52e181d3570e66075573c43df68cd6c69bb9c253bf179e7019038cc240172",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 5,
+      "candidate_id": 46,
+      "code_key": "2b5e79653dea0c70498c0ec463bf5b015a338a1a9bfdf6d9daf0305f4a293527",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 5,
+      "candidate_id": 80,
+      "code_key": "26ed8e6128ebe544f943a70356447757b640c469facb4b981a07eee6d314fc2f",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 5,
+      "candidate_id": 98,
+      "code_key": "7cc97830608c291cac00f39eacc1f9d71373772eff56fad75ca9eb5660724a1f",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 5,
+      "candidate_id": 62,
+      "code_key": "1123789d136ad36b81e6c479dbb32bdd5a2e2b96115cab3cc5d38a6f45bd57cc",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 5,
+      "candidate_id": 18,
+      "code_key": "f960447c4215375002bd68dad2102d54173fb3dc0fc4e16af707c7d9c9ffb646",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 244,
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 277,
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 315,
+      "code_key": "24350d8284cf27089d880a8dc6ac80aeaafb35f2518d638ef4b24da347096071",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 321,
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 311,
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 263,
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 322,
+      "code_key": "08d0fcae5a8ad2be103a50275459531a382928fab3f7a3843c6eaf35e8eb51f7",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 241,
+      "code_key": "6d735f7e187952a0d674afa11c0b9358f9dc1cf8a9dd5b77c791adccdd2f5761",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 271,
+      "code_key": "d02dfe0cdc47b09f8083970174604cd5e8af079263ff53cdf215cbe062dbc29a",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 11,
+      "candidate_id": 273,
+      "code_key": "26fff6d02805b96cc6e3a33ca0b36c27dcbee23043e27c924a0483c064489835",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 244,
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 465,
+      "code_key": "fff4faaca03e2120199d81b47e5e4d6f76847664a1132fde1798c71d1f55d57c",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 366,
+      "code_key": "72ca3e92e0f9b45a80392da1728e870c7c2a6930f4fbe4f7890686e0fb9ce2fd",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 277,
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 315,
+      "code_key": "24350d8284cf27089d880a8dc6ac80aeaafb35f2518d638ef4b24da347096071",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 321,
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 457,
+      "code_key": "7d962291c693efa29e2cb33955d13c6bd97695d5db93ad63c09f17f9488a8f9a",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 346,
+      "code_key": "b2036285805377e0cd9f8d8701b65e35103d60c8e694f1f8630d892bf3f92ea6",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 331,
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 311,
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 263,
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 15,
+      "candidate_id": 322,
+      "code_key": "08d0fcae5a8ad2be103a50275459531a382928fab3f7a3843c6eaf35e8eb51f7",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 513,
+      "code_key": "ef995a921926bac3ca1556b39666a4833b758b7b1509c142e598d48c44a97321",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 244,
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 465,
+      "code_key": "fff4faaca03e2120199d81b47e5e4d6f76847664a1132fde1798c71d1f55d57c",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 366,
+      "code_key": "72ca3e92e0f9b45a80392da1728e870c7c2a6930f4fbe4f7890686e0fb9ce2fd",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 277,
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 321,
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 346,
+      "code_key": "b2036285805377e0cd9f8d8701b65e35103d60c8e694f1f8630d892bf3f92ea6",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 331,
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 311,
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 529,
+      "code_key": "23fed9899c90b164e721135b96b07807d4ff41ff51ba9301ef9ad4cbf37f9098",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 263,
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "astra_deepseek",
+      "generation": 18,
+      "candidate_id": 608,
+      "code_key": "325a9daea6ba18ef1fc17134d098e886dcc7604352e196d1a5c675321857d216",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 94,
+      "code_key": "06561df0c72541dd436cb35c664c45fcb96fa133e5db905acf286c26010ae5b6",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 104,
+      "code_key": "1e6053220a5680a9944d2413ec6f653364705fda75bcbebee8ad474b9fc55eec",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 30,
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 50,
+      "code_key": "d9909acab8a82cb2a97ea940fbd60d8fbdd6166e9fde77371c923553b844e714",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 106,
+      "code_key": "2572b3863be2f7de77c84fc30974e3528944d9510c57a8534f0afdc1e55f0988",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 87,
+      "code_key": "3018096a18644a288822f2fb2452e6369aeca3573d16f4c4f637a6837bbbf24a",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 88,
+      "code_key": "6c4a871af3cfa4f2c1dbc97f04c87709677ea6c040b6745ba45ad26fbce95593",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 103,
+      "code_key": "f381aa851fd00eee010595ee7fe175c0900190d2568d27cd936ff0b6ee53b0e8",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 66,
+      "code_key": "e4e332d687f0f5a954b4e813ff9aa7e461f57f7ba8c1a956b8193c03c1486ef1",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 5,
+      "candidate_id": 47,
+      "code_key": "5ea7da4fcc0e18d6acd09a3999099cc4c8cf681affc4d91a76e8a084383d9c3b",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 278,
+      "code_key": "47256bfb46c498d06f284149edc18bfa5705d9ad4aa234fde19ad1e49a59b9aa",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 202,
+      "code_key": "3a3825efe0e6aa933ec58653781a972822e9af6847912295a174475c5e7590eb",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 162,
+      "code_key": "868a0d717dbdc56fd1a443b797a597f631a4ab5d3b4dd3e24028344f7d5385f8",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 222,
+      "code_key": "c7c211f7fae8cee0d93180a2dd387f6a92f0d8cff541ffe05c4350fb20c881bc",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 203,
+      "code_key": "95931cb231430fde883106bfa204f5fd6050573aee109728ef8c9fa557333c90",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 312,
+      "code_key": "52841e82dcca86ed6a6c35e39ae97ff4b94ee723c849d86f7f7630c643e4d418",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 146,
+      "code_key": "5c26d0ff79c18f00ca75af949b7f09fee839b9a5f33bbcefb301b5692cc96281",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 361,
+      "code_key": "08ff25235dc93283e5cf94e2e1927e88db21c216c9f2c8ed4d022c97c6c8c82a",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 363,
+      "code_key": "0a9d31976d39a5c40e1940542df7993d209097ade854ff1b93c28a6631a8a512",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 262,
+      "code_key": "9495a7289dc3a5ed54ebf2977e5e7566f0048527db2f6fc9ed80d5af2742af11",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 334,
+      "code_key": "9f1c85974f49c83a8d7b57af8b6ae2d29f5c7b210bb513c70832549887ee3aa0",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 11,
+      "candidate_id": 308,
+      "code_key": "e9e9a1c26063b44aea3c8fe51c02a41a2d08c08b9b6e86ebc4af153acff9cdc8",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 453,
+      "code_key": "9836affc8bd78dc8057c6758e433b8407979059aae7a3bd6f13b3d636d89efb7",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 381,
+      "code_key": "4c30295f1c407cff66c3c394fd7d92150b23d0714a2c50cf285e890b4d00cd50",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 378,
+      "code_key": "6188deb07ffe07661e146662dc6ec404413e145a04115268d14fdd738e06b68d",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 379,
+      "code_key": "791102f98665395b3512bd5f6447e6ea2bb9c8a0590d4554818858a5a44a95dc",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 427,
+      "code_key": "5d3b421dee3e1e1d8af67a9e7fd939b76cc8be7bf6d5f886139d0ec11132d128",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 410,
+      "code_key": "2ff66c143000f441efad046a7c9a87e1a97f2c39f000d916ca14ea7729b25096",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 383,
+      "code_key": "f3f3daba7f676b81caa55a9af1038609a47ace432f916ced70b3a9504363cc34",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 382,
+      "code_key": "4685b32505311ddce51c1e3aa1e6489b32765a66983fa9daee6e5d5a44320274",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 389,
+      "code_key": "5682d397920ccd6aa33ef91408be2413fc9ddfc153d5cc33190ea6af885051f7",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 380,
+      "code_key": "e7a77ced3b141b33023c8b52c43a3ae3c918ee57bfdd219d4c1f95490b40171a",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 377,
+      "code_key": "657f4effb42dc95127873762457d448ec68d913aa6faf65c2d23447d2c16e039",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 15,
+      "candidate_id": 405,
+      "code_key": "3a522a64939d62d80c9226f75a6cb4e37f42eb8a80fbb7ab29db23c0665163a4",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 453,
+      "code_key": "9836affc8bd78dc8057c6758e433b8407979059aae7a3bd6f13b3d636d89efb7",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 462,
+      "code_key": "92b1840a332e59c114e6345ea91be67e4eef53cb93cdc14fa949d666fbede539",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 496,
+      "code_key": "681260e303f1ad77d32f224872b3965d07826c8f8c9f20fb266365d5dbed266d",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 517,
+      "code_key": "4e942baf41052a8ba7a0725d31440d86d5cd6cbfbdf8e390568b480a3f2575a8",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 379,
+      "code_key": "791102f98665395b3512bd5f6447e6ea2bb9c8a0590d4554818858a5a44a95dc",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 382,
+      "code_key": "4685b32505311ddce51c1e3aa1e6489b32765a66983fa9daee6e5d5a44320274",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 389,
+      "code_key": "5682d397920ccd6aa33ef91408be2413fc9ddfc153d5cc33190ea6af885051f7",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 472,
+      "code_key": "ad2c229aa6b40e5d5d9c5248ca64777e540b1a095f4123f1e4ca3b7490afb1a0",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 480,
+      "code_key": "50a37de506a467ee4d17f73ac092bd3ce4ceb1411bd523e5c8753afec718d5fb",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 488,
+      "code_key": "b47620973dc148a47736fbe08f5a7a1948dd7ece79fb151e5e87bf7f729a7ec1",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 458,
+      "code_key": "0e9ecc258adf4ff9dc7cda462e661a30d221437e0fde31ab68b9a99a16ea68ee",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "method": "deepseek_astra",
+      "generation": 18,
+      "candidate_id": 516,
+      "code_key": "db72fecde178c1510219a79b7ebc712d9e9f9046d457dd6108a1522d9270aae8",
+      "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution"
+    }
+  ],
+  "metric": "minimum per-candidate mean test cost within each tier",
+  "signature": "52a08bb1b6feceacef723dffa4c2735e880f93fe4540830a2fe8da9d3551dddf"
+}

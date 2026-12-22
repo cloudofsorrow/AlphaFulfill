@@ -1,0 +1,42 @@
+{
+  "arrival_seed": 147,
+  "instance_seed": 8901,
+  "checks": [
+    {
+      "physical_warehouses": 4,
+      "original": {
+        "cost": 111489.78356279522,
+        "n_arrivals": 8979,
+        "boxes": 10834,
+        "fictitious_units": 685,
+        "wall_seconds": 164.8063181899488
+      },
+      "item_subset": {
+        "cost": 111489.78356279522,
+        "n_arrivals": 8979,
+        "boxes": 10834,
+        "fictitious_units": 685,
+        "wall_seconds": 152.27225887030363
+      },
+      "match": true
+    },
+    {
+      "physical_warehouses": 12,
+      "original": {
+        "cost": 108316.51050735997,
+        "n_arrivals": 8979,
+        "boxes": 11105,
+        "fictitious_units": 69,
+        "wall_seconds": 1215.1092094499618
+      },
+      "item_subset": {
+        "cost": 108316.51050735997,
+        "n_arrivals": 8979,
+        "boxes": 11105,
+        "fictitious_units": 69,
+        "wall_seconds": 1159.1116934008896
+      },
+      "match": true
+    }
+  ]
+}

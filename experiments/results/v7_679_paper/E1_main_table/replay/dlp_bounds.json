@@ -1,0 +1,122 @@
+[
+  {
+    "panel": "E1",
+    "instance": "canonical_10city_5fc_20item_n5_s41001",
+    "cost": 116652.72714910423,
+    "seconds": 0.3580019511282444
+  },
+  {
+    "panel": "E1",
+    "instance": "canonical_10city_5fc_20item_n5_s41002",
+    "cost": 87012.72312075488,
+    "seconds": 0.25922347232699394
+  },
+  {
+    "panel": "E1",
+    "instance": "canonical_10city_5fc_20item_n5_s41003",
+    "cost": 115707.31468823267,
+    "seconds": 0.4046337064355612
+  },
+  {
+    "panel": "E1",
+    "instance": "canonical_10city_5fc_20item_n5_s41004",
+    "cost": 104352.17037042599,
+    "seconds": 0.2638513557612896
+  },
+  {
+    "panel": "E1",
+    "instance": "canonical_10city_5fc_20item_n5_s41005",
+    "cost": 111396.8512203939,
+    "seconds": 0.4371734447777271
+  },
+  {
+    "panel": "basic",
+    "instance": "basic_081",
+    "cost": 105669.42158165581,
+    "seconds": 0.1202866118401289
+  },
+  {
+    "panel": "basic",
+    "instance": "basic_082",
+    "cost": 107599.41680174024,
+    "seconds": 0.16203861683607101
+  },
+  {
+    "panel": "basic",
+    "instance": "basic_083",
+    "cost": 106718.48122744256,
+    "seconds": 0.10383576340973377
+  },
+  {
+    "panel": "basic",
+    "instance": "basic_084",
+    "cost": 104513.96977953802,
+    "seconds": 0.18934365175664425
+  },
+  {
+    "panel": "basic",
+    "instance": "basic_085",
+    "cost": 114951.63737262909,
+    "seconds": 0.1650721039623022
+  },
+  {
+    "panel": "high",
+    "instance": "high_081",
+    "cost": 109923.3809959069,
+    "seconds": 0.8468072209507227
+  },
+  {
+    "panel": "high",
+    "instance": "high_082",
+    "cost": 112353.37266128947,
+    "seconds": 0.8684196174144745
+  },
+  {
+    "panel": "high",
+    "instance": "high_083",
+    "cost": 114708.61742078091,
+    "seconds": 0.7458324506878853
+  },
+  {
+    "panel": "high",
+    "instance": "high_084",
+    "cost": 111630.05899200497,
+    "seconds": 1.0865716394037008
+  },
+  {
+    "panel": "high",
+    "instance": "high_085",
+    "cost": 120129.71191668589,
+    "seconds": 0.95323003269732
+  },
+  {
+    "panel": "max",
+    "instance": "max_081",
+    "cost": 110839.88109093544,
+    "seconds": 6.63314326480031
+  },
+  {
+    "panel": "max",
+    "instance": "max_082",
+    "cost": 112024.11009956844,
+    "seconds": 6.804156307131052
+  },
+  {
+    "panel": "max",
+    "instance": "max_083",
+    "cost": 111995.47180269298,
+    "seconds": 6.529642911627889
+  },
+  {
+    "panel": "max",
+    "instance": "max_084",
+    "cost": 111005.17826118344,
+    "seconds": 7.886542662978172
+  },
+  {
+    "panel": "max",
+    "instance": "max_085",
+    "cost": 114933.75548040768,
+    "seconds": 7.194715969264507
+  }
+]
