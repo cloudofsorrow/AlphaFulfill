@@ -1,0 +1,128 @@
+{
+  "mean_dispatch_ms_per_order": 0.1512809885497884,
+  "p95_ms": 0.047061049999999986,
+  "p99_ms": 0.060551820000000006,
+  "max_ms": 92.369858,
+  "instances": [
+    {
+      "instance": "basic_001",
+      "arrivals": 8978,
+      "dispatch_ns": 1376347904,
+      "dispatch_ms_per_order": 0.15330228380485633
+    },
+    {
+      "instance": "basic_002",
+      "arrivals": 8978,
+      "dispatch_ns": 1445636692,
+      "dispatch_ms_per_order": 0.16101990331922478
+    },
+    {
+      "instance": "basic_003",
+      "arrivals": 8978,
+      "dispatch_ns": 1514390810,
+      "dispatch_ms_per_order": 0.16867796948095345
+    },
+    {
+      "instance": "basic_004",
+      "arrivals": 8978,
+      "dispatch_ns": 1451726669,
+      "dispatch_ms_per_order": 0.16169822555134775
+    },
+    {
+      "instance": "basic_005",
+      "arrivals": 8978,
+      "dispatch_ns": 1309849409,
+      "dispatch_ms_per_order": 0.14589545656048117
+    },
+    {
+      "instance": "basic_006",
+      "arrivals": 8978,
+      "dispatch_ns": 1316527758,
+      "dispatch_ms_per_order": 0.14663931365560257
+    },
+    {
+      "instance": "basic_007",
+      "arrivals": 8978,
+      "dispatch_ns": 1269408175,
+      "dispatch_ms_per_order": 0.1413909751615059
+    },
+    {
+      "instance": "basic_008",
+      "arrivals": 8978,
+      "dispatch_ns": 1223335040,
+      "dispatch_ms_per_order": 0.13625919358431723
+    },
+    {
+      "instance": "basic_009",
+      "arrivals": 8978,
+      "dispatch_ns": 1452695663,
+      "dispatch_ms_per_order": 0.16180615537981732
+    },
+    {
+      "instance": "basic_010",
+      "arrivals": 8978,
+      "dispatch_ns": 1398160371,
+      "dispatch_ms_per_order": 0.15573183014034306
+    },
+    {
+      "instance": "basic_011",
+      "arrivals": 8978,
+      "dispatch_ns": 1319694564,
+      "dispatch_ms_per_order": 0.14699204321675205
+    },
+    {
+      "instance": "basic_012",
+      "arrivals": 8978,
+      "dispatch_ns": 1328535362,
+      "dispatch_ms_per_order": 0.14797676119402986
+    },
+    {
+      "instance": "basic_013",
+      "arrivals": 8978,
+      "dispatch_ns": 1375241985,
+      "dispatch_ms_per_order": 0.15317910280686123
+    },
+    {
+      "instance": "basic_014",
+      "arrivals": 8978,
+      "dispatch_ns": 1537890543,
+      "dispatch_ms_per_order": 0.171295449209178
+    },
+    {
+      "instance": "basic_015",
+      "arrivals": 8978,
+      "dispatch_ns": 1309677894,
+      "dispatch_ms_per_order": 0.14587635263978616
+    },
+    {
+      "instance": "basic_016",
+      "arrivals": 8978,
+      "dispatch_ns": 1349820039,
+      "dispatch_ms_per_order": 0.1503475204945422
+    },
+    {
+      "instance": "basic_017",
+      "arrivals": 8978,
+      "dispatch_ns": 1377230136,
+      "dispatch_ms_per_order": 0.15340054978837156
+    },
+    {
+      "instance": "basic_018",
+      "arrivals": 8978,
+      "dispatch_ns": 1185333314,
+      "dispatch_ms_per_order": 0.13202643283582088
+    },
+    {
+      "instance": "basic_019",
+      "arrivals": 8978,
+      "dispatch_ns": 1179887362,
+      "dispatch_ms_per_order": 0.1314198442860325
+    },
+    {
+      "instance": "basic_020",
+      "arrivals": 8978,
+      "dispatch_ns": 1442624614,
+      "dispatch_ms_per_order": 0.16068440788594343
+    }
+  ]
+}

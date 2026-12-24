@@ -1,0 +1,39 @@
+{
+  "generation": 22,
+  "motivation": "Test local sensitivity to dual-price calibration.",
+  "previous_best_id": "20261223T070816-56fca958-g21-bias_up",
+  "previous_best": 112247.48631648035,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "scale_down",
+      "path": "work/g22_scale_down.py",
+      "description": "Reduce dual-price scale locally. Other settings inherited from the overall incumbent.",
+      "sha256": "1bfe1ae96c03a895ab5a06d2f4a9f01ab9f41a755e4b511a9bec6f0af8eadfce"
+    },
+    {
+      "name": "scale_up",
+      "path": "work/g22_scale_up.py",
+      "description": "Increase dual-price scale locally. Other settings inherited from the overall incumbent.",
+      "sha256": "6c894d2542723434fb068f24e740eddae9afd12ffd41fa0932491b6d419ee1ac"
+    }
+  ],
+  "processes": [
+    {
+      "name": "scale_down",
+      "returncode": 0
+    },
+    {
+      "name": "scale_up",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T071408-afdc0c4b-g22-scale_up",
+    "20261223T071408-b83b6bb9-g22-scale_down"
+  ],
+  "batch_best": 112248.38003992676,
+  "improved": false,
+  "patience": 1,
+  "stop": false
+}

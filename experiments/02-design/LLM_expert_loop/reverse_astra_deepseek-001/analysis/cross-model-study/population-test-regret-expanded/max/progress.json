@@ -1,0 +1,10 @@
+{
+  "tier": "max",
+  "state": "finished",
+  "total": 3740,
+  "completed": 3740,
+  "failed": 20,
+  "successful_trajectories": 12900,
+  "members": 637,
+  "workers": 24
+}

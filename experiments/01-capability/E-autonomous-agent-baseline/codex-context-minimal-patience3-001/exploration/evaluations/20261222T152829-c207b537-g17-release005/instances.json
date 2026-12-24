@@ -1,0 +1,202 @@
+[
+  {
+    "instance": "basic_001",
+    "seed": 111,
+    "cost": 116321.62635505562,
+    "elapsed_seconds": 1.646,
+    "arrivals": 8978,
+    "boxes": 11053,
+    "split_orders": 1962,
+    "fictitious_units": 1703
+  },
+  {
+    "instance": "basic_002",
+    "seed": 111,
+    "cost": 114506.78982005769,
+    "elapsed_seconds": 1.459,
+    "arrivals": 8978,
+    "boxes": 10910,
+    "split_orders": 1932,
+    "fictitious_units": 1210
+  },
+  {
+    "instance": "basic_003",
+    "seed": 111,
+    "cost": 111061.03738871848,
+    "elapsed_seconds": 1.508,
+    "arrivals": 8978,
+    "boxes": 10799,
+    "split_orders": 1715,
+    "fictitious_units": 1005
+  },
+  {
+    "instance": "basic_004",
+    "seed": 111,
+    "cost": 120865.97019812392,
+    "elapsed_seconds": 1.443,
+    "arrivals": 8978,
+    "boxes": 11562,
+    "split_orders": 2292,
+    "fictitious_units": 1056
+  },
+  {
+    "instance": "basic_005",
+    "seed": 111,
+    "cost": 119733.95259671833,
+    "elapsed_seconds": 1.345,
+    "arrivals": 8978,
+    "boxes": 11349,
+    "split_orders": 2315,
+    "fictitious_units": 1266
+  },
+  {
+    "instance": "basic_006",
+    "seed": 111,
+    "cost": 119878.39456179128,
+    "elapsed_seconds": 1.314,
+    "arrivals": 8978,
+    "boxes": 11260,
+    "split_orders": 2198,
+    "fictitious_units": 1881
+  },
+  {
+    "instance": "basic_007",
+    "seed": 111,
+    "cost": 112130.23249021404,
+    "elapsed_seconds": 1.274,
+    "arrivals": 8978,
+    "boxes": 11097,
+    "split_orders": 2104,
+    "fictitious_units": 520
+  },
+  {
+    "instance": "basic_008",
+    "seed": 111,
+    "cost": 112317.55417102955,
+    "elapsed_seconds": 1.285,
+    "arrivals": 8978,
+    "boxes": 11158,
+    "split_orders": 1903,
+    "fictitious_units": 36
+  },
+  {
+    "instance": "basic_009",
+    "seed": 111,
+    "cost": 119449.15900660651,
+    "elapsed_seconds": 1.52,
+    "arrivals": 8978,
+    "boxes": 11297,
+    "split_orders": 2190,
+    "fictitious_units": 1529
+  },
+  {
+    "instance": "basic_010",
+    "seed": 111,
+    "cost": 103164.05796279872,
+    "elapsed_seconds": 1.473,
+    "arrivals": 8978,
+    "boxes": 10138,
+    "split_orders": 1084,
+    "fictitious_units": 918
+  },
+  {
+    "instance": "basic_011",
+    "seed": 111,
+    "cost": 101159.89799340004,
+    "elapsed_seconds": 1.376,
+    "arrivals": 8978,
+    "boxes": 10335,
+    "split_orders": 1357,
+    "fictitious_units": 71
+  },
+  {
+    "instance": "basic_012",
+    "seed": 111,
+    "cost": 103970.9515158693,
+    "elapsed_seconds": 1.388,
+    "arrivals": 8978,
+    "boxes": 10580,
+    "split_orders": 1602,
+    "fictitious_units": 79
+  },
+  {
+    "instance": "basic_013",
+    "seed": 111,
+    "cost": 120335.11269076294,
+    "elapsed_seconds": 1.442,
+    "arrivals": 8978,
+    "boxes": 11915,
+    "split_orders": 2810,
+    "fictitious_units": 73
+  },
+  {
+    "instance": "basic_014",
+    "seed": 111,
+    "cost": 109790.46732562463,
+    "elapsed_seconds": 1.6,
+    "arrivals": 8978,
+    "boxes": 11215,
+    "split_orders": 2237,
+    "fictitious_units": 31
+  },
+  {
+    "instance": "basic_015",
+    "seed": 111,
+    "cost": 117773.59696710888,
+    "elapsed_seconds": 1.379,
+    "arrivals": 8978,
+    "boxes": 11431,
+    "split_orders": 2408,
+    "fictitious_units": 988
+  },
+  {
+    "instance": "basic_016",
+    "seed": 111,
+    "cost": 118119.07406652957,
+    "elapsed_seconds": 1.457,
+    "arrivals": 8978,
+    "boxes": 11729,
+    "split_orders": 2663,
+    "fictitious_units": 786
+  },
+  {
+    "instance": "basic_017",
+    "seed": 111,
+    "cost": 102289.95301719279,
+    "elapsed_seconds": 1.452,
+    "arrivals": 8978,
+    "boxes": 10210,
+    "split_orders": 1232,
+    "fictitious_units": 161
+  },
+  {
+    "instance": "basic_018",
+    "seed": 111,
+    "cost": 101902.48254366526,
+    "elapsed_seconds": 1.247,
+    "arrivals": 8978,
+    "boxes": 10165,
+    "split_orders": 1187,
+    "fictitious_units": 617
+  },
+  {
+    "instance": "basic_019",
+    "seed": 111,
+    "cost": 100627.54942323847,
+    "elapsed_seconds": 1.265,
+    "arrivals": 8978,
+    "boxes": 10167,
+    "split_orders": 1189,
+    "fictitious_units": 0
+  },
+  {
+    "instance": "basic_020",
+    "seed": 111,
+    "cost": 119560.12617445989,
+    "elapsed_seconds": 1.527,
+    "arrivals": 8978,
+    "boxes": 12166,
+    "split_orders": 3068,
+    "fictitious_units": 333
+  }
+]

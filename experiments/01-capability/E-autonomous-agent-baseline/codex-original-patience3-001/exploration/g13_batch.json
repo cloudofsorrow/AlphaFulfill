@@ -1,0 +1,39 @@
+{
+  "generation": 13,
+  "motivation": "Remaining consumption is bounded by the arrival process; compare binomial variance corrections to sqrt(stock) smoothing.",
+  "previous_best_id": "20261223T062129-32f2d557-g12-three_point",
+  "previous_best": 112251.36912439458,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "binomial_variance",
+      "path": "work/g13_binomial_variance.py",
+      "description": "Variance proxy S*(1-min(S/remaining,1)). Other settings inherited from the overall incumbent.",
+      "sha256": "3edca9037c13b9224218486c544d66be9a9d03fe5dc57d1144e6bd143c40011e"
+    },
+    {
+      "name": "demand_variance",
+      "path": "work/g13_demand_variance.py",
+      "description": "Cap stock variance by remaining item-demand Bernoulli variance. Other settings inherited from the overall incumbent.",
+      "sha256": "d9178410b86251d0d48459cdef022717a4bf95cabe37b58a37f82dcd44e87102"
+    }
+  ],
+  "processes": [
+    {
+      "name": "binomial_variance",
+      "returncode": 0
+    },
+    {
+      "name": "demand_variance",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T062706-123ca880-g13-binomial_variance",
+    "20261223T062706-d0b7788b-g13-demand_variance"
+  ],
+  "batch_best": 112251.36508416773,
+  "improved": true,
+  "patience": 0,
+  "stop": false
+}

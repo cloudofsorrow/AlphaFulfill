@@ -1,0 +1,39 @@
+{
+  "generation": 15,
+  "motivation": "Revisit update frequency after smoothing and conditional-horizon changes; finish this mandatory batch before starting patience.",
+  "previous_best_id": "20261223T062706-d0b7788b-g13-demand_variance",
+  "previous_best": 112251.36508416773,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "updates_faster",
+      "path": "work/g15_updates_faster.py",
+      "description": "Update at max(1,min(125,remaining//30)). Other settings inherited from the overall incumbent.",
+      "sha256": "9752228b31c74ea0467a2693bd3a4dcbaac6a11200bea18d6c6c3aaf1562793e"
+    },
+    {
+      "name": "updates_slower",
+      "path": "work/g15_updates_slower.py",
+      "description": "Update at max(1,min(500,remaining//10)). Other settings inherited from the overall incumbent.",
+      "sha256": "d4ca4253c17f663c8e4df91209174dd1d7af4ae619784c00c53253244816f81a"
+    }
+  ],
+  "processes": [
+    {
+      "name": "updates_faster",
+      "returncode": 0
+    },
+    {
+      "name": "updates_slower",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T063534-6e03314b-g15-updates_faster",
+    "20261223T063534-f06faa45-g15-updates_slower"
+  ],
+  "batch_best": 112252.54051872231,
+  "improved": false,
+  "patience": 0,
+  "stop": false
+}

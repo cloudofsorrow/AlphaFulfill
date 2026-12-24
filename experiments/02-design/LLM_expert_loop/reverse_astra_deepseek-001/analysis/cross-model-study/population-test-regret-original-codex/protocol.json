@@ -1,0 +1,4918 @@
+{
+  "tier": "basic",
+  "policy_seed_names": {
+    "astra_deepseek": "astra_00513",
+    "deepseek_astra": "v7_00679",
+    "human": "v7_00679",
+    "codex": "codex"
+  },
+  "arrival_seeds": [
+    147,
+    505,
+    973,
+    1681,
+    2857,
+    4697,
+    5508,
+    6827,
+    8388,
+    9672
+  ],
+  "instances": {
+    "basic_081": {
+      "meta.json": "69ea398fbc38b22e21912070e507a0c1b117543ba28fde12361f839e478dd7e4",
+      "arrays.npz": "9b200add4c4556861da215548ba647554d25cfa06fe17320f91319870bca1fb5"
+    },
+    "basic_082": {
+      "meta.json": "05f658614108247e0b6385dab84ab31a5b69812f54a663becb04c6a5c6c48c4b",
+      "arrays.npz": "4757b1567c605ec7a7fe96fc836124ae0d2ce3e221d9c07a9ed9b099a60b6571"
+    },
+    "basic_083": {
+      "meta.json": "1cd45360b272bc1b6b8bb6caa3784a0a2bef97f8336393ed6c58f3d1abbe825d",
+      "arrays.npz": "7adc7ba427fbc71acea21e612ae5e5a1675caa31ba7de6cd3c3caab29223524e"
+    },
+    "basic_084": {
+      "meta.json": "00be0df28e564e15cb36f8b08996cf369a40eb00230fd9453eb5b7e746d8d9ec",
+      "arrays.npz": "4a08fa0b7075d5fd59fae64dfe286314cae4a71e411871569da5e45319d5905d"
+    },
+    "basic_085": {
+      "meta.json": "9c01786ae36ff055d53a8bc2a08fa8893bf46e77b2d4a0364ecac674dd353076",
+      "arrays.npz": "2232a9763d5247ba71778be0abd935483f68dadc77803fda1dd75656c5660cb8"
+    }
+  },
+  "dlp_bounds": {
+    "basic_081": 105669.42158165581,
+    "basic_082": 107599.41680174024,
+    "basic_083": 106718.48122744256,
+    "basic_084": 104513.96977953802,
+    "basic_085": 114951.63737262909
+  },
+  "source_run": "/home/xutianyi/AlphaFulfill-experiments/codex-original-patience3-001",
+  "training_audit": {
+    "final_generation": 29,
+    "stopping_generations": [
+      27,
+      28,
+      29
+    ],
+    "evaluation_count": 63,
+    "inherited_evaluations": 20,
+    "selected_evaluation_id": "20261223T073828-fd96765d-g26-center_quarter",
+    "score": 112246.97331935665,
+    "selected_policy_sha256": "b9389b07afd1c1039eb1a0366db24c63c4ca9acd729a16dde53c9a63021a9204",
+    "configuration": {
+      "feedback": 0.15,
+      "shocks": [
+        -1.299038105676658,
+        0.0,
+        1.299038105676658,
+        0.0,
+        0.0
+      ],
+      "weights": [
+        0.09375,
+        0.375,
+        0.09375,
+        0.18749999999999997,
+        0.25
+      ],
+      "max_interval": 250,
+      "divisor": 20,
+      "horizon_offset": 0,
+      "capacity_bias": 0.25,
+      "price_scale": 1.0,
+      "variance": "demand",
+      "shock_pattern": "common",
+      "terminal_fade": 12,
+      "sparse": true
+    },
+    "protected_input_count": 53,
+    "runtime": {
+      "python": "3.10.22 (main, Oct  1 2026, 20:14:04) [GCC 14.3.0]",
+      "executable": "/DATA/disk0/xutianyi/conda_envs/fulfill/bin/python",
+      "numpy": "2.2.5",
+      "scipy": "1.15.3"
+    },
+    "history": [
+      {
+        "generation": 1,
+        "candidates": 1,
+        "batch_best": 114407.25747737379,
+        "improved": true,
+        "overall_best": 114407.25747737379,
+        "patience": 0
+      },
+      {
+        "generation": 2,
+        "candidates": 2,
+        "batch_best": 112406.4155652805,
+        "improved": true,
+        "overall_best": 112406.4155652805,
+        "patience": 0
+      },
+      {
+        "generation": 3,
+        "candidates": 4,
+        "batch_best": 112300.27045286089,
+        "improved": true,
+        "overall_best": 112300.27045286089,
+        "patience": 0
+      },
+      {
+        "generation": 4,
+        "candidates": 4,
+        "batch_best": 112301.25033927406,
+        "improved": false,
+        "overall_best": 112300.27045286089,
+        "patience": 0
+      },
+      {
+        "generation": 5,
+        "candidates": 3,
+        "batch_best": 112262.78723765459,
+        "improved": true,
+        "overall_best": 112262.78723765459,
+        "patience": 0
+      },
+      {
+        "generation": 6,
+        "candidates": 3,
+        "batch_best": 112264.0106506492,
+        "improved": false,
+        "overall_best": 112262.78723765459,
+        "patience": 0
+      },
+      {
+        "generation": 7,
+        "candidates": 3,
+        "batch_best": 112257.29617575856,
+        "improved": true,
+        "overall_best": 112257.29617575856,
+        "patience": 0
+      },
+      {
+        "generation": 8,
+        "candidates": 2,
+        "batch_best": 112257.53358774858,
+        "improved": false,
+        "overall_best": 112257.29617575856,
+        "patience": 0
+      },
+      {
+        "generation": 9,
+        "candidates": 2,
+        "batch_best": 112262.45716374496,
+        "improved": false,
+        "overall_best": 112257.29617575856,
+        "patience": 0
+      },
+      {
+        "generation": 10,
+        "candidates": 1,
+        "batch_best": 112259.9054061322,
+        "improved": false,
+        "overall_best": 112257.29617575856,
+        "patience": 0
+      },
+      {
+        "generation": 11,
+        "candidates": 2,
+        "batch_best": 112259.83497960497,
+        "improved": false,
+        "overall_best": 112257.29617575856,
+        "patience": 0
+      },
+      {
+        "generation": 12,
+        "candidates": 2,
+        "batch_best": 112251.36912439458,
+        "improved": true,
+        "overall_best": 112251.36912439458,
+        "patience": 0
+      },
+      {
+        "generation": 13,
+        "candidates": 2,
+        "batch_best": 112251.36508416773,
+        "improved": true,
+        "overall_best": 112251.36508416773,
+        "patience": 0
+      },
+      {
+        "generation": 14,
+        "candidates": 2,
+        "batch_best": 112252.22859386801,
+        "improved": false,
+        "overall_best": 112251.36508416773,
+        "patience": 0
+      },
+      {
+        "generation": 15,
+        "candidates": 2,
+        "batch_best": 112252.54051872231,
+        "improved": false,
+        "overall_best": 112251.36508416773,
+        "patience": 0
+      },
+      {
+        "generation": 16,
+        "candidates": 2,
+        "batch_best": 112250.79047717818,
+        "improved": true,
+        "overall_best": 112250.79047717818,
+        "patience": 0
+      },
+      {
+        "generation": 17,
+        "candidates": 2,
+        "batch_best": 112263.31113991336,
+        "improved": false,
+        "overall_best": 112250.79047717818,
+        "patience": 1
+      },
+      {
+        "generation": 18,
+        "candidates": 2,
+        "batch_best": 112250.13800558339,
+        "improved": true,
+        "overall_best": 112250.13800558339,
+        "patience": 0
+      },
+      {
+        "generation": 19,
+        "candidates": 2,
+        "batch_best": 112248.68209733702,
+        "improved": true,
+        "overall_best": 112248.68209733702,
+        "patience": 0
+      },
+      {
+        "generation": 20,
+        "candidates": 2,
+        "batch_best": 112252.11636036406,
+        "improved": false,
+        "overall_best": 112248.68209733702,
+        "patience": 1
+      },
+      {
+        "generation": 21,
+        "candidates": 2,
+        "batch_best": 112247.48631648035,
+        "improved": true,
+        "overall_best": 112247.48631648035,
+        "patience": 0
+      },
+      {
+        "generation": 22,
+        "candidates": 2,
+        "batch_best": 112248.38003992676,
+        "improved": false,
+        "overall_best": 112247.48631648035,
+        "patience": 1
+      },
+      {
+        "generation": 23,
+        "candidates": 2,
+        "batch_best": 112248.95063573474,
+        "improved": false,
+        "overall_best": 112247.48631648035,
+        "patience": 2
+      },
+      {
+        "generation": 24,
+        "candidates": 2,
+        "batch_best": 112247.14844270989,
+        "improved": true,
+        "overall_best": 112247.14844270989,
+        "patience": 0
+      },
+      {
+        "generation": 25,
+        "candidates": 2,
+        "batch_best": 112259.41739278442,
+        "improved": false,
+        "overall_best": 112247.14844270989,
+        "patience": 1
+      },
+      {
+        "generation": 26,
+        "candidates": 2,
+        "batch_best": 112246.97331935665,
+        "improved": true,
+        "overall_best": 112246.97331935665,
+        "patience": 0
+      },
+      {
+        "generation": 27,
+        "candidates": 2,
+        "batch_best": 112248.28567055965,
+        "improved": false,
+        "overall_best": 112246.97331935665,
+        "patience": 1
+      },
+      {
+        "generation": 28,
+        "candidates": 2,
+        "batch_best": 112247.2682526719,
+        "improved": false,
+        "overall_best": 112246.97331935665,
+        "patience": 2
+      },
+      {
+        "generation": 29,
+        "candidates": 2,
+        "batch_best": 112247.59377538037,
+        "improved": false,
+        "overall_best": 112246.97331935665,
+        "patience": 3
+      }
+    ]
+  },
+  "populations": [
+    {
+      "series": "astra_deepseek",
+      "generation": "0",
+      "candidate_id": "18",
+      "code_key": "f960447c4215375002bd68dad2102d54173fb3dc0fc4e16af707c7d9c9ffb646",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "0",
+      "candidate_id": "5",
+      "code_key": "b3a0732c6f7b898af0363fd9a455c2d34cec01e32a279d31d670810bbfd15276",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "0",
+      "candidate_id": "22",
+      "code_key": "78bcd222a1a9447700beac4256d5c85266aa4a16bc5bde321b5a7770a57e93c8",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "0",
+      "candidate_id": "7",
+      "code_key": "8c5670e915553bfb80fc2e829caaaa3b8453772a1bf7808be65405bf82e3e639",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "0",
+      "candidate_id": "11",
+      "code_key": "071eff32986b53808fbf22e9da27a887cb2260b00fa403814e36b9af183fd701",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "0",
+      "candidate_id": "1",
+      "code_key": "7751da6eeed30bfe558fe54216526098a9f7664803e97496beb49ab89f7bb18f",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "18",
+      "code_key": "f960447c4215375002bd68dad2102d54173fb3dc0fc4e16af707c7d9c9ffb646",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "26",
+      "code_key": "f7278518fba1b687ce54a5cb616d6937fe878cf9c57eff943bdbabb7f89f1f56",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "44",
+      "code_key": "92e85ff8746a85110b0807b9c8881f167f7c9599018480ad555f188ffb9849d3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "5",
+      "code_key": "b3a0732c6f7b898af0363fd9a455c2d34cec01e32a279d31d670810bbfd15276",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "45",
+      "code_key": "a863b8287e5a100206bc3c1dbd04a94725758b9b9661a9edb53091739b925ea3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "34",
+      "code_key": "063ba36477a710b897f29a597d2fd03ac3fecc64534eb2b160f633e1a793a56a",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "30",
+      "code_key": "987ff5b451c44ce256b0965efe8fd8ac497753b9de594bd7a7504b8e92e9f66b",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "38",
+      "code_key": "0c0b3656d2604d11cade4b868e167962bdf38d44e238812df8b15b94400de740",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "43",
+      "code_key": "0d0db0627746c8977bf2191f9d850834aa08acf108c9447d8a9bbb06461a3d52",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "42",
+      "code_key": "0c246ac748660407e9a272a19279c0150dbcaf3782f12cf91073b3936cabe195",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "22",
+      "code_key": "78bcd222a1a9447700beac4256d5c85266aa4a16bc5bde321b5a7770a57e93c8",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "1",
+      "candidate_id": "7",
+      "code_key": "8c5670e915553bfb80fc2e829caaaa3b8453772a1bf7808be65405bf82e3e639",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "53",
+      "code_key": "a65000604acb830b6ee381362fc93cc4c4a8e9d6ce6571a42de45be5553090b4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "46",
+      "code_key": "2b5e79653dea0c70498c0ec463bf5b015a338a1a9bfdf6d9daf0305f4a293527",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "18",
+      "code_key": "f960447c4215375002bd68dad2102d54173fb3dc0fc4e16af707c7d9c9ffb646",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "26",
+      "code_key": "f7278518fba1b687ce54a5cb616d6937fe878cf9c57eff943bdbabb7f89f1f56",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "58",
+      "code_key": "a5f271e953ee4742b6c1633c945be0996b651b5f9100eae4abe0a13e2f18cd6d",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "61",
+      "code_key": "288a1e0ac92c7fb283df0b484c869a07b15341e6ec8fdcf2672e254d5e581bdc",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "44",
+      "code_key": "92e85ff8746a85110b0807b9c8881f167f7c9599018480ad555f188ffb9849d3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "59",
+      "code_key": "3047dde5156b1af5ed73ba4af28196ab13eae89ce14f77bc179667219817f63d",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "60",
+      "code_key": "89f33078527987c8200199303c710d2d08e4d907b8959cd7e99e78a560942c48",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "5",
+      "code_key": "b3a0732c6f7b898af0363fd9a455c2d34cec01e32a279d31d670810bbfd15276",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "45",
+      "code_key": "a863b8287e5a100206bc3c1dbd04a94725758b9b9661a9edb53091739b925ea3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "2",
+      "candidate_id": "34",
+      "code_key": "063ba36477a710b897f29a597d2fd03ac3fecc64534eb2b160f633e1a793a56a",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "53",
+      "code_key": "a65000604acb830b6ee381362fc93cc4c4a8e9d6ce6571a42de45be5553090b4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "81",
+      "code_key": "1b4ad83e6218d01683bc94b63110eaba3f954483f17996eca8e61a4aeb31e2f4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "46",
+      "code_key": "2b5e79653dea0c70498c0ec463bf5b015a338a1a9bfdf6d9daf0305f4a293527",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "80",
+      "code_key": "26ed8e6128ebe544f943a70356447757b640c469facb4b981a07eee6d314fc2f",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "62",
+      "code_key": "1123789d136ad36b81e6c479dbb32bdd5a2e2b96115cab3cc5d38a6f45bd57cc",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "18",
+      "code_key": "f960447c4215375002bd68dad2102d54173fb3dc0fc4e16af707c7d9c9ffb646",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "26",
+      "code_key": "f7278518fba1b687ce54a5cb616d6937fe878cf9c57eff943bdbabb7f89f1f56",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "58",
+      "code_key": "a5f271e953ee4742b6c1633c945be0996b651b5f9100eae4abe0a13e2f18cd6d",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "61",
+      "code_key": "288a1e0ac92c7fb283df0b484c869a07b15341e6ec8fdcf2672e254d5e581bdc",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "73",
+      "code_key": "d2c5f2e15eaf19e5b04796808c34916f2fc0ac8865773c7e134877e712ddf1f4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "3",
+      "candidate_id": "44",
+      "code_key": "92e85ff8746a85110b0807b9c8881f167f7c9599018480ad555f188ffb9849d3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "53",
+      "code_key": "a65000604acb830b6ee381362fc93cc4c4a8e9d6ce6571a42de45be5553090b4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "81",
+      "code_key": "1b4ad83e6218d01683bc94b63110eaba3f954483f17996eca8e61a4aeb31e2f4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "101",
+      "code_key": "57d8a41d7a7adf4536163f2970d36511c3d44ade0cf720cde28ebfb166340b02",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "46",
+      "code_key": "2b5e79653dea0c70498c0ec463bf5b015a338a1a9bfdf6d9daf0305f4a293527",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "80",
+      "code_key": "26ed8e6128ebe544f943a70356447757b640c469facb4b981a07eee6d314fc2f",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "98",
+      "code_key": "7cc97830608c291cac00f39eacc1f9d71373772eff56fad75ca9eb5660724a1f",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "62",
+      "code_key": "1123789d136ad36b81e6c479dbb32bdd5a2e2b96115cab3cc5d38a6f45bd57cc",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "18",
+      "code_key": "f960447c4215375002bd68dad2102d54173fb3dc0fc4e16af707c7d9c9ffb646",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "82",
+      "code_key": "fe73be50fdfe28830df795465f9bd08d6f0ac98d1ef4157a6f5fde861456e346",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "26",
+      "code_key": "f7278518fba1b687ce54a5cb616d6937fe878cf9c57eff943bdbabb7f89f1f56",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "4",
+      "candidate_id": "58",
+      "code_key": "a5f271e953ee4742b6c1633c945be0996b651b5f9100eae4abe0a13e2f18cd6d",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "5",
+      "candidate_id": "53",
+      "code_key": "a65000604acb830b6ee381362fc93cc4c4a8e9d6ce6571a42de45be5553090b4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "5",
+      "candidate_id": "81",
+      "code_key": "1b4ad83e6218d01683bc94b63110eaba3f954483f17996eca8e61a4aeb31e2f4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "5",
+      "candidate_id": "101",
+      "code_key": "57d8a41d7a7adf4536163f2970d36511c3d44ade0cf720cde28ebfb166340b02",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "5",
+      "candidate_id": "107",
+      "code_key": "1bc52e181d3570e66075573c43df68cd6c69bb9c253bf179e7019038cc240172",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "5",
+      "candidate_id": "46",
+      "code_key": "2b5e79653dea0c70498c0ec463bf5b015a338a1a9bfdf6d9daf0305f4a293527",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "5",
+      "candidate_id": "80",
+      "code_key": "26ed8e6128ebe544f943a70356447757b640c469facb4b981a07eee6d314fc2f",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "5",
+      "candidate_id": "98",
+      "code_key": "7cc97830608c291cac00f39eacc1f9d71373772eff56fad75ca9eb5660724a1f",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "5",
+      "candidate_id": "62",
+      "code_key": "1123789d136ad36b81e6c479dbb32bdd5a2e2b96115cab3cc5d38a6f45bd57cc",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "5",
+      "candidate_id": "18",
+      "code_key": "f960447c4215375002bd68dad2102d54173fb3dc0fc4e16af707c7d9c9ffb646",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "6",
+      "candidate_id": "142",
+      "code_key": "62e04ecc06b0d6d1007cbf0ff70b2b425332cf5d815f78b10203bcbc992287d6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "6",
+      "candidate_id": "53",
+      "code_key": "a65000604acb830b6ee381362fc93cc4c4a8e9d6ce6571a42de45be5553090b4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "6",
+      "candidate_id": "81",
+      "code_key": "1b4ad83e6218d01683bc94b63110eaba3f954483f17996eca8e61a4aeb31e2f4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "6",
+      "candidate_id": "101",
+      "code_key": "57d8a41d7a7adf4536163f2970d36511c3d44ade0cf720cde28ebfb166340b02",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "6",
+      "candidate_id": "130",
+      "code_key": "04238c4fb8f8a6926e2a76828d4a6445825d6fefa8a63cc04c7ad68aa10c5a7b",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "6",
+      "candidate_id": "139",
+      "code_key": "f63652209f675501d8ed0db5c5235cb796b798e7d02b96611de1fb485f556778",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "6",
+      "candidate_id": "107",
+      "code_key": "1bc52e181d3570e66075573c43df68cd6c69bb9c253bf179e7019038cc240172",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "6",
+      "candidate_id": "46",
+      "code_key": "2b5e79653dea0c70498c0ec463bf5b015a338a1a9bfdf6d9daf0305f4a293527",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "7",
+      "candidate_id": "142",
+      "code_key": "62e04ecc06b0d6d1007cbf0ff70b2b425332cf5d815f78b10203bcbc992287d6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "7",
+      "candidate_id": "220",
+      "code_key": "dfcce6fb5673e5c9d2459033dc7faf503855cb38a0ba277642a4bd598a0238ba",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "7",
+      "candidate_id": "227",
+      "code_key": "0f6293d66572d2c1f5873b6fcfdd1dfb184d25b52eb3794cb577d6a45ff2a27b",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "7",
+      "candidate_id": "193",
+      "code_key": "3df4c83c35934d14e93c3ce57ec2f86bdf8b188cf7320b1e607c49c3ff12d975",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "7",
+      "candidate_id": "205",
+      "code_key": "9ca3d67c610b8c2513f181b906246687a3c77fb44d556d73ac5f06cc70427e8b",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "7",
+      "candidate_id": "53",
+      "code_key": "a65000604acb830b6ee381362fc93cc4c4a8e9d6ce6571a42de45be5553090b4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "7",
+      "candidate_id": "81",
+      "code_key": "1b4ad83e6218d01683bc94b63110eaba3f954483f17996eca8e61a4aeb31e2f4",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "7",
+      "candidate_id": "101",
+      "code_key": "57d8a41d7a7adf4536163f2970d36511c3d44ade0cf720cde28ebfb166340b02",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "241",
+      "code_key": "6d735f7e187952a0d674afa11c0b9358f9dc1cf8a9dd5b77c791adccdd2f5761",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "142",
+      "code_key": "62e04ecc06b0d6d1007cbf0ff70b2b425332cf5d815f78b10203bcbc992287d6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "220",
+      "code_key": "dfcce6fb5673e5c9d2459033dc7faf503855cb38a0ba277642a4bd598a0238ba",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "227",
+      "code_key": "0f6293d66572d2c1f5873b6fcfdd1dfb184d25b52eb3794cb577d6a45ff2a27b",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "236",
+      "code_key": "9755a36cf9e90476963b4e5126b7d2c37093e96de96c859868dfb76541c48151",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "229",
+      "code_key": "556cbef1452223662b60be2f8c5e9ed5a36f3b8a09341e110b0c1a774b51189d",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "193",
+      "code_key": "3df4c83c35934d14e93c3ce57ec2f86bdf8b188cf7320b1e607c49c3ff12d975",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "254",
+      "code_key": "d3cc0e25cc7945da1a22a295b99e20c97b26cf0b4e30247ef9938f00ee91f099",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "8",
+      "candidate_id": "235",
+      "code_key": "12677b85f04448f401afa0b31f7e9892e02dc26fe28a99201f266db81bea7332",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "241",
+      "code_key": "6d735f7e187952a0d674afa11c0b9358f9dc1cf8a9dd5b77c791adccdd2f5761",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "271",
+      "code_key": "d02dfe0cdc47b09f8083970174604cd5e8af079263ff53cdf215cbe062dbc29a",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "273",
+      "code_key": "26fff6d02805b96cc6e3a33ca0b36c27dcbee23043e27c924a0483c064489835",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "142",
+      "code_key": "62e04ecc06b0d6d1007cbf0ff70b2b425332cf5d815f78b10203bcbc992287d6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "220",
+      "code_key": "dfcce6fb5673e5c9d2459033dc7faf503855cb38a0ba277642a4bd598a0238ba",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "227",
+      "code_key": "0f6293d66572d2c1f5873b6fcfdd1dfb184d25b52eb3794cb577d6a45ff2a27b",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "236",
+      "code_key": "9755a36cf9e90476963b4e5126b7d2c37093e96de96c859868dfb76541c48151",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "229",
+      "code_key": "556cbef1452223662b60be2f8c5e9ed5a36f3b8a09341e110b0c1a774b51189d",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "9",
+      "candidate_id": "193",
+      "code_key": "3df4c83c35934d14e93c3ce57ec2f86bdf8b188cf7320b1e607c49c3ff12d975",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "10",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "10",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "10",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "10",
+      "candidate_id": "241",
+      "code_key": "6d735f7e187952a0d674afa11c0b9358f9dc1cf8a9dd5b77c791adccdd2f5761",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "10",
+      "candidate_id": "271",
+      "code_key": "d02dfe0cdc47b09f8083970174604cd5e8af079263ff53cdf215cbe062dbc29a",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "10",
+      "candidate_id": "273",
+      "code_key": "26fff6d02805b96cc6e3a33ca0b36c27dcbee23043e27c924a0483c064489835",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "10",
+      "candidate_id": "142",
+      "code_key": "62e04ecc06b0d6d1007cbf0ff70b2b425332cf5d815f78b10203bcbc992287d6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "10",
+      "candidate_id": "220",
+      "code_key": "dfcce6fb5673e5c9d2459033dc7faf503855cb38a0ba277642a4bd598a0238ba",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "10",
+      "candidate_id": "227",
+      "code_key": "0f6293d66572d2c1f5873b6fcfdd1dfb184d25b52eb3794cb577d6a45ff2a27b",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "315",
+      "code_key": "24350d8284cf27089d880a8dc6ac80aeaafb35f2518d638ef4b24da347096071",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "321",
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "311",
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "322",
+      "code_key": "08d0fcae5a8ad2be103a50275459531a382928fab3f7a3843c6eaf35e8eb51f7",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "241",
+      "code_key": "6d735f7e187952a0d674afa11c0b9358f9dc1cf8a9dd5b77c791adccdd2f5761",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "271",
+      "code_key": "d02dfe0cdc47b09f8083970174604cd5e8af079263ff53cdf215cbe062dbc29a",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "11",
+      "candidate_id": "273",
+      "code_key": "26fff6d02805b96cc6e3a33ca0b36c27dcbee23043e27c924a0483c064489835",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "315",
+      "code_key": "24350d8284cf27089d880a8dc6ac80aeaafb35f2518d638ef4b24da347096071",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "321",
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "346",
+      "code_key": "b2036285805377e0cd9f8d8701b65e35103d60c8e694f1f8630d892bf3f92ea6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "331",
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "311",
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "322",
+      "code_key": "08d0fcae5a8ad2be103a50275459531a382928fab3f7a3843c6eaf35e8eb51f7",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "241",
+      "code_key": "6d735f7e187952a0d674afa11c0b9358f9dc1cf8a9dd5b77c791adccdd2f5761",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "271",
+      "code_key": "d02dfe0cdc47b09f8083970174604cd5e8af079263ff53cdf215cbe062dbc29a",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "12",
+      "candidate_id": "273",
+      "code_key": "26fff6d02805b96cc6e3a33ca0b36c27dcbee23043e27c924a0483c064489835",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "366",
+      "code_key": "72ca3e92e0f9b45a80392da1728e870c7c2a6930f4fbe4f7890686e0fb9ce2fd",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "315",
+      "code_key": "24350d8284cf27089d880a8dc6ac80aeaafb35f2518d638ef4b24da347096071",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "321",
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "346",
+      "code_key": "b2036285805377e0cd9f8d8701b65e35103d60c8e694f1f8630d892bf3f92ea6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "331",
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "311",
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "322",
+      "code_key": "08d0fcae5a8ad2be103a50275459531a382928fab3f7a3843c6eaf35e8eb51f7",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "241",
+      "code_key": "6d735f7e187952a0d674afa11c0b9358f9dc1cf8a9dd5b77c791adccdd2f5761",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "13",
+      "candidate_id": "271",
+      "code_key": "d02dfe0cdc47b09f8083970174604cd5e8af079263ff53cdf215cbe062dbc29a",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "366",
+      "code_key": "72ca3e92e0f9b45a80392da1728e870c7c2a6930f4fbe4f7890686e0fb9ce2fd",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "315",
+      "code_key": "24350d8284cf27089d880a8dc6ac80aeaafb35f2518d638ef4b24da347096071",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "321",
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "457",
+      "code_key": "7d962291c693efa29e2cb33955d13c6bd97695d5db93ad63c09f17f9488a8f9a",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "346",
+      "code_key": "b2036285805377e0cd9f8d8701b65e35103d60c8e694f1f8630d892bf3f92ea6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "331",
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "311",
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "322",
+      "code_key": "08d0fcae5a8ad2be103a50275459531a382928fab3f7a3843c6eaf35e8eb51f7",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "14",
+      "candidate_id": "433",
+      "code_key": "391018bb6aa6fa4ad2b3271efc5a820ec67ba25af5cbc3d5785f5e033f3a7a0f",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "465",
+      "code_key": "fff4faaca03e2120199d81b47e5e4d6f76847664a1132fde1798c71d1f55d57c",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "366",
+      "code_key": "72ca3e92e0f9b45a80392da1728e870c7c2a6930f4fbe4f7890686e0fb9ce2fd",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "315",
+      "code_key": "24350d8284cf27089d880a8dc6ac80aeaafb35f2518d638ef4b24da347096071",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "321",
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "457",
+      "code_key": "7d962291c693efa29e2cb33955d13c6bd97695d5db93ad63c09f17f9488a8f9a",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "346",
+      "code_key": "b2036285805377e0cd9f8d8701b65e35103d60c8e694f1f8630d892bf3f92ea6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "331",
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "311",
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "15",
+      "candidate_id": "322",
+      "code_key": "08d0fcae5a8ad2be103a50275459531a382928fab3f7a3843c6eaf35e8eb51f7",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "513",
+      "code_key": "ef995a921926bac3ca1556b39666a4833b758b7b1509c142e598d48c44a97321",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "465",
+      "code_key": "fff4faaca03e2120199d81b47e5e4d6f76847664a1132fde1798c71d1f55d57c",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "366",
+      "code_key": "72ca3e92e0f9b45a80392da1728e870c7c2a6930f4fbe4f7890686e0fb9ce2fd",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "321",
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "315",
+      "code_key": "24350d8284cf27089d880a8dc6ac80aeaafb35f2518d638ef4b24da347096071",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "346",
+      "code_key": "b2036285805377e0cd9f8d8701b65e35103d60c8e694f1f8630d892bf3f92ea6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "331",
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "311",
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "16",
+      "candidate_id": "322",
+      "code_key": "08d0fcae5a8ad2be103a50275459531a382928fab3f7a3843c6eaf35e8eb51f7",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "513",
+      "code_key": "ef995a921926bac3ca1556b39666a4833b758b7b1509c142e598d48c44a97321",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "465",
+      "code_key": "fff4faaca03e2120199d81b47e5e4d6f76847664a1132fde1798c71d1f55d57c",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "366",
+      "code_key": "72ca3e92e0f9b45a80392da1728e870c7c2a6930f4fbe4f7890686e0fb9ce2fd",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "321",
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "346",
+      "code_key": "b2036285805377e0cd9f8d8701b65e35103d60c8e694f1f8630d892bf3f92ea6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "331",
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "311",
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "529",
+      "code_key": "23fed9899c90b164e721135b96b07807d4ff41ff51ba9301ef9ad4cbf37f9098",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "557",
+      "code_key": "187f4b1b6e58e19063b77b53c0050cde7947628c2616a0f8143d24e2de7e1b55",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "17",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "513",
+      "code_key": "ef995a921926bac3ca1556b39666a4833b758b7b1509c142e598d48c44a97321",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "465",
+      "code_key": "fff4faaca03e2120199d81b47e5e4d6f76847664a1132fde1798c71d1f55d57c",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "366",
+      "code_key": "72ca3e92e0f9b45a80392da1728e870c7c2a6930f4fbe4f7890686e0fb9ce2fd",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "321",
+      "code_key": "c5c28fcbfddec6835e53d0a287104341e9ca9c539cbbc36e716005be464aca99",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "346",
+      "code_key": "b2036285805377e0cd9f8d8701b65e35103d60c8e694f1f8630d892bf3f92ea6",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "331",
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "311",
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "529",
+      "code_key": "23fed9899c90b164e721135b96b07807d4ff41ff51ba9301ef9ad4cbf37f9098",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "18",
+      "candidate_id": "608",
+      "code_key": "325a9daea6ba18ef1fc17134d098e886dcc7604352e196d1a5c675321857d216",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g000-g018"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "244",
+      "code_key": "4ffdcf48787f12f3c99955615c70c2f7eeb4a0bf82d5b48b868a8924f3edf967",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "263",
+      "code_key": "fe2ba0726dfe61f85a565bc70a546d073de619e30ccf258fa42beff2239f07a3",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "277",
+      "code_key": "2b5e40e56added66196f72e7ee5143b8fb051a4d9c78848063a795f61b670aed",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "311",
+      "code_key": "b206e6a2bff4909c52f8a4e28016da07b17765889b105f3c55fdc60f3fcc6db1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "331",
+      "code_key": "1f4aafd52561ae7eb5c40d5a6e9dfc295040cce5f37a9c377f7c6271be76b9db",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "366",
+      "code_key": "72ca3e92e0f9b45a80392da1728e870c7c2a6930f4fbe4f7890686e0fb9ce2fd",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "465",
+      "code_key": "fff4faaca03e2120199d81b47e5e4d6f76847664a1132fde1798c71d1f55d57c",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "513",
+      "code_key": "ef995a921926bac3ca1556b39666a4833b758b7b1509c142e598d48c44a97321",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "529",
+      "code_key": "23fed9899c90b164e721135b96b07807d4ff41ff51ba9301ef9ad4cbf37f9098",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "608",
+      "code_key": "325a9daea6ba18ef1fc17134d098e886dcc7604352e196d1a5c675321857d216",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "734",
+      "code_key": "df0a06005963348b25f760bb92c80b29b96fdbb7ee1744db82629d0cf83ad3ab",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "astra_deepseek",
+      "generation": "19",
+      "candidate_id": "746",
+      "code_key": "8edf2cb1ffab57636668b55588e8c35d40defd6c45fbc97c98265537eb5b06d1",
+      "archive": "reverse_astra_deepseek-001/analysis/figure-g019-final-population"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "94",
+      "code_key": "06561df0c72541dd436cb35c664c45fcb96fa133e5db905acf286c26010ae5b6",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "104",
+      "code_key": "1e6053220a5680a9944d2413ec6f653364705fda75bcbebee8ad474b9fc55eec",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "30",
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "50",
+      "code_key": "d9909acab8a82cb2a97ea940fbd60d8fbdd6166e9fde77371c923553b844e714",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "106",
+      "code_key": "2572b3863be2f7de77c84fc30974e3528944d9510c57a8534f0afdc1e55f0988",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "87",
+      "code_key": "3018096a18644a288822f2fb2452e6369aeca3573d16f4c4f637a6837bbbf24a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "88",
+      "code_key": "6c4a871af3cfa4f2c1dbc97f04c87709677ea6c040b6745ba45ad26fbce95593",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "103",
+      "code_key": "f381aa851fd00eee010595ee7fe175c0900190d2568d27cd936ff0b6ee53b0e8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "66",
+      "code_key": "e4e332d687f0f5a954b4e813ff9aa7e461f57f7ba8c1a956b8193c03c1486ef1",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "5",
+      "candidate_id": "47",
+      "code_key": "5ea7da4fcc0e18d6acd09a3999099cc4c8cf681affc4d91a76e8a084383d9c3b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "124",
+      "code_key": "6ab7eafe6c73d8b4ea730f8679210b4dee8992d0ecd235f7f6c9b88157ed1eb7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "107",
+      "code_key": "d1a3234f15e4854a9be0f3072de2692971061c0d0ead3c1147d3f0e7b158073c",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "94",
+      "code_key": "06561df0c72541dd436cb35c664c45fcb96fa133e5db905acf286c26010ae5b6",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "104",
+      "code_key": "1e6053220a5680a9944d2413ec6f653364705fda75bcbebee8ad474b9fc55eec",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "112",
+      "code_key": "18bf393fb8d3eba4da9fe55bc0baa170a75f30080f5f302f995ca952c3cd169c",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "30",
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "134",
+      "code_key": "6b82fd8ffdabcec2aee36a1d2d8cc760294699a994458a741485f89f36e7ff4b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "50",
+      "code_key": "d9909acab8a82cb2a97ea940fbd60d8fbdd6166e9fde77371c923553b844e714",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "106",
+      "code_key": "2572b3863be2f7de77c84fc30974e3528944d9510c57a8534f0afdc1e55f0988",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "87",
+      "code_key": "3018096a18644a288822f2fb2452e6369aeca3573d16f4c4f637a6837bbbf24a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "6",
+      "candidate_id": "88",
+      "code_key": "6c4a871af3cfa4f2c1dbc97f04c87709677ea6c040b6745ba45ad26fbce95593",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "162",
+      "code_key": "868a0d717dbdc56fd1a443b797a597f631a4ab5d3b4dd3e24028344f7d5385f8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "146",
+      "code_key": "5c26d0ff79c18f00ca75af949b7f09fee839b9a5f33bbcefb301b5692cc96281",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "124",
+      "code_key": "6ab7eafe6c73d8b4ea730f8679210b4dee8992d0ecd235f7f6c9b88157ed1eb7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "107",
+      "code_key": "d1a3234f15e4854a9be0f3072de2692971061c0d0ead3c1147d3f0e7b158073c",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "144",
+      "code_key": "673e63b45f70204c8588cd18b835e524722f8d0c026b13b65cf8f1df0c0d2259",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "153",
+      "code_key": "58d1626010abf086ead458af27a6932bfb83d719a7e8ed2ae6877ea8beaa83bb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "94",
+      "code_key": "06561df0c72541dd436cb35c664c45fcb96fa133e5db905acf286c26010ae5b6",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "104",
+      "code_key": "1e6053220a5680a9944d2413ec6f653364705fda75bcbebee8ad474b9fc55eec",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "112",
+      "code_key": "18bf393fb8d3eba4da9fe55bc0baa170a75f30080f5f302f995ca952c3cd169c",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "30",
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "134",
+      "code_key": "6b82fd8ffdabcec2aee36a1d2d8cc760294699a994458a741485f89f36e7ff4b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "7",
+      "candidate_id": "50",
+      "code_key": "d9909acab8a82cb2a97ea940fbd60d8fbdd6166e9fde77371c923553b844e714",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "202",
+      "code_key": "3a3825efe0e6aa933ec58653781a972822e9af6847912295a174475c5e7590eb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "162",
+      "code_key": "868a0d717dbdc56fd1a443b797a597f631a4ab5d3b4dd3e24028344f7d5385f8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "203",
+      "code_key": "95931cb231430fde883106bfa204f5fd6050573aee109728ef8c9fa557333c90",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "146",
+      "code_key": "5c26d0ff79c18f00ca75af949b7f09fee839b9a5f33bbcefb301b5692cc96281",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "172",
+      "code_key": "032e7cc48dd8ee1f45fc57afef5440f15ea903274b862b0b3fcbfdf19e3a54bb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "124",
+      "code_key": "6ab7eafe6c73d8b4ea730f8679210b4dee8992d0ecd235f7f6c9b88157ed1eb7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "175",
+      "code_key": "922c50511716d115098bdaf30d6b9548a7e12d7efc0d30011a26be3761ce434b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "107",
+      "code_key": "d1a3234f15e4854a9be0f3072de2692971061c0d0ead3c1147d3f0e7b158073c",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "144",
+      "code_key": "673e63b45f70204c8588cd18b835e524722f8d0c026b13b65cf8f1df0c0d2259",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "178",
+      "code_key": "9b851ff9b2ecb3f82b26a0d7a912ff2bc13ec963c68114e5166443870c09a234",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "153",
+      "code_key": "58d1626010abf086ead458af27a6932bfb83d719a7e8ed2ae6877ea8beaa83bb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "8",
+      "candidate_id": "94",
+      "code_key": "06561df0c72541dd436cb35c664c45fcb96fa133e5db905acf286c26010ae5b6",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "202",
+      "code_key": "3a3825efe0e6aa933ec58653781a972822e9af6847912295a174475c5e7590eb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "162",
+      "code_key": "868a0d717dbdc56fd1a443b797a597f631a4ab5d3b4dd3e24028344f7d5385f8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "222",
+      "code_key": "c7c211f7fae8cee0d93180a2dd387f6a92f0d8cff541ffe05c4350fb20c881bc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "203",
+      "code_key": "95931cb231430fde883106bfa204f5fd6050573aee109728ef8c9fa557333c90",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "146",
+      "code_key": "5c26d0ff79c18f00ca75af949b7f09fee839b9a5f33bbcefb301b5692cc96281",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "172",
+      "code_key": "032e7cc48dd8ee1f45fc57afef5440f15ea903274b862b0b3fcbfdf19e3a54bb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "124",
+      "code_key": "6ab7eafe6c73d8b4ea730f8679210b4dee8992d0ecd235f7f6c9b88157ed1eb7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "175",
+      "code_key": "922c50511716d115098bdaf30d6b9548a7e12d7efc0d30011a26be3761ce434b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "107",
+      "code_key": "d1a3234f15e4854a9be0f3072de2692971061c0d0ead3c1147d3f0e7b158073c",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "144",
+      "code_key": "673e63b45f70204c8588cd18b835e524722f8d0c026b13b65cf8f1df0c0d2259",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "178",
+      "code_key": "9b851ff9b2ecb3f82b26a0d7a912ff2bc13ec963c68114e5166443870c09a234",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "9",
+      "candidate_id": "216",
+      "code_key": "20b8cabf08f7fd42416f1a8dd843966ab77dca88484a536a7e5a94ead592f646",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "278",
+      "code_key": "47256bfb46c498d06f284149edc18bfa5705d9ad4aa234fde19ad1e49a59b9aa",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "202",
+      "code_key": "3a3825efe0e6aa933ec58653781a972822e9af6847912295a174475c5e7590eb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "162",
+      "code_key": "868a0d717dbdc56fd1a443b797a597f631a4ab5d3b4dd3e24028344f7d5385f8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "222",
+      "code_key": "c7c211f7fae8cee0d93180a2dd387f6a92f0d8cff541ffe05c4350fb20c881bc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "203",
+      "code_key": "95931cb231430fde883106bfa204f5fd6050573aee109728ef8c9fa557333c90",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "146",
+      "code_key": "5c26d0ff79c18f00ca75af949b7f09fee839b9a5f33bbcefb301b5692cc96281",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "262",
+      "code_key": "9495a7289dc3a5ed54ebf2977e5e7566f0048527db2f6fc9ed80d5af2742af11",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "308",
+      "code_key": "e9e9a1c26063b44aea3c8fe51c02a41a2d08c08b9b6e86ebc4af153acff9cdc8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "263",
+      "code_key": "374e081c3d389810adf3abb889a9daea0e40e119da14b69138052f5df1ff0bd0",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "172",
+      "code_key": "032e7cc48dd8ee1f45fc57afef5440f15ea903274b862b0b3fcbfdf19e3a54bb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "124",
+      "code_key": "6ab7eafe6c73d8b4ea730f8679210b4dee8992d0ecd235f7f6c9b88157ed1eb7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "10",
+      "candidate_id": "175",
+      "code_key": "922c50511716d115098bdaf30d6b9548a7e12d7efc0d30011a26be3761ce434b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "278",
+      "code_key": "47256bfb46c498d06f284149edc18bfa5705d9ad4aa234fde19ad1e49a59b9aa",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "202",
+      "code_key": "3a3825efe0e6aa933ec58653781a972822e9af6847912295a174475c5e7590eb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "162",
+      "code_key": "868a0d717dbdc56fd1a443b797a597f631a4ab5d3b4dd3e24028344f7d5385f8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "222",
+      "code_key": "c7c211f7fae8cee0d93180a2dd387f6a92f0d8cff541ffe05c4350fb20c881bc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "203",
+      "code_key": "95931cb231430fde883106bfa204f5fd6050573aee109728ef8c9fa557333c90",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "312",
+      "code_key": "52841e82dcca86ed6a6c35e39ae97ff4b94ee723c849d86f7f7630c643e4d418",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "146",
+      "code_key": "5c26d0ff79c18f00ca75af949b7f09fee839b9a5f33bbcefb301b5692cc96281",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "361",
+      "code_key": "08ff25235dc93283e5cf94e2e1927e88db21c216c9f2c8ed4d022c97c6c8c82a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "363",
+      "code_key": "0a9d31976d39a5c40e1940542df7993d209097ade854ff1b93c28a6631a8a512",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "262",
+      "code_key": "9495a7289dc3a5ed54ebf2977e5e7566f0048527db2f6fc9ed80d5af2742af11",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "334",
+      "code_key": "9f1c85974f49c83a8d7b57af8b6ae2d29f5c7b210bb513c70832549887ee3aa0",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "11",
+      "candidate_id": "308",
+      "code_key": "e9e9a1c26063b44aea3c8fe51c02a41a2d08c08b9b6e86ebc4af153acff9cdc8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "381",
+      "code_key": "4c30295f1c407cff66c3c394fd7d92150b23d0714a2c50cf285e890b4d00cd50",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "378",
+      "code_key": "6188deb07ffe07661e146662dc6ec404413e145a04115268d14fdd738e06b68d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "379",
+      "code_key": "791102f98665395b3512bd5f6447e6ea2bb9c8a0590d4554818858a5a44a95dc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "383",
+      "code_key": "f3f3daba7f676b81caa55a9af1038609a47ace432f916ced70b3a9504363cc34",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "382",
+      "code_key": "4685b32505311ddce51c1e3aa1e6489b32765a66983fa9daee6e5d5a44320274",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "389",
+      "code_key": "5682d397920ccd6aa33ef91408be2413fc9ddfc153d5cc33190ea6af885051f7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "377",
+      "code_key": "657f4effb42dc95127873762457d448ec68d913aa6faf65c2d23447d2c16e039",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "380",
+      "code_key": "e7a77ced3b141b33023c8b52c43a3ae3c918ee57bfdd219d4c1f95490b40171a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "384",
+      "code_key": "9c66ce774da2eff7d5831501203ed5774494a6b576c9afb3e8f8f9942aa454bc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "278",
+      "code_key": "47256bfb46c498d06f284149edc18bfa5705d9ad4aa234fde19ad1e49a59b9aa",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "370",
+      "code_key": "21720aac9b6469d8c8bd390e6fa804930598f299e600e169a0462540eb05c098",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "12",
+      "candidate_id": "202",
+      "code_key": "3a3825efe0e6aa933ec58653781a972822e9af6847912295a174475c5e7590eb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "381",
+      "code_key": "4c30295f1c407cff66c3c394fd7d92150b23d0714a2c50cf285e890b4d00cd50",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "378",
+      "code_key": "6188deb07ffe07661e146662dc6ec404413e145a04115268d14fdd738e06b68d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "379",
+      "code_key": "791102f98665395b3512bd5f6447e6ea2bb9c8a0590d4554818858a5a44a95dc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "410",
+      "code_key": "2ff66c143000f441efad046a7c9a87e1a97f2c39f000d916ca14ea7729b25096",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "383",
+      "code_key": "f3f3daba7f676b81caa55a9af1038609a47ace432f916ced70b3a9504363cc34",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "382",
+      "code_key": "4685b32505311ddce51c1e3aa1e6489b32765a66983fa9daee6e5d5a44320274",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "389",
+      "code_key": "5682d397920ccd6aa33ef91408be2413fc9ddfc153d5cc33190ea6af885051f7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "377",
+      "code_key": "657f4effb42dc95127873762457d448ec68d913aa6faf65c2d23447d2c16e039",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "405",
+      "code_key": "3a522a64939d62d80c9226f75a6cb4e37f42eb8a80fbb7ab29db23c0665163a4",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "380",
+      "code_key": "e7a77ced3b141b33023c8b52c43a3ae3c918ee57bfdd219d4c1f95490b40171a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "384",
+      "code_key": "9c66ce774da2eff7d5831501203ed5774494a6b576c9afb3e8f8f9942aa454bc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "13",
+      "candidate_id": "404",
+      "code_key": "1dcb350e9af762f0622a4f944a7dde26c91d55b6ed5c9a36bd82043b31a41965",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "381",
+      "code_key": "4c30295f1c407cff66c3c394fd7d92150b23d0714a2c50cf285e890b4d00cd50",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "378",
+      "code_key": "6188deb07ffe07661e146662dc6ec404413e145a04115268d14fdd738e06b68d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "379",
+      "code_key": "791102f98665395b3512bd5f6447e6ea2bb9c8a0590d4554818858a5a44a95dc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "427",
+      "code_key": "5d3b421dee3e1e1d8af67a9e7fd939b76cc8be7bf6d5f886139d0ec11132d128",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "410",
+      "code_key": "2ff66c143000f441efad046a7c9a87e1a97f2c39f000d916ca14ea7729b25096",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "383",
+      "code_key": "f3f3daba7f676b81caa55a9af1038609a47ace432f916ced70b3a9504363cc34",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "382",
+      "code_key": "4685b32505311ddce51c1e3aa1e6489b32765a66983fa9daee6e5d5a44320274",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "389",
+      "code_key": "5682d397920ccd6aa33ef91408be2413fc9ddfc153d5cc33190ea6af885051f7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "377",
+      "code_key": "657f4effb42dc95127873762457d448ec68d913aa6faf65c2d23447d2c16e039",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "405",
+      "code_key": "3a522a64939d62d80c9226f75a6cb4e37f42eb8a80fbb7ab29db23c0665163a4",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "380",
+      "code_key": "e7a77ced3b141b33023c8b52c43a3ae3c918ee57bfdd219d4c1f95490b40171a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "14",
+      "candidate_id": "384",
+      "code_key": "9c66ce774da2eff7d5831501203ed5774494a6b576c9afb3e8f8f9942aa454bc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "453",
+      "code_key": "9836affc8bd78dc8057c6758e433b8407979059aae7a3bd6f13b3d636d89efb7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "381",
+      "code_key": "4c30295f1c407cff66c3c394fd7d92150b23d0714a2c50cf285e890b4d00cd50",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "378",
+      "code_key": "6188deb07ffe07661e146662dc6ec404413e145a04115268d14fdd738e06b68d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "379",
+      "code_key": "791102f98665395b3512bd5f6447e6ea2bb9c8a0590d4554818858a5a44a95dc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "427",
+      "code_key": "5d3b421dee3e1e1d8af67a9e7fd939b76cc8be7bf6d5f886139d0ec11132d128",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "410",
+      "code_key": "2ff66c143000f441efad046a7c9a87e1a97f2c39f000d916ca14ea7729b25096",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "383",
+      "code_key": "f3f3daba7f676b81caa55a9af1038609a47ace432f916ced70b3a9504363cc34",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "382",
+      "code_key": "4685b32505311ddce51c1e3aa1e6489b32765a66983fa9daee6e5d5a44320274",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "389",
+      "code_key": "5682d397920ccd6aa33ef91408be2413fc9ddfc153d5cc33190ea6af885051f7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "380",
+      "code_key": "e7a77ced3b141b33023c8b52c43a3ae3c918ee57bfdd219d4c1f95490b40171a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "377",
+      "code_key": "657f4effb42dc95127873762457d448ec68d913aa6faf65c2d23447d2c16e039",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "15",
+      "candidate_id": "405",
+      "code_key": "3a522a64939d62d80c9226f75a6cb4e37f42eb8a80fbb7ab29db23c0665163a4",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "453",
+      "code_key": "9836affc8bd78dc8057c6758e433b8407979059aae7a3bd6f13b3d636d89efb7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "462",
+      "code_key": "92b1840a332e59c114e6345ea91be67e4eef53cb93cdc14fa949d666fbede539",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "477",
+      "code_key": "3e91237f1ef29f3b6eb0fafb553769cab207c503e38c06a458905c775e1e0b71",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "381",
+      "code_key": "4c30295f1c407cff66c3c394fd7d92150b23d0714a2c50cf285e890b4d00cd50",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "379",
+      "code_key": "791102f98665395b3512bd5f6447e6ea2bb9c8a0590d4554818858a5a44a95dc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "427",
+      "code_key": "5d3b421dee3e1e1d8af67a9e7fd939b76cc8be7bf6d5f886139d0ec11132d128",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "383",
+      "code_key": "f3f3daba7f676b81caa55a9af1038609a47ace432f916ced70b3a9504363cc34",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "382",
+      "code_key": "4685b32505311ddce51c1e3aa1e6489b32765a66983fa9daee6e5d5a44320274",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "389",
+      "code_key": "5682d397920ccd6aa33ef91408be2413fc9ddfc153d5cc33190ea6af885051f7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "472",
+      "code_key": "ad2c229aa6b40e5d5d9c5248ca64777e540b1a095f4123f1e4ca3b7490afb1a0",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "480",
+      "code_key": "50a37de506a467ee4d17f73ac092bd3ce4ceb1411bd523e5c8753afec718d5fb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "16",
+      "candidate_id": "458",
+      "code_key": "0e9ecc258adf4ff9dc7cda462e661a30d221437e0fde31ab68b9a99a16ea68ee",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "453",
+      "code_key": "9836affc8bd78dc8057c6758e433b8407979059aae7a3bd6f13b3d636d89efb7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "462",
+      "code_key": "92b1840a332e59c114e6345ea91be67e4eef53cb93cdc14fa949d666fbede539",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "496",
+      "code_key": "681260e303f1ad77d32f224872b3965d07826c8f8c9f20fb266365d5dbed266d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "379",
+      "code_key": "791102f98665395b3512bd5f6447e6ea2bb9c8a0590d4554818858a5a44a95dc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "427",
+      "code_key": "5d3b421dee3e1e1d8af67a9e7fd939b76cc8be7bf6d5f886139d0ec11132d128",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "382",
+      "code_key": "4685b32505311ddce51c1e3aa1e6489b32765a66983fa9daee6e5d5a44320274",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "389",
+      "code_key": "5682d397920ccd6aa33ef91408be2413fc9ddfc153d5cc33190ea6af885051f7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "493",
+      "code_key": "ba25a6cfd0c8c34c29ed0dd0116aef957f338d072f309e5d907bba604cfe8398",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "472",
+      "code_key": "ad2c229aa6b40e5d5d9c5248ca64777e540b1a095f4123f1e4ca3b7490afb1a0",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "480",
+      "code_key": "50a37de506a467ee4d17f73ac092bd3ce4ceb1411bd523e5c8753afec718d5fb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "488",
+      "code_key": "b47620973dc148a47736fbe08f5a7a1948dd7ece79fb151e5e87bf7f729a7ec1",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "17",
+      "candidate_id": "458",
+      "code_key": "0e9ecc258adf4ff9dc7cda462e661a30d221437e0fde31ab68b9a99a16ea68ee",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "453",
+      "code_key": "9836affc8bd78dc8057c6758e433b8407979059aae7a3bd6f13b3d636d89efb7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "462",
+      "code_key": "92b1840a332e59c114e6345ea91be67e4eef53cb93cdc14fa949d666fbede539",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "496",
+      "code_key": "681260e303f1ad77d32f224872b3965d07826c8f8c9f20fb266365d5dbed266d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "517",
+      "code_key": "4e942baf41052a8ba7a0725d31440d86d5cd6cbfbdf8e390568b480a3f2575a8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "379",
+      "code_key": "791102f98665395b3512bd5f6447e6ea2bb9c8a0590d4554818858a5a44a95dc",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "382",
+      "code_key": "4685b32505311ddce51c1e3aa1e6489b32765a66983fa9daee6e5d5a44320274",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "389",
+      "code_key": "5682d397920ccd6aa33ef91408be2413fc9ddfc153d5cc33190ea6af885051f7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "472",
+      "code_key": "ad2c229aa6b40e5d5d9c5248ca64777e540b1a095f4123f1e4ca3b7490afb1a0",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "480",
+      "code_key": "50a37de506a467ee4d17f73ac092bd3ce4ceb1411bd523e5c8753afec718d5fb",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "488",
+      "code_key": "b47620973dc148a47736fbe08f5a7a1948dd7ece79fb151e5e87bf7f729a7ec1",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "458",
+      "code_key": "0e9ecc258adf4ff9dc7cda462e661a30d221437e0fde31ab68b9a99a16ea68ee",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "deepseek_astra",
+      "generation": "18",
+      "candidate_id": "516",
+      "code_key": "db72fecde178c1510219a79b7ebc712d9e9f9046d457dd6108a1522d9270aae8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "0",
+      "candidate_id": "19",
+      "code_key": "c7e1a7cfdee8900cb31b117ed1746a0b53bcee424df3755332f44c7178e8efaa",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "0",
+      "candidate_id": "6",
+      "code_key": "b3f6cde98b935c5626979d229cdbf696433273e81cd925046c2e60c1715197cf",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "0",
+      "candidate_id": "1",
+      "code_key": "7751da6eeed30bfe558fe54216526098a9f7664803e97496beb49ab89f7bb18f",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "1",
+      "candidate_id": "30",
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "1",
+      "candidate_id": "47",
+      "code_key": "5ea7da4fcc0e18d6acd09a3999099cc4c8cf681affc4d91a76e8a084383d9c3b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "1",
+      "candidate_id": "45",
+      "code_key": "a4c53ef79a0368677b682f6e7520d93c30d493d39854df7d7f8e70f6394ac941",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "1",
+      "candidate_id": "46",
+      "code_key": "9462c9cad3d0cb3416c7cbb4242cdcb5c5bfb35e83943426105636d4e8e6d58c",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "1",
+      "candidate_id": "37",
+      "code_key": "29dd3bed0bda2bee46df5381eb02cf4ef7cb1ee570f3203a3e7aa447022aab6f",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "1",
+      "candidate_id": "6",
+      "code_key": "b3f6cde98b935c5626979d229cdbf696433273e81cd925046c2e60c1715197cf",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "1",
+      "candidate_id": "44",
+      "code_key": "4f69e2cdecb6c5224d49928d1e4f094c880cfbd7c0ed35823371a6d663dd28e3",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "1",
+      "candidate_id": "1",
+      "code_key": "7751da6eeed30bfe558fe54216526098a9f7664803e97496beb49ab89f7bb18f",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "2",
+      "candidate_id": "30",
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "2",
+      "candidate_id": "50",
+      "code_key": "d9909acab8a82cb2a97ea940fbd60d8fbdd6166e9fde77371c923553b844e714",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "2",
+      "candidate_id": "65",
+      "code_key": "d41e9f8f7eeb1faecf0f93e99981f538188d721c9819ddbeba2c303041c1e598",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "2",
+      "candidate_id": "66",
+      "code_key": "e4e332d687f0f5a954b4e813ff9aa7e461f57f7ba8c1a956b8193c03c1486ef1",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "2",
+      "candidate_id": "47",
+      "code_key": "5ea7da4fcc0e18d6acd09a3999099cc4c8cf681affc4d91a76e8a084383d9c3b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "2",
+      "candidate_id": "67",
+      "code_key": "b744489735de9b8f91129cb75fed86b94b902b4dc7be0eb326633c2364d60829",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "2",
+      "candidate_id": "37",
+      "code_key": "29dd3bed0bda2bee46df5381eb02cf4ef7cb1ee570f3203a3e7aa447022aab6f",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "2",
+      "candidate_id": "6",
+      "code_key": "b3f6cde98b935c5626979d229cdbf696433273e81cd925046c2e60c1715197cf",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "2",
+      "candidate_id": "61",
+      "code_key": "b2976f1ddc5c531861c4ad6c38196254a424b5f2dd5d66888e74b9082623334a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "30",
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "50",
+      "code_key": "d9909acab8a82cb2a97ea940fbd60d8fbdd6166e9fde77371c923553b844e714",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "87",
+      "code_key": "3018096a18644a288822f2fb2452e6369aeca3573d16f4c4f637a6837bbbf24a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "65",
+      "code_key": "d41e9f8f7eeb1faecf0f93e99981f538188d721c9819ddbeba2c303041c1e598",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "66",
+      "code_key": "e4e332d687f0f5a954b4e813ff9aa7e461f57f7ba8c1a956b8193c03c1486ef1",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "47",
+      "code_key": "5ea7da4fcc0e18d6acd09a3999099cc4c8cf681affc4d91a76e8a084383d9c3b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "67",
+      "code_key": "b744489735de9b8f91129cb75fed86b94b902b4dc7be0eb326633c2364d60829",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "80",
+      "code_key": "405b143100ac0711a09194151ca57c238c5582771f2bf8352b852bfeb300b69c",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "37",
+      "code_key": "29dd3bed0bda2bee46df5381eb02cf4ef7cb1ee570f3203a3e7aa447022aab6f",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "82",
+      "code_key": "ddb3a02842d6b3cd48041ba7dbc6f0dec197aa07cf6374e92ab5eb64518b9903",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "3",
+      "candidate_id": "73",
+      "code_key": "8ac82542fc4ca7136f0a5e72e0aa6eb9ad87fdee6db7b2a173ac9582de59c4ed",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "94",
+      "code_key": "06561df0c72541dd436cb35c664c45fcb96fa133e5db905acf286c26010ae5b6",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "104",
+      "code_key": "1e6053220a5680a9944d2413ec6f653364705fda75bcbebee8ad474b9fc55eec",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "30",
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "50",
+      "code_key": "d9909acab8a82cb2a97ea940fbd60d8fbdd6166e9fde77371c923553b844e714",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "106",
+      "code_key": "2572b3863be2f7de77c84fc30974e3528944d9510c57a8534f0afdc1e55f0988",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "87",
+      "code_key": "3018096a18644a288822f2fb2452e6369aeca3573d16f4c4f637a6837bbbf24a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "88",
+      "code_key": "6c4a871af3cfa4f2c1dbc97f04c87709677ea6c040b6745ba45ad26fbce95593",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "103",
+      "code_key": "f381aa851fd00eee010595ee7fe175c0900190d2568d27cd936ff0b6ee53b0e8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "66",
+      "code_key": "e4e332d687f0f5a954b4e813ff9aa7e461f57f7ba8c1a956b8193c03c1486ef1",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "4",
+      "candidate_id": "47",
+      "code_key": "5ea7da4fcc0e18d6acd09a3999099cc4c8cf681affc4d91a76e8a084383d9c3b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "94",
+      "code_key": "06561df0c72541dd436cb35c664c45fcb96fa133e5db905acf286c26010ae5b6",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "104",
+      "code_key": "1e6053220a5680a9944d2413ec6f653364705fda75bcbebee8ad474b9fc55eec",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "30",
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "50",
+      "code_key": "d9909acab8a82cb2a97ea940fbd60d8fbdd6166e9fde77371c923553b844e714",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "106",
+      "code_key": "2572b3863be2f7de77c84fc30974e3528944d9510c57a8534f0afdc1e55f0988",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "87",
+      "code_key": "3018096a18644a288822f2fb2452e6369aeca3573d16f4c4f637a6837bbbf24a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "88",
+      "code_key": "6c4a871af3cfa4f2c1dbc97f04c87709677ea6c040b6745ba45ad26fbce95593",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "103",
+      "code_key": "f381aa851fd00eee010595ee7fe175c0900190d2568d27cd936ff0b6ee53b0e8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "66",
+      "code_key": "e4e332d687f0f5a954b4e813ff9aa7e461f57f7ba8c1a956b8193c03c1486ef1",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "5",
+      "candidate_id": "47",
+      "code_key": "5ea7da4fcc0e18d6acd09a3999099cc4c8cf681affc4d91a76e8a084383d9c3b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "111",
+      "code_key": "10b088ad363d6954c6a78bc0700f1b9bc52dd464f349ed0fac1f19b09bee8063",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "128",
+      "code_key": "8350a10b02693b7e6a528bf9458e9e5a652aa35290b9ef35bcf20e1ad259495b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "131",
+      "code_key": "697f2d398c89fefd69239575caee32a866bd638e0540d6ae2710fc8e038a526f",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "108",
+      "code_key": "3defb6afe572094ddf9c3b279908fdac61016799f207666f5febed8bb0e7e6d5",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "94",
+      "code_key": "06561df0c72541dd436cb35c664c45fcb96fa133e5db905acf286c26010ae5b6",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "104",
+      "code_key": "1e6053220a5680a9944d2413ec6f653364705fda75bcbebee8ad474b9fc55eec",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "123",
+      "code_key": "c42d4c25b913efb861145f0d226358f6100bb043db557537df191df43eafa615",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "30",
+      "code_key": "c9fa055db87ab72327f499e74e96e196a8a8e71731b52d092ee9f72aa5004b98",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "50",
+      "code_key": "d9909acab8a82cb2a97ea940fbd60d8fbdd6166e9fde77371c923553b844e714",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "106",
+      "code_key": "2572b3863be2f7de77c84fc30974e3528944d9510c57a8534f0afdc1e55f0988",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "87",
+      "code_key": "3018096a18644a288822f2fb2452e6369aeca3573d16f4c4f637a6837bbbf24a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "6",
+      "candidate_id": "88",
+      "code_key": "6c4a871af3cfa4f2c1dbc97f04c87709677ea6c040b6745ba45ad26fbce95593",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "7",
+      "candidate_id": "111",
+      "code_key": "10b088ad363d6954c6a78bc0700f1b9bc52dd464f349ed0fac1f19b09bee8063",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "7",
+      "candidate_id": "163",
+      "code_key": "33fbc81a0dcdf2bc345356636c019af38fec943f0d2b06d94bc7c24c58ca1433",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "7",
+      "candidate_id": "140",
+      "code_key": "ab0cb67ba8b5a63857c9cdd772c84af3358fb1eb6b6c8e1ed080da2ee41f0525",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "7",
+      "candidate_id": "161",
+      "code_key": "6d8b2cad41d0fa7a1ca27ccd0a904876da9cac66ccaf57c0bc184d915250ca89",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "7",
+      "candidate_id": "128",
+      "code_key": "8350a10b02693b7e6a528bf9458e9e5a652aa35290b9ef35bcf20e1ad259495b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "7",
+      "candidate_id": "131",
+      "code_key": "697f2d398c89fefd69239575caee32a866bd638e0540d6ae2710fc8e038a526f",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "7",
+      "candidate_id": "108",
+      "code_key": "3defb6afe572094ddf9c3b279908fdac61016799f207666f5febed8bb0e7e6d5",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "7",
+      "candidate_id": "104",
+      "code_key": "1e6053220a5680a9944d2413ec6f653364705fda75bcbebee8ad474b9fc55eec",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "174",
+      "code_key": "766a5fa2fa4974effb40d424e15a8f892dcaa480b5dcbd769306318b637f520a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "111",
+      "code_key": "10b088ad363d6954c6a78bc0700f1b9bc52dd464f349ed0fac1f19b09bee8063",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "163",
+      "code_key": "33fbc81a0dcdf2bc345356636c019af38fec943f0d2b06d94bc7c24c58ca1433",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "140",
+      "code_key": "ab0cb67ba8b5a63857c9cdd772c84af3358fb1eb6b6c8e1ed080da2ee41f0525",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "182",
+      "code_key": "786ecf6f3c98a1cff56245b77762ed19b51993acf0b21f9048601bef267d1c96",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "161",
+      "code_key": "6d8b2cad41d0fa7a1ca27ccd0a904876da9cac66ccaf57c0bc184d915250ca89",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "199",
+      "code_key": "f76fdc16c1178f7ade972706aa0f1b5e77f688d2384e52d59bdf4502ef00d089",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "205",
+      "code_key": "e8ba6358fd39e8595d22e2837a3a83cfbb44586a21da36b651c62d74ebe09375",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "166",
+      "code_key": "7835ccf76a8d9860192e7f419b4a2b143d00fd64a52dc735a1d7a1e4caeb2490",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "8",
+      "candidate_id": "170",
+      "code_key": "686e1421e14ab459aed7bd7b96b412efe1b6bbd7a0863a2097502f9b7b2c2f9f",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "174",
+      "code_key": "766a5fa2fa4974effb40d424e15a8f892dcaa480b5dcbd769306318b637f520a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "211",
+      "code_key": "c8fe5a4aafa60c3c27a6528cddc82938a57a13328669abc96260ed19132bd450",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "111",
+      "code_key": "10b088ad363d6954c6a78bc0700f1b9bc52dd464f349ed0fac1f19b09bee8063",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "163",
+      "code_key": "33fbc81a0dcdf2bc345356636c019af38fec943f0d2b06d94bc7c24c58ca1433",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "140",
+      "code_key": "ab0cb67ba8b5a63857c9cdd772c84af3358fb1eb6b6c8e1ed080da2ee41f0525",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "214",
+      "code_key": "c81b29495b3aa24b77c587fe4f78ca68c910ce1871374d695d809c7a7d969b0b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "182",
+      "code_key": "786ecf6f3c98a1cff56245b77762ed19b51993acf0b21f9048601bef267d1c96",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "226",
+      "code_key": "b4c14296aff840cf1666bcdebd2d38350f901e346fa9a4e7b0e71281527429c7",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "161",
+      "code_key": "6d8b2cad41d0fa7a1ca27ccd0a904876da9cac66ccaf57c0bc184d915250ca89",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "199",
+      "code_key": "f76fdc16c1178f7ade972706aa0f1b5e77f688d2384e52d59bdf4502ef00d089",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "205",
+      "code_key": "e8ba6358fd39e8595d22e2837a3a83cfbb44586a21da36b651c62d74ebe09375",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "9",
+      "candidate_id": "166",
+      "code_key": "7835ccf76a8d9860192e7f419b4a2b143d00fd64a52dc735a1d7a1e4caeb2490",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "268",
+      "code_key": "766433b47bde54f7bfb80f76f264bfde212a83dd0bd4c787967b21745ac11ffa",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "174",
+      "code_key": "766a5fa2fa4974effb40d424e15a8f892dcaa480b5dcbd769306318b637f520a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "289",
+      "code_key": "18e0064f3fa67b2b70dca64507df0df0c866fcb28ed35599d5837355bcb31452",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "236",
+      "code_key": "a6f0d1e318a0667b4eb7bb712c12095447212a41a74feb34d6609dc7955080d5",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "227",
+      "code_key": "3ece5b9c6565f46b8c79797d7ade6fcb781af268219d906a4683c226bbc8d542",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "264",
+      "code_key": "72aa8752c4ac39bd831086c0c8083e6abf05b3b9c0de8689fab6bce87efddd54",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "211",
+      "code_key": "c8fe5a4aafa60c3c27a6528cddc82938a57a13328669abc96260ed19132bd450",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "276",
+      "code_key": "213d0493f31fcd9222905874760123cc3881192ef48fc828f9439b42b35be017",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "279",
+      "code_key": "36fe5971f07774fc32c11e341d13c3bc929031e9974a2870c421c764b4f5e600",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "111",
+      "code_key": "10b088ad363d6954c6a78bc0700f1b9bc52dd464f349ed0fac1f19b09bee8063",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "163",
+      "code_key": "33fbc81a0dcdf2bc345356636c019af38fec943f0d2b06d94bc7c24c58ca1433",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "10",
+      "candidate_id": "140",
+      "code_key": "ab0cb67ba8b5a63857c9cdd772c84af3358fb1eb6b6c8e1ed080da2ee41f0525",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "268",
+      "code_key": "766433b47bde54f7bfb80f76f264bfde212a83dd0bd4c787967b21745ac11ffa",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "290",
+      "code_key": "5c1a6506ceb921ca9319c0b744f549bcb7ccdb3571fc53ad24113fb2f38ebf39",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "174",
+      "code_key": "766a5fa2fa4974effb40d424e15a8f892dcaa480b5dcbd769306318b637f520a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "305",
+      "code_key": "fd92cf49009c7d937a60abb3df6ed704e9b3408f6d2f35cbbcd5b11f3069c743",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "289",
+      "code_key": "18e0064f3fa67b2b70dca64507df0df0c866fcb28ed35599d5837355bcb31452",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "304",
+      "code_key": "156e2ee53a947e1b6ba7732540b836c15b6b520743fce83a8b67e5688b13dc6a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "236",
+      "code_key": "a6f0d1e318a0667b4eb7bb712c12095447212a41a74feb34d6609dc7955080d5",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "227",
+      "code_key": "3ece5b9c6565f46b8c79797d7ade6fcb781af268219d906a4683c226bbc8d542",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "264",
+      "code_key": "72aa8752c4ac39bd831086c0c8083e6abf05b3b9c0de8689fab6bce87efddd54",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "306",
+      "code_key": "3128ae6be3c64f0df4efaa4bf1ed5a4d612b94180b176018ff20baa28097845a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "211",
+      "code_key": "c8fe5a4aafa60c3c27a6528cddc82938a57a13328669abc96260ed19132bd450",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "11",
+      "candidate_id": "276",
+      "code_key": "213d0493f31fcd9222905874760123cc3881192ef48fc828f9439b42b35be017",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "12",
+      "candidate_id": "319",
+      "code_key": "6d4336a0e20b36c06625ece18383f5e737bb4a52202d0bcb066523b53a4c585d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "12",
+      "candidate_id": "312",
+      "code_key": "150895f39c290ba7bdc889c5bc1bad50941a2846ee125acb347ca0ff08b3e101",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "12",
+      "candidate_id": "268",
+      "code_key": "766433b47bde54f7bfb80f76f264bfde212a83dd0bd4c787967b21745ac11ffa",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "12",
+      "candidate_id": "290",
+      "code_key": "5c1a6506ceb921ca9319c0b744f549bcb7ccdb3571fc53ad24113fb2f38ebf39",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "12",
+      "candidate_id": "174",
+      "code_key": "766a5fa2fa4974effb40d424e15a8f892dcaa480b5dcbd769306318b637f520a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "12",
+      "candidate_id": "305",
+      "code_key": "fd92cf49009c7d937a60abb3df6ed704e9b3408f6d2f35cbbcd5b11f3069c743",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "12",
+      "candidate_id": "326",
+      "code_key": "f7fd86bc57ada562a4035a5e809319e06780e52d98c7759de172c405d2e785d3",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "12",
+      "candidate_id": "304",
+      "code_key": "156e2ee53a947e1b6ba7732540b836c15b6b520743fce83a8b67e5688b13dc6a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "12",
+      "candidate_id": "329",
+      "code_key": "7bcd1a8947579d707d2df86f207a24a79e99abd3002e187ff79f52e1373d24f5",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "319",
+      "code_key": "6d4336a0e20b36c06625ece18383f5e737bb4a52202d0bcb066523b53a4c585d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "341",
+      "code_key": "74cc6cc42c87c1d8b57dd9be9a09560f439cad0565d4b346253b6d1c075ed458",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "312",
+      "code_key": "150895f39c290ba7bdc889c5bc1bad50941a2846ee125acb347ca0ff08b3e101",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "352",
+      "code_key": "130c02503bf3de38a92f312c424692e47c9ac521cff2c31199652c79b5bafcc6",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "357",
+      "code_key": "2d7f2563262e07e5def239fafe428e7f4b370689d5c7a831bca7d0336b33e4ce",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "336",
+      "code_key": "2bd23ec4702e5ce196666c2770a5bf3fb6e82462363313adb9374b44bdf31454",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "350",
+      "code_key": "a720195b7035ab16bb73703bbcfdb90756114efffd47221f136ef3595562b0ad",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "334",
+      "code_key": "de37037ebae27d48b1346959644eb3b48107ab117b2a131388e799b923983ebe",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "268",
+      "code_key": "766433b47bde54f7bfb80f76f264bfde212a83dd0bd4c787967b21745ac11ffa",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "355",
+      "code_key": "ed648582436e73d399afd20e77f03e64a2414a677fc724d49b09fc5f34b5adce",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "290",
+      "code_key": "5c1a6506ceb921ca9319c0b744f549bcb7ccdb3571fc53ad24113fb2f38ebf39",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "13",
+      "candidate_id": "356",
+      "code_key": "913f874344f8017b51310602625c1dcd6fadf27133f506afc884b6505296b43a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "14",
+      "candidate_id": "319",
+      "code_key": "6d4336a0e20b36c06625ece18383f5e737bb4a52202d0bcb066523b53a4c585d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "14",
+      "candidate_id": "370",
+      "code_key": "ea981bb5089ec77816721f141b34a2b03dd14ec2f4f0d8d2c242632b1e89d29d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "14",
+      "candidate_id": "341",
+      "code_key": "74cc6cc42c87c1d8b57dd9be9a09560f439cad0565d4b346253b6d1c075ed458",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "14",
+      "candidate_id": "405",
+      "code_key": "8d4009eeb3bff8f95d828f2eb53d21e3feff7a1add41a73bd47171ddb42696de",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "14",
+      "candidate_id": "414",
+      "code_key": "07a3b46a44cc6c0914d08c34fd986967acab9e9be3fc3ac60bcdb78365867250",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "14",
+      "candidate_id": "390",
+      "code_key": "36f0aee717a7aa2b15ed18bd20616b092fb14320caf203ba7d259db245f08999",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "14",
+      "candidate_id": "312",
+      "code_key": "150895f39c290ba7bdc889c5bc1bad50941a2846ee125acb347ca0ff08b3e101",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "14",
+      "candidate_id": "352",
+      "code_key": "130c02503bf3de38a92f312c424692e47c9ac521cff2c31199652c79b5bafcc6",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "14",
+      "candidate_id": "357",
+      "code_key": "2d7f2563262e07e5def239fafe428e7f4b370689d5c7a831bca7d0336b33e4ce",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "435",
+      "code_key": "62e90318fe56a1fe26fe43654dbea3e6c84942809ed1322bb7db3116bcf4fd32",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "319",
+      "code_key": "6d4336a0e20b36c06625ece18383f5e737bb4a52202d0bcb066523b53a4c585d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "472",
+      "code_key": "bfc476111a485115c55cf6718ff5957c5e47dbef5b872d2deb7a54341171a3d4",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "370",
+      "code_key": "ea981bb5089ec77816721f141b34a2b03dd14ec2f4f0d8d2c242632b1e89d29d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "461",
+      "code_key": "f0b5f1ef559d22d9c889a1cf7324c6224e262b1deeebad8f13a32a6e0209bfb8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "470",
+      "code_key": "f5f15a867374cbe258f3361967ceee7df5d228203e9e0e191872c38078522936",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "427",
+      "code_key": "285adfdbdaa6a460d4522da01a0a55df9f8c6f5846258462a2dfcace58973045",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "463",
+      "code_key": "23fc89ec8d18ec951f7a543f4f66a75e792301b8108ad4d48fdccae7a060055b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "341",
+      "code_key": "74cc6cc42c87c1d8b57dd9be9a09560f439cad0565d4b346253b6d1c075ed458",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "15",
+      "candidate_id": "405",
+      "code_key": "8d4009eeb3bff8f95d828f2eb53d21e3feff7a1add41a73bd47171ddb42696de",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "435",
+      "code_key": "62e90318fe56a1fe26fe43654dbea3e6c84942809ed1322bb7db3116bcf4fd32",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "319",
+      "code_key": "6d4336a0e20b36c06625ece18383f5e737bb4a52202d0bcb066523b53a4c585d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "532",
+      "code_key": "3d5a2f7f756463c3fcd94028b006d10787304328b432561f1d21081ae551e953",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "477",
+      "code_key": "13d67db8ee67a374aa60cb6a19d42a83321d30bcda9b3751e7f53fb8bc20a522",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "493",
+      "code_key": "9386f2d28bd12e9d09de87a9732981181be302a2040a0b1335e8782ea62e11a8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "482",
+      "code_key": "51fc798062a53bbc84c8dbd5822fedcd01dcbda3ade8f8df71b28e622a5931b8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "487",
+      "code_key": "87fb603153f9c09776359e4dda47b259994247eca37189ae3954d0869ac83e77",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "512",
+      "code_key": "1fb0b3d7352ebde582462139b450b04d0227ab05cf9b81c412d8a98ccad4e326",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "518",
+      "code_key": "ea9b907ca9ca7efba57374d167cfe00dfc2797428ea54e3fa179fd7ae0cda15c",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "500",
+      "code_key": "c29f38fba6faa6e856fa26fca32f51c07b52630fe330e012ca0ae695dcbe0bfd",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "515",
+      "code_key": "7273ed8af169c52ee276a74c5638c461d8f3fcf1a81b06589d2acad361a20923",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "16",
+      "candidate_id": "489",
+      "code_key": "3090981a6dbb52be6f06c8da83774029c16ea830c29109c4a1e920fd8e857d91",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "435",
+      "code_key": "62e90318fe56a1fe26fe43654dbea3e6c84942809ed1322bb7db3116bcf4fd32",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "319",
+      "code_key": "6d4336a0e20b36c06625ece18383f5e737bb4a52202d0bcb066523b53a4c585d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "577",
+      "code_key": "3dbe835f34750e230637fb541c2fec867bc07f79358e6893f468d26656309066",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "597",
+      "code_key": "07dc8f8e40f2ccf048d989c1cb8d58424aae2861f3fd0e55fd36c37d91d1b164",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "482",
+      "code_key": "51fc798062a53bbc84c8dbd5822fedcd01dcbda3ade8f8df71b28e622a5931b8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "599",
+      "code_key": "97a5d510e6dd50730d3e783c769d1c1ba0b0cf6774a0c2dcac5da4f90343c378",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "487",
+      "code_key": "87fb603153f9c09776359e4dda47b259994247eca37189ae3954d0869ac83e77",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "512",
+      "code_key": "1fb0b3d7352ebde582462139b450b04d0227ab05cf9b81c412d8a98ccad4e326",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "500",
+      "code_key": "c29f38fba6faa6e856fa26fca32f51c07b52630fe330e012ca0ae695dcbe0bfd",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "515",
+      "code_key": "7273ed8af169c52ee276a74c5638c461d8f3fcf1a81b06589d2acad361a20923",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "588",
+      "code_key": "6224b43d83cb614e74a613ab38cffb592f48f310ab612228c4c172240a1a67a8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "17",
+      "candidate_id": "489",
+      "code_key": "3090981a6dbb52be6f06c8da83774029c16ea830c29109c4a1e920fd8e857d91",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "435",
+      "code_key": "62e90318fe56a1fe26fe43654dbea3e6c84942809ed1322bb7db3116bcf4fd32",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "319",
+      "code_key": "6d4336a0e20b36c06625ece18383f5e737bb4a52202d0bcb066523b53a4c585d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "652",
+      "code_key": "906b18a831e21edaa4ad1d30bc72a831985b477e138fba3780e9fbe0a676785e",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "577",
+      "code_key": "3dbe835f34750e230637fb541c2fec867bc07f79358e6893f468d26656309066",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "600",
+      "code_key": "da69313f5b80eccd8647834fe5812c89567d0145bac58386b8dfafecb4f9582a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "487",
+      "code_key": "87fb603153f9c09776359e4dda47b259994247eca37189ae3954d0869ac83e77",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "626",
+      "code_key": "488c6b58629e7c5bdbca12c76d8c20280260fda0990c026edd9a859b93ecc8fd",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "667",
+      "code_key": "c72d6f9348f9544432b2f9754c7ca7ecae5fc67d0b59caee3d3b0a9bea0553f3",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "515",
+      "code_key": "7273ed8af169c52ee276a74c5638c461d8f3fcf1a81b06589d2acad361a20923",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "588",
+      "code_key": "6224b43d83cb614e74a613ab38cffb592f48f310ab612228c4c172240a1a67a8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "662",
+      "code_key": "3fb8f1cc4ce5ed40c81627be267c215bea0d70d6e0c60fbd777c16a5ce9ec9c8",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "18",
+      "candidate_id": "489",
+      "code_key": "3090981a6dbb52be6f06c8da83774029c16ea830c29109c4a1e920fd8e857d91",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "435",
+      "code_key": "62e90318fe56a1fe26fe43654dbea3e6c84942809ed1322bb7db3116bcf4fd32",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "319",
+      "code_key": "6d4336a0e20b36c06625ece18383f5e737bb4a52202d0bcb066523b53a4c585d",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "652",
+      "code_key": "906b18a831e21edaa4ad1d30bc72a831985b477e138fba3780e9fbe0a676785e",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "721",
+      "code_key": "5aee315d03437ee0842c4674af72505fd56bfe76b11a561470aa1ef90bea2f54",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "577",
+      "code_key": "3dbe835f34750e230637fb541c2fec867bc07f79358e6893f468d26656309066",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "722",
+      "code_key": "4f00922fe9d6f667eb6f12ad5b71ee7879bbaf81dc3dd8cf359923ea6705cd17",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "679",
+      "code_key": "e04d6d01301d33254148a4789da6d982fab5799328421d043dfe5e3f0220bcc0",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "717",
+      "code_key": "79f67a796cb90e41ae306c22df427bb1e234c0d55218bea2ac6c6930f42b7eb2",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "600",
+      "code_key": "da69313f5b80eccd8647834fe5812c89567d0145bac58386b8dfafecb4f9582a",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "699",
+      "code_key": "e9fa8351026ad0e0291d047ec0ce303a184367b84f055d154080a2e9bfb42241",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "691",
+      "code_key": "e18118362083683cb793c547adb61a061f13979c3c81a983547a139d876b84c9",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "human",
+      "generation": "19",
+      "candidate_id": "726",
+      "code_key": "2a1d474e67610c05b156d07b508ee9446376cd37d0a55ad69b787f79ad34d62b",
+      "archive": "analysis/human_branch_tree_with_evolution"
+    },
+    {
+      "series": "codex",
+      "generation": "1",
+      "candidate_id": "20261213T135916-4bebeb3a-g01-greedy",
+      "code_key": "634fd3bade419c7261916a895d59263f92ee7f15c94f1087e4815cc7d684dd54",
+      "label": "g01-greedy",
+      "train_cost": 114407.25747737379
+    },
+    {
+      "series": "codex",
+      "generation": "2",
+      "candidate_id": "20261213T135946-71a4f8c2-g02-dual-static",
+      "code_key": "49f3b884b1765f98b0f9f6b9ca0128fcd25de4f8951b5c29cd94feb0b711cdaa",
+      "label": "g02-dual-static",
+      "train_cost": 112807.31557295952
+    },
+    {
+      "series": "codex",
+      "generation": "2",
+      "candidate_id": "20261213T135947-b4cbc9d7-g02-dual-dynamic",
+      "code_key": "8683881821a768bbdc222c319d368af510879d618095866effb44f7b001a2a80",
+      "label": "g02-dual-dynamic",
+      "train_cost": 112406.4155652805
+    },
+    {
+      "series": "codex",
+      "generation": "3",
+      "candidate_id": "20261213T140019-19aa6a94-g03-gentle",
+      "code_key": "20627cc3f3a69e6a9ea5e706f9d0c9ec069e924b34ea021003c42bd5d5c660da",
+      "label": "g03-gentle",
+      "train_cost": 112300.27045286089
+    },
+    {
+      "series": "codex",
+      "generation": "3",
+      "candidate_id": "20261213T140019-58566f9e-g03-frequent",
+      "code_key": "073972ebe236e5267acc37a1ef2400a2e234cb49ef43eaad3f78e04f127807a6",
+      "label": "g03-frequent",
+      "train_cost": 112307.43340492761
+    },
+    {
+      "series": "codex",
+      "generation": "3",
+      "candidate_id": "20261213T140019-851f4c39-g03-strong",
+      "code_key": "a93db304c4ce30d65b3932c4b5fc8d79829555eb6bd0bc3bbb2733e8b5bdf3cd",
+      "label": "g03-strong",
+      "train_cost": 112668.31922601923
+    },
+    {
+      "series": "codex",
+      "generation": "3",
+      "candidate_id": "20261213T140019-e0b31119-g03-medium",
+      "code_key": "e42110e613ca12aeec0c13cac72a7cc5158bbe85354d12accb9b2172baeb250c",
+      "label": "g03-medium",
+      "train_cost": 112318.72657045655
+    },
+    {
+      "series": "codex",
+      "generation": "4",
+      "candidate_id": "20261213T140143-55c14896-g04-tiny",
+      "code_key": "79d7c1f720db71018389a6dd70c0d1aee9f7accff4f2f06b64b9cb09289d8003",
+      "label": "g04-tiny",
+      "train_cost": 112305.05621010638
+    },
+    {
+      "series": "codex",
+      "generation": "4",
+      "candidate_id": "20261213T140143-7ab23ade-g04-release",
+      "code_key": "5b2857bae2a628f29ba8beaac972eb26a7612d9345c089ca68bf45e74e1c31d4",
+      "label": "g04-release",
+      "train_cost": 112306.43886282625
+    },
+    {
+      "series": "codex",
+      "generation": "4",
+      "candidate_id": "20261213T140143-97219425-g04-light",
+      "code_key": "4bf9eeaedf9f3918d1e10758ebcd2825f8c3990e658eb8617d9c71731646c060",
+      "label": "g04-light",
+      "train_cost": 112301.25033927406
+    },
+    {
+      "series": "codex",
+      "generation": "4",
+      "candidate_id": "20261213T140143-bf2e938d-g04-reserve",
+      "code_key": "42842bb7b0ec0726177dcd880be84be82abaf7965f5c95f65608eb91824ad8f3",
+      "label": "g04-reserve",
+      "train_cost": 112342.34261116495
+    },
+    {
+      "series": "codex",
+      "generation": "5",
+      "candidate_id": "20261213T140217-0e7b775f-g05-adaptive",
+      "code_key": "2892fe31de9f090f4c70579b6d22fb7b4de98346d08add5335af02df2fef4787",
+      "label": "g05-adaptive",
+      "train_cost": 112287.72391701797
+    },
+    {
+      "series": "codex",
+      "generation": "5",
+      "candidate_id": "20261213T140217-5b8c567d-g05-smooth_adaptive",
+      "code_key": "a5fcd5a7094991266aa1eb10ad246bbae61295bbc138d37dcd3a9b9da7d71828",
+      "label": "g05-smooth_adaptive",
+      "train_cost": 112262.78723765459
+    },
+    {
+      "series": "codex",
+      "generation": "5",
+      "candidate_id": "20261213T140217-70e45dc8-g05-smooth",
+      "code_key": "0b702f11070027c1b123bcd54e1d1ade46dd2048417487adf2a5b8ee640e42b9",
+      "label": "g05-smooth",
+      "train_cost": 112286.43032205166
+    },
+    {
+      "series": "codex",
+      "generation": "6",
+      "candidate_id": "20261213T140332-04456a30-g06-smooth_narrow",
+      "code_key": "fd38ba7e2641c454ea17de9416a5b0875539d54957c544ab1d2a11ff6a843036",
+      "label": "g06-smooth_narrow",
+      "train_cost": 112270.45409647864
+    },
+    {
+      "series": "codex",
+      "generation": "6",
+      "candidate_id": "20261213T140332-67e9e919-g06-smooth_wide",
+      "code_key": "be40e12da2deca4378e571e2956e9d5955f5a1c447498b49fcedfe82da451366",
+      "label": "g06-smooth_wide",
+      "train_cost": 112282.09606083471
+    },
+    {
+      "series": "codex",
+      "generation": "6",
+      "candidate_id": "20261213T140332-99a261a3-g06-smooth_nofeedback",
+      "code_key": "19adb39a6e9de2f83304ec72ece56fd881721e466078b9d749aebeec89143d58",
+      "label": "g06-smooth_nofeedback",
+      "train_cost": 112264.0106506492
+    },
+    {
+      "series": "codex",
+      "generation": "7",
+      "candidate_id": "20261213T140458-3d0f5390-g07-terminal_fast",
+      "code_key": "edca8f68c7b45a4de4dc60d250f2a988584fff9fc00db40a9b629c28f1e17aab",
+      "label": "g07-terminal_fast",
+      "train_cost": 112257.29617575856
+    },
+    {
+      "series": "codex",
+      "generation": "7",
+      "candidate_id": "20261213T140458-b6649a4f-g07-terminal_fade",
+      "code_key": "91bd87b5b008ecf6f833a055d2e75917f43de15c044534d07e082813448dcae0",
+      "label": "g07-terminal_fade",
+      "train_cost": 112261.97340453253
+    },
+    {
+      "series": "codex",
+      "generation": "7",
+      "candidate_id": "20261213T140458-b7d3b689-g07-terminal_fresh",
+      "code_key": "f6baf5f9e600726dfac4d6d46612f95816d81b26d084268597f81627204f8b1f",
+      "label": "g07-terminal_fresh",
+      "train_cost": 112260.82541482509
+    },
+    {
+      "series": "codex",
+      "generation": "8",
+      "candidate_id": "20261223T060913-91571973-g08-no_feedback",
+      "code_key": "d5e098f9ceef3b9b312a7cd7df122c76bf1aec2019316faa79ee96e0f38fb5b3",
+      "label": "g08-no_feedback",
+      "train_cost": 112257.53358774858
+    },
+    {
+      "series": "codex",
+      "generation": "8",
+      "candidate_id": "20261223T060913-d0f8318a-g08-feedback_half",
+      "code_key": "611051e90c387b83b400a12c670afa259e2453ce35bb192b5568a15516f66e09",
+      "label": "g08-feedback_half",
+      "train_cost": 112266.00880831927
+    },
+    {
+      "series": "codex",
+      "generation": "9",
+      "candidate_id": "20261223T061242-13205a95-g09-width_one",
+      "code_key": "65e6c6566ddf9dde0a4b12d8f1a4632b224888c3b3c9229f9962ef3752dfe8b8",
+      "label": "g09-width_one",
+      "train_cost": 112265.45389277286
+    },
+    {
+      "series": "codex",
+      "generation": "9",
+      "candidate_id": "20261223T061242-24236500-g09-width_half",
+      "code_key": "021fd942b94e11ab4862bed2e960b71dc750c6de482a0da9bafd0e84af77c1ac",
+      "label": "g09-width_half",
+      "train_cost": 112262.45716374496
+    },
+    {
+      "series": "codex",
+      "generation": "10",
+      "candidate_id": "20261223T061533-3bafc593-g10-future_horizon",
+      "code_key": "666b2c9b75f86dfac3dc9f33d99474f17545f7ec87c183b2050a6c9c5e24243b",
+      "label": "g10-future_horizon",
+      "train_cost": 112259.9054061322
+    },
+    {
+      "series": "codex",
+      "generation": "11",
+      "candidate_id": "20261223T061825-6919516b-g11-midpoint_release",
+      "code_key": "e03da98fb2cb7a6136c38c5327de9ca8cb7b1b596256d72a7f187774eeb2d834",
+      "label": "g11-midpoint_release",
+      "train_cost": 112259.83497960497
+    },
+    {
+      "series": "codex",
+      "generation": "11",
+      "candidate_id": "20261223T061825-f9a43050-g11-midpoint_reserve",
+      "code_key": "bfd06c875da63ec6a37369b58da86b47fd15eccdb44367afc0e6d6727a1dc07f",
+      "label": "g11-midpoint_reserve",
+      "train_cost": 112270.35112059442
+    },
+    {
+      "series": "codex",
+      "generation": "12",
+      "candidate_id": "20261223T062129-32f2d557-g12-three_point",
+      "code_key": "b311a7afa813ea41c09fd0c2a581c6744dd5cd03f705fb0dce39be210f3dc1a4",
+      "label": "g12-three_point",
+      "train_cost": 112251.36912439458
+    },
+    {
+      "series": "codex",
+      "generation": "12",
+      "candidate_id": "20261223T062129-de5051be-g12-mixed_shocks",
+      "code_key": "1e00763503916bf8857a5fd79e9246ac46ad1587741c1ee6ddfeefe72cf5f5dc",
+      "label": "g12-mixed_shocks",
+      "train_cost": 112255.96450509239
+    },
+    {
+      "series": "codex",
+      "generation": "13",
+      "candidate_id": "20261223T062706-123ca880-g13-binomial_variance",
+      "code_key": "b99f038421389472f97fb85238f52f547e476739a4849eeb1b9d9422cd0dcf1c",
+      "label": "g13-binomial_variance",
+      "train_cost": 112253.05031841919
+    },
+    {
+      "series": "codex",
+      "generation": "13",
+      "candidate_id": "20261223T062706-d0b7788b-g13-demand_variance",
+      "code_key": "c2b35c48268e26b2fa9fb5f3fc73a0c667a2200a67d392aa41797f815d0e9524",
+      "label": "g13-demand_variance",
+      "train_cost": 112251.36508416773
+    },
+    {
+      "series": "codex",
+      "generation": "14",
+      "candidate_id": "20261223T063119-18e391b6-g14-prices_low",
+      "code_key": "c23beb6ed8d3ef23e9eafcfcd4887e7ba6bc544d34c180fdbfe6951c6e67bab3",
+      "label": "g14-prices_low",
+      "train_cost": 112252.22859386801
+    },
+    {
+      "series": "codex",
+      "generation": "14",
+      "candidate_id": "20261223T063119-ceb7f81c-g14-prices_high",
+      "code_key": "b080f4e416c7a5d7036d64c53ac75d643738880f39c995dc29d28658b9592978",
+      "label": "g14-prices_high",
+      "train_cost": 112279.56683798651
+    },
+    {
+      "series": "codex",
+      "generation": "15",
+      "candidate_id": "20261223T063534-6e03314b-g15-updates_faster",
+      "code_key": "f2635dba93e426c72f07c2c600cc1c0f3f2c983aaa4087b6e7a9c6d4341f49bb",
+      "label": "g15-updates_faster",
+      "train_cost": 112252.54051872231
+    },
+    {
+      "series": "codex",
+      "generation": "15",
+      "candidate_id": "20261223T063534-f06faa45-g15-updates_slower",
+      "code_key": "d51525cfc0e34aa86629cca6476074b485f9d96b25c1e9136df341bf43969ac6",
+      "label": "g15-updates_slower",
+      "train_cost": 112253.46098160087
+    },
+    {
+      "series": "codex",
+      "generation": "16",
+      "candidate_id": "20261223T064149-0ec1f873-g16-fade_short",
+      "code_key": "0cd8cb3ee4cccb7d39fe18c62e9ac6b7b368f5dd2966ea5821d00060bde611e7",
+      "label": "g16-fade_short",
+      "train_cost": 112250.79047717818
+    },
+    {
+      "series": "codex",
+      "generation": "16",
+      "candidate_id": "20261223T064149-a2270dab-g16-fade_long",
+      "code_key": "f685cced4a9449cbd7b6d745f8af8b4433b22b3d900b7996f39b996c8c4d0e1d",
+      "label": "g16-fade_long",
+      "train_cost": 112252.42187503919
+    },
+    {
+      "series": "codex",
+      "generation": "17",
+      "candidate_id": "20261223T064602-633ce055-g17-mixed_shocks",
+      "code_key": "0a1d2259ac31bd1d61177e93141f116ca7008479b8ca85997560552b99ad5111",
+      "label": "g17-mixed_shocks",
+      "train_cost": 112263.31113991336
+    },
+    {
+      "series": "codex",
+      "generation": "17",
+      "candidate_id": "20261223T064602-a7f73534-g17-facility_shocks",
+      "code_key": "b1e4193bdb6f54f5f626845ce4b7c9ebc4c6144bb859851cd14dd9d0d6492687",
+      "label": "g17-facility_shocks",
+      "train_cost": 112263.95815290057
+    },
+    {
+      "series": "codex",
+      "generation": "18",
+      "candidate_id": "20261223T065134-457d77ee-g18-center_quarter",
+      "code_key": "3ab263febabc9e51fe4a1262dc0e96edf4604af13f34cf5a52a26fcdd672966d",
+      "label": "g18-center_quarter",
+      "train_cost": 112250.13800558339
+    },
+    {
+      "series": "codex",
+      "generation": "18",
+      "candidate_id": "20261223T065134-e983a020-g18-center_half",
+      "code_key": "541f9edcb97221af26d332df8fbcb44fc3d5210cb9c170ed4a0e823d4878a96b",
+      "label": "g18-center_half",
+      "train_cost": 112252.89870836776
+    },
+    {
+      "series": "codex",
+      "generation": "19",
+      "candidate_id": "20261223T065706-2f2279a1-g19-feedback_down",
+      "code_key": "d9ca8105a55383ddad3c27cfc101de55a5aa1778d20034bffa383874916e89d5",
+      "label": "g19-feedback_down",
+      "train_cost": 112248.68209733702
+    },
+    {
+      "series": "codex",
+      "generation": "19",
+      "candidate_id": "20261223T065706-3dff70e5-g19-feedback_up",
+      "code_key": "8280a5e91ce14cc170656c8066d7ee17b95fd17cf3734b1ce61dc0eaabb5d64f",
+      "label": "g19-feedback_up",
+      "train_cost": 112252.52705095235
+    },
+    {
+      "series": "codex",
+      "generation": "20",
+      "candidate_id": "20261223T070240-5c6cf9da-g20-width_down",
+      "code_key": "f094e8ccc46d78a273a605119dede864318d796bf80dcbe0ba334c923318a509",
+      "label": "g20-width_down",
+      "train_cost": 112252.35953916071
+    },
+    {
+      "series": "codex",
+      "generation": "20",
+      "candidate_id": "20261223T070240-a0f8ff30-g20-width_up",
+      "code_key": "e48ef4e63a3c290d86cef24d4ce731a317dadc750b42990a1160d24f7d6ddb06",
+      "label": "g20-width_up",
+      "train_cost": 112252.11636036406
+    },
+    {
+      "series": "codex",
+      "generation": "21",
+      "candidate_id": "20261223T070816-56fca958-g21-bias_up",
+      "code_key": "232083db66f7e4e50150892e56212f8125f720b34b4f5a615836e00b998992ca",
+      "label": "g21-bias_up",
+      "train_cost": 112247.48631648035
+    },
+    {
+      "series": "codex",
+      "generation": "21",
+      "candidate_id": "20261223T070816-cb556a11-g21-bias_down",
+      "code_key": "850749c92532a8eaab976252845f836e4e1db4bfdd68890ba945e85973fa4c04",
+      "label": "g21-bias_down",
+      "train_cost": 112254.14471527623
+    },
+    {
+      "series": "codex",
+      "generation": "22",
+      "candidate_id": "20261223T071408-afdc0c4b-g22-scale_up",
+      "code_key": "9e8680262c7ae8c8a702430521448fef3baf6f68a6f4c3e214c4c344f797784b",
+      "label": "g22-scale_up",
+      "train_cost": 112266.45107247974
+    },
+    {
+      "series": "codex",
+      "generation": "22",
+      "candidate_id": "20261223T071408-b83b6bb9-g22-scale_down",
+      "code_key": "de9e9fddfd1946873ba28210f92029aafd52eb8d1a475c01623908be6e63ad30",
+      "label": "g22-scale_down",
+      "train_cost": 112248.38003992676
+    },
+    {
+      "series": "codex",
+      "generation": "23",
+      "candidate_id": "20261223T071959-ac3329f9-g23-cadence_up",
+      "code_key": "36767da2129703ce879aa745dd0ec85e8f265a30c89ca630a2d8f42415b154d3",
+      "label": "g23-cadence_up",
+      "train_cost": 112248.95063573474
+    },
+    {
+      "series": "codex",
+      "generation": "23",
+      "candidate_id": "20261223T071959-cf96af2f-g23-cadence_down",
+      "code_key": "e94e0a4091c7d28b0ef820cf4c31f8939d9de3cb1d6383c753b02a9d07a401bd",
+      "label": "g23-cadence_down",
+      "train_cost": 112251.42438114058
+    },
+    {
+      "series": "codex",
+      "generation": "24",
+      "candidate_id": "20261223T072649-a6355c23-g24-fade_long",
+      "code_key": "fbaac1e76107f512c6a112200053e082afa922d39fdb20117d152ef913ce1087",
+      "label": "g24-fade_long",
+      "train_cost": 112249.60127385333
+    },
+    {
+      "series": "codex",
+      "generation": "24",
+      "candidate_id": "20261223T072649-b8a8d852-g24-fade_short",
+      "code_key": "424b266e8f837afa69fd98aa0795227b637eca773de4a200ae20523fa8a850a6",
+      "label": "g24-fade_short",
+      "train_cost": 112247.14844270989
+    },
+    {
+      "series": "codex",
+      "generation": "25",
+      "candidate_id": "20261223T073241-4b441602-g25-facility_shocks",
+      "code_key": "ce1d58e2b7a823933d38adc2ebfbe65813a194798575a0280e0edd4a1abff94c",
+      "label": "g25-facility_shocks",
+      "train_cost": 112260.87204203995
+    },
+    {
+      "series": "codex",
+      "generation": "25",
+      "candidate_id": "20261223T073241-737ee3a7-g25-mixed_shocks",
+      "code_key": "53cd66835ea73ed8cd54cf77142ce56cc84b0679a0c83f6b6d35a04036e41b53",
+      "label": "g25-mixed_shocks",
+      "train_cost": 112259.41739278442
+    },
+    {
+      "series": "codex",
+      "generation": "26",
+      "candidate_id": "20261223T073828-1f7567ec-g26-center_half",
+      "code_key": "bce2eb15ef27db24b681d300a3bb8028e04a9882331df042f3fed5c079d87b67",
+      "label": "g26-center_half",
+      "train_cost": 112249.2857434679
+    },
+    {
+      "series": "codex",
+      "generation": "26",
+      "candidate_id": "20261223T073828-fd96765d-g26-center_quarter",
+      "code_key": "e13a222321d06dee6680245c2b2b41ad00c3d1d353ab50ebba8885ed44c6bc45",
+      "label": "g26-center_quarter",
+      "train_cost": 112246.97331935665
+    },
+    {
+      "series": "codex",
+      "generation": "27",
+      "candidate_id": "20261223T074545-35a6027f-g27-feedback_down",
+      "code_key": "30bdb5b5f69430e07304ff6cbbd4867add6e85e55302606a247111a948be4310",
+      "label": "g27-feedback_down",
+      "train_cost": 112248.28567055965
+    },
+    {
+      "series": "codex",
+      "generation": "27",
+      "candidate_id": "20261223T074545-96a6a5f5-g27-feedback_up",
+      "code_key": "a9142927b8d96424aed87b5fb85a10ffe40a965b6a0b2f32c5bb79d1ca6a48d6",
+      "label": "g27-feedback_up",
+      "train_cost": 112249.11583022359
+    },
+    {
+      "series": "codex",
+      "generation": "28",
+      "candidate_id": "20261223T075309-60c2cee9-g28-width_down",
+      "code_key": "b5e3729417260f2593e99e3e02afd51a7cd57690d75929fdf2dd4337bc11186b",
+      "label": "g28-width_down",
+      "train_cost": 112249.80822341223
+    },
+    {
+      "series": "codex",
+      "generation": "28",
+      "candidate_id": "20261223T075309-de396f4e-g28-width_up",
+      "code_key": "7693f1ad1329035288a278fbf831d79c1af1b74cd33f8d6662e512578d17f5c6",
+      "label": "g28-width_up",
+      "train_cost": 112247.2682526719
+    },
+    {
+      "series": "codex",
+      "generation": "29",
+      "candidate_id": "20261223T080033-b03efeb9-g29-bias_up",
+      "code_key": "6e84c4a9e9d4ea8b6c60fb045c2d2cf53cb4a07f4f390b1ac2fcec23871899ed",
+      "label": "g29-bias_up",
+      "train_cost": 112247.59377538037
+    },
+    {
+      "series": "codex",
+      "generation": "29",
+      "candidate_id": "20261223T080033-f6c03874-g29-bias_down",
+      "code_key": "dfa8e8f6199770d274fccef8129efd99260f095100a4e23ee115b3a1759523ac",
+      "label": "g29-bias_down",
+      "train_cost": 112248.06232977647
+    }
+  ]
+}

@@ -10,7 +10,7 @@
 | Items (|I|) | 60 |
 | Regions (|J|) | 20 |
 | Facilities (|K|) | 5 (incl. fictitious) |
-| Order types (|Q|) | 78 |
+| Order types (|Q|) | 120 |
 | Horizon T | 10000 |
 | Base T | 100 |
 | Theta | 100 |
@@ -38,6 +38,6 @@ Arlington, Long Beach, Lexington-Fayette, Chandler
 
 ## Files
 
-- `arrays.npz` — serialized numpy arrays (lam, S, c, b, d, region_pop)
+- `arrays.npz` — serialized arrays (lam, S, costs, b, d, region_pop)
 - `meta.json` — full metadata including order_types and provenance
 - `README.md` — this file

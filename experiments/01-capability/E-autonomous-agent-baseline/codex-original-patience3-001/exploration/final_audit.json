@@ -1,0 +1,280 @@
+{
+  "final_generation": 29,
+  "stopping_generations": [
+    27,
+    28,
+    29
+  ],
+  "evaluation_count": 63,
+  "inherited_evaluations": 20,
+  "selected_evaluation_id": "20261223T073828-fd96765d-g26-center_quarter",
+  "score": 112246.97331935665,
+  "selected_policy_sha256": "b9389b07afd1c1039eb1a0366db24c63c4ca9acd729a16dde53c9a63021a9204",
+  "configuration": {
+    "feedback": 0.15,
+    "shocks": [
+      -1.299038105676658,
+      0.0,
+      1.299038105676658,
+      0.0,
+      0.0
+    ],
+    "weights": [
+      0.09375,
+      0.375,
+      0.09375,
+      0.18749999999999997,
+      0.25
+    ],
+    "max_interval": 250,
+    "divisor": 20,
+    "horizon_offset": 0,
+    "capacity_bias": 0.25,
+    "price_scale": 1.0,
+    "variance": "demand",
+    "shock_pattern": "common",
+    "terminal_fade": 12,
+    "sparse": true
+  },
+  "protected_input_count": 53,
+  "runtime": {
+    "python": "3.10.22 (main, Oct  1 2026, 20:14:04) [GCC 14.3.0]",
+    "executable": "/DATA/disk0/xutianyi/conda_envs/fulfill/bin/python",
+    "numpy": "2.2.5",
+    "scipy": "1.15.3"
+  },
+  "history": [
+    {
+      "generation": 1,
+      "candidates": 1,
+      "batch_best": 114407.25747737379,
+      "improved": true,
+      "overall_best": 114407.25747737379,
+      "patience": 0
+    },
+    {
+      "generation": 2,
+      "candidates": 2,
+      "batch_best": 112406.4155652805,
+      "improved": true,
+      "overall_best": 112406.4155652805,
+      "patience": 0
+    },
+    {
+      "generation": 3,
+      "candidates": 4,
+      "batch_best": 112300.27045286089,
+      "improved": true,
+      "overall_best": 112300.27045286089,
+      "patience": 0
+    },
+    {
+      "generation": 4,
+      "candidates": 4,
+      "batch_best": 112301.25033927406,
+      "improved": false,
+      "overall_best": 112300.27045286089,
+      "patience": 0
+    },
+    {
+      "generation": 5,
+      "candidates": 3,
+      "batch_best": 112262.78723765459,
+      "improved": true,
+      "overall_best": 112262.78723765459,
+      "patience": 0
+    },
+    {
+      "generation": 6,
+      "candidates": 3,
+      "batch_best": 112264.0106506492,
+      "improved": false,
+      "overall_best": 112262.78723765459,
+      "patience": 0
+    },
+    {
+      "generation": 7,
+      "candidates": 3,
+      "batch_best": 112257.29617575856,
+      "improved": true,
+      "overall_best": 112257.29617575856,
+      "patience": 0
+    },
+    {
+      "generation": 8,
+      "candidates": 2,
+      "batch_best": 112257.53358774858,
+      "improved": false,
+      "overall_best": 112257.29617575856,
+      "patience": 0
+    },
+    {
+      "generation": 9,
+      "candidates": 2,
+      "batch_best": 112262.45716374496,
+      "improved": false,
+      "overall_best": 112257.29617575856,
+      "patience": 0
+    },
+    {
+      "generation": 10,
+      "candidates": 1,
+      "batch_best": 112259.9054061322,
+      "improved": false,
+      "overall_best": 112257.29617575856,
+      "patience": 0
+    },
+    {
+      "generation": 11,
+      "candidates": 2,
+      "batch_best": 112259.83497960497,
+      "improved": false,
+      "overall_best": 112257.29617575856,
+      "patience": 0
+    },
+    {
+      "generation": 12,
+      "candidates": 2,
+      "batch_best": 112251.36912439458,
+      "improved": true,
+      "overall_best": 112251.36912439458,
+      "patience": 0
+    },
+    {
+      "generation": 13,
+      "candidates": 2,
+      "batch_best": 112251.36508416773,
+      "improved": true,
+      "overall_best": 112251.36508416773,
+      "patience": 0
+    },
+    {
+      "generation": 14,
+      "candidates": 2,
+      "batch_best": 112252.22859386801,
+      "improved": false,
+      "overall_best": 112251.36508416773,
+      "patience": 0
+    },
+    {
+      "generation": 15,
+      "candidates": 2,
+      "batch_best": 112252.54051872231,
+      "improved": false,
+      "overall_best": 112251.36508416773,
+      "patience": 0
+    },
+    {
+      "generation": 16,
+      "candidates": 2,
+      "batch_best": 112250.79047717818,
+      "improved": true,
+      "overall_best": 112250.79047717818,
+      "patience": 0
+    },
+    {
+      "generation": 17,
+      "candidates": 2,
+      "batch_best": 112263.31113991336,
+      "improved": false,
+      "overall_best": 112250.79047717818,
+      "patience": 1
+    },
+    {
+      "generation": 18,
+      "candidates": 2,
+      "batch_best": 112250.13800558339,
+      "improved": true,
+      "overall_best": 112250.13800558339,
+      "patience": 0
+    },
+    {
+      "generation": 19,
+      "candidates": 2,
+      "batch_best": 112248.68209733702,
+      "improved": true,
+      "overall_best": 112248.68209733702,
+      "patience": 0
+    },
+    {
+      "generation": 20,
+      "candidates": 2,
+      "batch_best": 112252.11636036406,
+      "improved": false,
+      "overall_best": 112248.68209733702,
+      "patience": 1
+    },
+    {
+      "generation": 21,
+      "candidates": 2,
+      "batch_best": 112247.48631648035,
+      "improved": true,
+      "overall_best": 112247.48631648035,
+      "patience": 0
+    },
+    {
+      "generation": 22,
+      "candidates": 2,
+      "batch_best": 112248.38003992676,
+      "improved": false,
+      "overall_best": 112247.48631648035,
+      "patience": 1
+    },
+    {
+      "generation": 23,
+      "candidates": 2,
+      "batch_best": 112248.95063573474,
+      "improved": false,
+      "overall_best": 112247.48631648035,
+      "patience": 2
+    },
+    {
+      "generation": 24,
+      "candidates": 2,
+      "batch_best": 112247.14844270989,
+      "improved": true,
+      "overall_best": 112247.14844270989,
+      "patience": 0
+    },
+    {
+      "generation": 25,
+      "candidates": 2,
+      "batch_best": 112259.41739278442,
+      "improved": false,
+      "overall_best": 112247.14844270989,
+      "patience": 1
+    },
+    {
+      "generation": 26,
+      "candidates": 2,
+      "batch_best": 112246.97331935665,
+      "improved": true,
+      "overall_best": 112246.97331935665,
+      "patience": 0
+    },
+    {
+      "generation": 27,
+      "candidates": 2,
+      "batch_best": 112248.28567055965,
+      "improved": false,
+      "overall_best": 112246.97331935665,
+      "patience": 1
+    },
+    {
+      "generation": 28,
+      "candidates": 2,
+      "batch_best": 112247.2682526719,
+      "improved": false,
+      "overall_best": 112246.97331935665,
+      "patience": 2
+    },
+    {
+      "generation": 29,
+      "candidates": 2,
+      "batch_best": 112247.59377538037,
+      "improved": false,
+      "overall_best": 112246.97331935665,
+      "patience": 3
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "inherited_count": 20,
+  "verified": "snapshot and input digests, 20 instance rows, worker/result/row mean equality, seed 111, all IDs in notes",
+  "evaluations": [
+    {
+      "evaluation_id": "20261213T135916-4bebeb3a-g01-greedy",
+      "mean_cost": 114407.25747737379
+    },
+    {
+      "evaluation_id": "20261213T135946-71a4f8c2-g02-dual-static",
+      "mean_cost": 112807.31557295952
+    },
+    {
+      "evaluation_id": "20261213T135947-b4cbc9d7-g02-dual-dynamic",
+      "mean_cost": 112406.4155652805
+    },
+    {
+      "evaluation_id": "20261213T140019-19aa6a94-g03-gentle",
+      "mean_cost": 112300.27045286089
+    },
+    {
+      "evaluation_id": "20261213T140019-58566f9e-g03-frequent",
+      "mean_cost": 112307.43340492761
+    },
+    {
+      "evaluation_id": "20261213T140019-851f4c39-g03-strong",
+      "mean_cost": 112668.31922601923
+    },
+    {
+      "evaluation_id": "20261213T140019-e0b31119-g03-medium",
+      "mean_cost": 112318.72657045655
+    },
+    {
+      "evaluation_id": "20261213T140143-55c14896-g04-tiny",
+      "mean_cost": 112305.05621010638
+    },
+    {
+      "evaluation_id": "20261213T140143-7ab23ade-g04-release",
+      "mean_cost": 112306.43886282625
+    },
+    {
+      "evaluation_id": "20261213T140143-97219425-g04-light",
+      "mean_cost": 112301.25033927406
+    },
+    {
+      "evaluation_id": "20261213T140143-bf2e938d-g04-reserve",
+      "mean_cost": 112342.34261116495
+    },
+    {
+      "evaluation_id": "20261213T140217-0e7b775f-g05-adaptive",
+      "mean_cost": 112287.72391701797
+    },
+    {
+      "evaluation_id": "20261213T140217-5b8c567d-g05-smooth_adaptive",
+      "mean_cost": 112262.78723765459
+    },
+    {
+      "evaluation_id": "20261213T140217-70e45dc8-g05-smooth",
+      "mean_cost": 112286.43032205166
+    },
+    {
+      "evaluation_id": "20261213T140332-04456a30-g06-smooth_narrow",
+      "mean_cost": 112270.45409647864
+    },
+    {
+      "evaluation_id": "20261213T140332-67e9e919-g06-smooth_wide",
+      "mean_cost": 112282.09606083471
+    },
+    {
+      "evaluation_id": "20261213T140332-99a261a3-g06-smooth_nofeedback",
+      "mean_cost": 112264.0106506492
+    },
+    {
+      "evaluation_id": "20261213T140458-3d0f5390-g07-terminal_fast",
+      "mean_cost": 112257.29617575856
+    },
+    {
+      "evaluation_id": "20261213T140458-b6649a4f-g07-terminal_fade",
+      "mean_cost": 112261.97340453253
+    },
+    {
+      "evaluation_id": "20261213T140458-b7d3b689-g07-terminal_fresh",
+      "mean_cost": 112260.82541482509
+    }
+  ]
+}

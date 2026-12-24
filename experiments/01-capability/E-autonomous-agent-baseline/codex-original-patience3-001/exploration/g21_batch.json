@@ -1,0 +1,39 @@
+{
+  "generation": 21,
+  "motivation": "Refine the finite-unit inventory correction around the incumbent.",
+  "previous_best_id": "20261223T065706-2f2279a1-g19-feedback_down",
+  "previous_best": 112248.68209733702,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "bias_down",
+      "path": "work/g21_bias_down.py",
+      "description": "Decrease the capacity shift. Other settings inherited from the overall incumbent.",
+      "sha256": "e318190fafce4666e2349fd288704be390c4d98591302a9f8d759f0388941275"
+    },
+    {
+      "name": "bias_up",
+      "path": "work/g21_bias_up.py",
+      "description": "Increase the capacity shift. Other settings inherited from the overall incumbent.",
+      "sha256": "58bca7b60c5b3bb6a10d735e7753a67300db16ec4d9c95dacf312a695dee777a"
+    }
+  ],
+  "processes": [
+    {
+      "name": "bias_down",
+      "returncode": 0
+    },
+    {
+      "name": "bias_up",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T070816-56fca958-g21-bias_up",
+    "20261223T070816-cb556a11-g21-bias_down"
+  ],
+  "batch_best": 112247.48631648035,
+  "improved": true,
+  "patience": 0,
+  "stop": false
+}

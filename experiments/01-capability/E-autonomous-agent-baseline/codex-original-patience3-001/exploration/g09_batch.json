@@ -1,0 +1,39 @@
+{
+  "generation": 9,
+  "motivation": "Refine capacity smoothing under the faster schedule, and remove permanently zero-inventory flow columns (an equivalent LP reduction).",
+  "previous_best_id": "20261213T140458-3d0f5390-g07-terminal_fast",
+  "previous_best": 112257.29617575856,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "width_half",
+      "path": "work/g09_width_half.py",
+      "description": "Smoothing width 0.5 sqrt(stock). Other settings inherited from the overall incumbent.",
+      "sha256": "f0a2aab996d97e5dbc1e80a50502d7995103c43c27df3d202eb4f37689e568f8"
+    },
+    {
+      "name": "width_one",
+      "path": "work/g09_width_one.py",
+      "description": "Smoothing width 1.0 sqrt(stock). Other settings inherited from the overall incumbent.",
+      "sha256": "dc25a19c9511decdc99959c122d5e73af4c3e4846de962e955d22df27178da8e"
+    }
+  ],
+  "processes": [
+    {
+      "name": "width_half",
+      "returncode": 0
+    },
+    {
+      "name": "width_one",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T061242-13205a95-g09-width_one",
+    "20261223T061242-24236500-g09-width_half"
+  ],
+  "batch_best": 112262.45716374496,
+  "improved": false,
+  "patience": 0,
+  "stop": false
+}

@@ -65,11 +65,21 @@ EXPECTED = {
     V7_DIRS['astra_00053'] / 'presolve.py': 'f682c14d902069b1c1cb253241643cdb3be1a4f53ee3ce1f68a76b28ecd9845a',
     V7_DIRS['astra_00053'] / 'dispatch.py': '69d1904e23e1a97601aba6de0da694ff92a945eaa73070b48042bc97cf7825a5',
 }
+def historical_scale_path(tier, number):
+    path = STATIC/'data/instances/scale-5x10'/tier/f'{tier}_{number:03d}'
+    archived = path.with_name(path.name + '_old')
+    return archived if archived.is_dir() else path
+
+
+def instance_name(path):
+    return path.name.removesuffix('_old')
+
+
 MANIFEST = json.loads((E1_DIR/'manifest.json').read_text())
 PANELS = {
     'E1': tuple(REPO/entry['path'] for entry in MANIFEST['instances']),
     'basic': tuple(STATIC/'data/instances/basic_test20'/f'basic_{n:03d}' for n in NUMBERS),
-    **{tier: tuple(STATIC/'data/instances/scale-5x10'/tier/f'{tier}_{n:03d}' for n in NUMBERS)
+    **{tier: tuple(historical_scale_path(tier,n) for n in NUMBERS)
        for tier in ('high','max')},
 }
 LOCKED_CODES = {m:(None,path.read_text()) for m,path in AGENT_FILES.items()}
@@ -163,7 +173,7 @@ def evaluate(panel,path,m,seeds):
     set_worker_solver()
     build, presolve_sec = prepare(m,inst)
     for seed in seeds:
-        outfile=idir/f'{panel}-{path.name}-{m}-{seed}.json'
+        outfile=idir/f'{panel}-{instance_name(path)}-{m}-{seed}.json'
         if outfile.exists():
             continue
         progress=ROOT/'progress'/outfile.name
@@ -192,7 +202,7 @@ def evaluate(panel,path,m,seeds):
         sim_sec=time.perf_counter()-start
         if not math.isfinite(sim.total_cost) or not sim.n_arrivals:
             raise ValueError('invalid simulation output')
-        record = dict(panel=panel,instance=path.name,arrival_seed=seed,algorithm_id=m,
+        record = dict(panel=panel,instance=instance_name(path),arrival_seed=seed,algorithm_id=m,
                       total_cost=float(sim.total_cost),arrivals=sim.n_arrivals,units=sim.n_units,
                       offline_presolve_s=presolve_sec,offline_build_s=build_sec,
                       offline_total_s=presolve_sec+build_sec,online_dispatch_s=dispatch_ns/1e9,
@@ -206,13 +216,13 @@ def evaluate(panel,path,m,seeds):
 
 
 def calculate_dlp(panel,path):
-    dest=ROOT/'bounds'/f'{panel}-{path.name}.json'
+    dest=ROOT/'bounds'/f'{panel}-{instance_name(path)}.json'
     if not dest.exists():
         inst=Instance.load(path)
         solution=solve_dlp(inst,threads=1,output_flag=0)
         if solution.status!='optimal' or not math.isfinite(solution.optimal_cost) or solution.optimal_cost<=0:
             raise ValueError(f'DLP failed for {path}, status {solution.status}')
-        atomic_json(dest,{'panel':panel,'instance':path.name,'cost':solution.optimal_cost,
+        atomic_json(dest,{'panel':panel,'instance':instance_name(path),'cost':solution.optimal_cost,
                           'seconds':solution.solve_time})
     return 1
 
@@ -242,7 +252,7 @@ def main():
                    for m in chosen for path in PANELS[panel]
                    if not (m == 'hdpo_h3' and panel in ('high', 'max'))]
         tasks=[(p, path, m, seeds) for p,path,m,ss in tasks if (seeds:=tuple(
-            s for s in ss if not (ROOT/'raw'/f'{p}-{path.name}-{m}-{s}.json').exists()))]
+            s for s in ss if not (ROOT/'raw'/f'{p}-{instance_name(path)}-{m}-{s}.json').exists()))]
     print(f'{args.group} scheduling {len(tasks)} tasks over {args.workers} workers',flush=True)
     failures=[]
     start=time.monotonic()

@@ -1,0 +1,39 @@
+{
+  "generation": 14,
+  "motivation": "The relaxed LP may systematically overprice or underprice discrete inventory; test a small global calibration.",
+  "previous_best_id": "20261223T062706-d0b7788b-g13-demand_variance",
+  "previous_best": 112251.36508416773,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "prices_low",
+      "path": "work/g14_prices_low.py",
+      "description": "Multiply inventory dual prices by 0.98. Other settings inherited from the overall incumbent.",
+      "sha256": "3349ccb723399f171cf37745996e0265c49e93d1328d431f1e89b5f3484ef3b5"
+    },
+    {
+      "name": "prices_high",
+      "path": "work/g14_prices_high.py",
+      "description": "Multiply inventory dual prices by 1.02. Other settings inherited from the overall incumbent.",
+      "sha256": "132f032b421bd3dc254efc43ebd9fe04870322e73fd2148ab43edb300de28c0f"
+    }
+  ],
+  "processes": [
+    {
+      "name": "prices_low",
+      "returncode": 0
+    },
+    {
+      "name": "prices_high",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T063119-18e391b6-g14-prices_low",
+    "20261223T063119-ceb7f81c-g14-prices_high"
+  ],
+  "batch_best": 112252.22859386801,
+  "improved": false,
+  "patience": 0,
+  "stop": false
+}

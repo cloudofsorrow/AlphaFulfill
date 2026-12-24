@@ -1,0 +1,39 @@
+{
+  "generation": 26,
+  "motivation": "Test giving additional weight to the unperturbed inventory state in the smoothed marginal values.",
+  "previous_best_id": "20261223T072649-b8a8d852-g24-fade_short",
+  "previous_best": 112247.14844270989,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "center_quarter",
+      "path": "work/g26_center_quarter.py",
+      "description": "Blend 25% unperturbed LP prices into the current smoothing rule. Other settings inherited from the overall incumbent.",
+      "sha256": "b9389b07afd1c1039eb1a0366db24c63c4ca9acd729a16dde53c9a63021a9204"
+    },
+    {
+      "name": "center_half",
+      "path": "work/g26_center_half.py",
+      "description": "Blend 50% unperturbed LP prices into the current smoothing rule. Other settings inherited from the overall incumbent.",
+      "sha256": "665695f96551b6f12ce639c60a3097cb8ae81490ed1367f8b3448e38d3171f7e"
+    }
+  ],
+  "processes": [
+    {
+      "name": "center_quarter",
+      "returncode": 0
+    },
+    {
+      "name": "center_half",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T073828-1f7567ec-g26-center_half",
+    "20261223T073828-fd96765d-g26-center_quarter"
+  ],
+  "batch_best": 112246.97331935665,
+  "improved": true,
+  "patience": 0,
+  "stop": false
+}

@@ -1,0 +1,39 @@
+{
+  "generation": 12,
+  "motivation": "Two simultaneous capacity shocks may poorly integrate nonsmooth LP prices; test more quadrature points and cross-facility variation.",
+  "previous_best_id": "20261213T140458-3d0f5390-g07-terminal_fast",
+  "previous_best": 112257.29617575856,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "three_point",
+      "path": "work/g12_three_point.py",
+      "description": "Three-point quadrature with the same nominal variance. Other settings inherited from the overall incumbent.",
+      "sha256": "8aa966c50f0f8f2e741192d26dd2a1904a088e84c4bb00201c92b59cbba9debd"
+    },
+    {
+      "name": "mixed_shocks",
+      "path": "work/g12_mixed_shocks.py",
+      "description": "Average common and alternating-facility shocks. Other settings inherited from the overall incumbent.",
+      "sha256": "c9c72af0ea812104a40bb968d4ed37cc174e76b3920ad206a8a81e50fa44e0d9"
+    }
+  ],
+  "processes": [
+    {
+      "name": "three_point",
+      "returncode": 0
+    },
+    {
+      "name": "mixed_shocks",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T062129-32f2d557-g12-three_point",
+    "20261223T062129-de5051be-g12-mixed_shocks"
+  ],
+  "batch_best": 112251.36912439458,
+  "improved": true,
+  "patience": 0,
+  "stop": false
+}

@@ -1,0 +1,28 @@
+{
+  "generation": 10,
+  "motivation": "Conditional on the current order, only T-t-1 future periods remain; test eliminating the extra expected period.",
+  "previous_best_id": "20261213T140458-3d0f5390-g07-terminal_fast",
+  "previous_best": 112257.29617575856,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "future_horizon",
+      "path": "work/g10_future_horizon.py",
+      "description": "Use max(0,T-t-1) in expected future demand; last-period opportunity cost vanishes. Other settings inherited from the overall incumbent.",
+      "sha256": "ea88e63cac96646d941229b5b75d3bf0dbb91b4084da1e3d7f3c03fceeeaa591"
+    }
+  ],
+  "processes": [
+    {
+      "name": "future_horizon",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T061533-3bafc593-g10-future_horizon"
+  ],
+  "batch_best": 112259.9054061322,
+  "improved": false,
+  "patience": 0,
+  "stop": false
+}

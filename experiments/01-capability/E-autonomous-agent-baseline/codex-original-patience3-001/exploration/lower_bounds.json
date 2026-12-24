@@ -1,0 +1,82 @@
+[
+  {
+    "instance": "basic_001",
+    "expected_demand_lp_bound": 116888.07250094757
+  },
+  {
+    "instance": "basic_002",
+    "expected_demand_lp_bound": 113885.42640833296
+  },
+  {
+    "instance": "basic_003",
+    "expected_demand_lp_bound": 110339.24151545281
+  },
+  {
+    "instance": "basic_004",
+    "expected_demand_lp_bound": 120210.96145769415
+  },
+  {
+    "instance": "basic_005",
+    "expected_demand_lp_bound": 119074.27916565302
+  },
+  {
+    "instance": "basic_006",
+    "expected_demand_lp_bound": 120451.54976843174
+  },
+  {
+    "instance": "basic_007",
+    "expected_demand_lp_bound": 112219.50785284591
+  },
+  {
+    "instance": "basic_008",
+    "expected_demand_lp_bound": 111560.25080718102
+  },
+  {
+    "instance": "basic_009",
+    "expected_demand_lp_bound": 120319.9599924676
+  },
+  {
+    "instance": "basic_010",
+    "expected_demand_lp_bound": 102873.53890473412
+  },
+  {
+    "instance": "basic_011",
+    "expected_demand_lp_bound": 100104.59807792638
+  },
+  {
+    "instance": "basic_012",
+    "expected_demand_lp_bound": 104063.79287259902
+  },
+  {
+    "instance": "basic_013",
+    "expected_demand_lp_bound": 120309.45693285392
+  },
+  {
+    "instance": "basic_014",
+    "expected_demand_lp_bound": 109738.61485087947
+  },
+  {
+    "instance": "basic_015",
+    "expected_demand_lp_bound": 117312.6487724211
+  },
+  {
+    "instance": "basic_016",
+    "expected_demand_lp_bound": 117747.05859696676
+  },
+  {
+    "instance": "basic_017",
+    "expected_demand_lp_bound": 100847.2849650954
+  },
+  {
+    "instance": "basic_018",
+    "expected_demand_lp_bound": 101415.51809114643
+  },
+  {
+    "instance": "basic_019",
+    "expected_demand_lp_bound": 100659.59632871165
+  },
+  {
+    "instance": "basic_020",
+    "expected_demand_lp_bound": 119103.76267159602
+  }
+]

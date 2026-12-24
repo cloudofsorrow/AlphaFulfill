@@ -66,6 +66,9 @@ def generate_instances():
         for number in INSTANCE_SEEDS:
             name = f"{tier}_{number:03d}"
             folder = BASIC / name if tier == "basic" else SCALED / tier / name
+            archived = folder.with_name(name + "_old")
+            if tier != "basic" and archived.is_dir():
+                folder = archived
             origin = "original_basic" if tier == "basic" else "pilot" if number <= 83 else "new"
             files = ("meta.json", "arrays.npz")
             if origin == "pilot":
@@ -76,7 +79,7 @@ def generate_instances():
                     source = pilot_folder / filename
                     if not target.is_file():
                         shutil.copyfile(source, target)
-                    if replay.sha256(source) != replay.sha256(target):
+                    if source.is_file() and replay.sha256(source) != replay.sha256(target):
                         raise ValueError(f"pilot copy differs for {target}")
             if origin == "new" and not all((folder / filename).is_file() for filename in files):
                 regions, items, orders = SCALES[tier]

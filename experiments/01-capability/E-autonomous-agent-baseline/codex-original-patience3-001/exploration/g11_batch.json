@@ -1,0 +1,39 @@
+{
+  "generation": 11,
+  "motivation": "A unit is indivisible; a half-unit capacity shift may better approximate its finite marginal value than a derivative.",
+  "previous_best_id": "20261213T140458-3d0f5390-g07-terminal_fast",
+  "previous_best": 112257.29617575856,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "midpoint_reserve",
+      "path": "work/g11_midpoint_reserve.py",
+      "description": "Subtract half a unit before capacity smoothing. Other settings inherited from the overall incumbent.",
+      "sha256": "b2ce5dc54acc3d386c405b2be3861990a14444eaeb74948af31999704dc4c5a6"
+    },
+    {
+      "name": "midpoint_release",
+      "path": "work/g11_midpoint_release.py",
+      "description": "Add half a unit before capacity smoothing, testing the opposite bias. Other settings inherited from the overall incumbent.",
+      "sha256": "760f78a989990472849b92a410f216da692f973cb38a21db0f181e53f5fd5409"
+    }
+  ],
+  "processes": [
+    {
+      "name": "midpoint_reserve",
+      "returncode": 0
+    },
+    {
+      "name": "midpoint_release",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T061825-6919516b-g11-midpoint_release",
+    "20261223T061825-f9a43050-g11-midpoint_reserve"
+  ],
+  "batch_best": 112259.83497960497,
+  "improved": false,
+  "patience": 0,
+  "stop": false
+}

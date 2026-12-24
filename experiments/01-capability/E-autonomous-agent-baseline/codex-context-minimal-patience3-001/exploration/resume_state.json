@@ -1,0 +1,15 @@
+{
+  "last_generation": 22,
+  "non_improvement_streak": 3,
+  "stop": true,
+  "best_evaluation_id": "20261222T153104-78e1bce5-g19-fallback_no_feedback",
+  "best_score": 112243.29581866886,
+  "evaluations": 54,
+  "batch_results": [
+    {
+      "evaluation_id": "20261222T153438-17577fbc-g22-tight_lp_tolerance",
+      "status": "completed",
+      "mean_cost": 112243.42237965977
+    }
+  ]
+}

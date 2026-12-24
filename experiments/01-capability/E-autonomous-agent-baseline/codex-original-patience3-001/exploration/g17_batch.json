@@ -1,0 +1,39 @@
+{
+  "generation": 17,
+  "motivation": "Test substitution between facilities under differential capacity shocks.",
+  "previous_best_id": "20261223T064149-0ec1f873-g16-fade_short",
+  "previous_best": 112250.79047717818,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "facility_shocks",
+      "path": "work/g17_facility_shocks.py",
+      "description": "Use opposite shocks at alternating facilities. Other settings inherited from the overall incumbent.",
+      "sha256": "1a5239ce550cab735f88b2b18b38785ba54c0125efbda4c3338b1c5eae80b45b"
+    },
+    {
+      "name": "mixed_shocks",
+      "path": "work/g17_mixed_shocks.py",
+      "description": "Combine common and differential capacity shocks. Other settings inherited from the overall incumbent.",
+      "sha256": "f2130506462a562828cf10a436cd8460ac12ceb23c7593ee2c6db5fdee40ba79"
+    }
+  ],
+  "processes": [
+    {
+      "name": "facility_shocks",
+      "returncode": 0
+    },
+    {
+      "name": "mixed_shocks",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T064602-633ce055-g17-mixed_shocks",
+    "20261223T064602-a7f73534-g17-facility_shocks"
+  ],
+  "batch_best": 112263.31113991336,
+  "improved": false,
+  "patience": 1,
+  "stop": false
+}

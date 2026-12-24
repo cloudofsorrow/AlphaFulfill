@@ -8,6 +8,17 @@ AlphaFulfill 用结构化程序进化搜索在线履约策略，并允许专家�
 
 12 月补充实验的运行记录、主表、压力测试、用量审计和最终逐代图收录在 [补充实验归档](experiments/results/v7_679_paper/DECEMBER_EXPERIMENTS.md)。
 
+## Codex 续跑与逐代结果
+
+原版和 Minimal 统一采用同一停止规则。完成 g15 后，从 g16 开始计数，连续 3 代未刷新最低训练成本才结束。原版从 g07 续到 **g29**，Minimal 从 g10 续到 **g22**。两组继续使用各自原有的任务材料、训练实例和评估器。
+
+| Codex 版本 | 测试集 | 最终四线图 | 运行报告 |
+| --- | --- | --- | --- |
+| Minimal，54 个候选 | Basic／High 120 组合／Max 600 组合 | [Basic](experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/basic/population_regret_four_runs.svg) · [High](experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/high/population_regret_four_runs.svg) · [Max](experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/max/population_regret_four_runs.svg) | [g22 报告](experiments/01-capability/E-autonomous-agent-baseline/codex-context-minimal-patience3-001/final/REPORT.md) |
+| 原版，63 个候选 | Basic | [Basic](experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-original-codex/population_regret_four_runs.svg) | [g29 报告](experiments/01-capability/E-autonomous-agent-baseline/codex-original-patience3-001/final/REPORT.md) |
+
+四线图展示各代种群个体在同一面板上的最低平均 Cost / DLP。每档使用 5 个实例和相同的 10 个到货 seeds。逐代汇总、逐 seed 数据、实例版本和回放入口见 [补充实验归档](experiments/results/v7_679_paper/DECEMBER_EXPERIMENTS.md#codex-续跑与规模回放)。
+
 ## 仓库导航
 
 | 路径 | 内容 |

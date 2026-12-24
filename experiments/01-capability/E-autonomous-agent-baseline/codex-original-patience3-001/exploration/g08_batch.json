@@ -1,0 +1,39 @@
+{
+  "generation": 8,
+  "motivation": "The faster g07 update schedule may change the useful strength of stock-deviation feedback.",
+  "previous_best_id": "20261213T140458-3d0f5390-g07-terminal_fast",
+  "previous_best": 112257.29617575856,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "no_feedback",
+      "path": "work/g08_no_feedback.py",
+      "description": "Keep g07 terminal_fast and set feedback coefficient to 0.0.",
+      "sha256": "31e594ffba7bff54be00e1f4068df21ddcf93a7449c189709f13cc02c66f4875"
+    },
+    {
+      "name": "feedback_half",
+      "path": "work/g08_feedback_half.py",
+      "description": "Keep g07 terminal_fast and set feedback coefficient to 0.5.",
+      "sha256": "0a32327fd32f843407417343b8f0382f23459db5f556d26204e9ccb879ae2d1f"
+    }
+  ],
+  "processes": [
+    {
+      "name": "no_feedback",
+      "returncode": 0
+    },
+    {
+      "name": "feedback_half",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T060913-91571973-g08-no_feedback",
+    "20261223T060913-d0f8318a-g08-feedback_half"
+  ],
+  "batch_best": 112257.53358774858,
+  "improved": false,
+  "patience": 0,
+  "stop": false
+}

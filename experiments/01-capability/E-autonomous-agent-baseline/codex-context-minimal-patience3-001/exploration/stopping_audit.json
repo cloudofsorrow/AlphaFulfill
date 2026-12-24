@@ -1,0 +1,165 @@
+{
+  "generations": [
+    {
+      "generation": 1,
+      "evaluations": 1,
+      "best_score": 114407.25747737379,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 2,
+      "evaluations": 2,
+      "best_score": 114000.18030006965,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 3,
+      "evaluations": 1,
+      "best_score": 112596.96764142034,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 4,
+      "evaluations": 4,
+      "best_score": 112350.97252524113,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 5,
+      "evaluations": 4,
+      "best_score": 112301.39375159048,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 6,
+      "evaluations": 3,
+      "best_score": 112261.96234228261,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 7,
+      "evaluations": 6,
+      "best_score": 112260.29096941273,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 8,
+      "evaluations": 6,
+      "best_score": 112264.7798321452,
+      "improved": false,
+      "patience": 0
+    },
+    {
+      "generation": 9,
+      "evaluations": 3,
+      "best_score": 112254.67176065296,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 10,
+      "evaluations": 3,
+      "best_score": 112248.6083252617,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 11,
+      "evaluations": 2,
+      "best_score": 112248.62079216263,
+      "improved": false,
+      "patience": 0
+    },
+    {
+      "generation": 12,
+      "evaluations": 2,
+      "best_score": 112248.51188231928,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 13,
+      "evaluations": 2,
+      "best_score": 112247.87539051236,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 14,
+      "evaluations": 1,
+      "best_score": 112247.9445852432,
+      "improved": false,
+      "patience": 0
+    },
+    {
+      "generation": 15,
+      "evaluations": 2,
+      "best_score": 112245.21879274693,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 16,
+      "evaluations": 2,
+      "best_score": 112243.46047824915,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 17,
+      "evaluations": 2,
+      "best_score": 112246.39009091577,
+      "improved": false,
+      "patience": 1
+    },
+    {
+      "generation": 18,
+      "evaluations": 2,
+      "best_score": 112246.06693065309,
+      "improved": false,
+      "patience": 2
+    },
+    {
+      "generation": 19,
+      "evaluations": 2,
+      "best_score": 112243.29581866886,
+      "improved": true,
+      "patience": 0
+    },
+    {
+      "generation": 20,
+      "evaluations": 2,
+      "best_score": 112244.3136062067,
+      "improved": false,
+      "patience": 1
+    },
+    {
+      "generation": 21,
+      "evaluations": 1,
+      "best_score": 112243.29581866886,
+      "improved": false,
+      "patience": 2
+    },
+    {
+      "generation": 22,
+      "evaluations": 1,
+      "best_score": 112243.42237965977,
+      "improved": false,
+      "patience": 3
+    }
+  ],
+  "stopping_generations": [
+    20,
+    21,
+    22
+  ],
+  "selected_evaluation_id": "20261222T153104-78e1bce5-g19-fallback_no_feedback",
+  "policy_sha256": "7b6dfd7a8d331b1a4b7bee4747ffb346a17654a7161a77d5b4ed31dae7a305f1"
+}

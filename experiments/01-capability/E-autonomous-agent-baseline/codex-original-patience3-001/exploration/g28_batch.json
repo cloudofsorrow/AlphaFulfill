@@ -1,0 +1,39 @@
+{
+  "generation": 28,
+  "motivation": "Refine smoothing width around the current best policy.",
+  "previous_best_id": "20261223T073828-fd96765d-g26-center_quarter",
+  "previous_best": 112246.97331935665,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "width_down",
+      "path": "work/g28_width_down.py",
+      "description": "Narrow the current shock distribution. Other settings inherited from the overall incumbent.",
+      "sha256": "8ad84849e15fbc3504eba1d38ad66ecb28218ed19ebace427d3c4ba0a2165cdc"
+    },
+    {
+      "name": "width_up",
+      "path": "work/g28_width_up.py",
+      "description": "Widen the current shock distribution. Other settings inherited from the overall incumbent.",
+      "sha256": "18cc123b8783a61298fdffdfbd3df9538b27d508f72961cd9b49f6b8cfa2e372"
+    }
+  ],
+  "processes": [
+    {
+      "name": "width_down",
+      "returncode": 0
+    },
+    {
+      "name": "width_up",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T075309-60c2cee9-g28-width_down",
+    "20261223T075309-de396f4e-g28-width_up"
+  ],
+  "batch_best": 112247.2682526719,
+  "improved": false,
+  "patience": 2,
+  "stop": false
+}

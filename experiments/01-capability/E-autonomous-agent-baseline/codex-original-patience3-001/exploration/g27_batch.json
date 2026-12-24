@@ -1,0 +1,39 @@
+{
+  "generation": 27,
+  "motivation": "Check whether stock-deviation feedback remains useful after the structural changes.",
+  "previous_best_id": "20261223T073828-fd96765d-g26-center_quarter",
+  "previous_best": 112246.97331935665,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "feedback_down",
+      "path": "work/g27_feedback_down.py",
+      "description": "Reduce feedback locally. Other settings inherited from the overall incumbent.",
+      "sha256": "4dbdac9b4c8d75aaeef6fd301046783b2256cb0fba86f4ad6e8e3f8f04426c7a"
+    },
+    {
+      "name": "feedback_up",
+      "path": "work/g27_feedback_up.py",
+      "description": "Increase feedback locally. Other settings inherited from the overall incumbent.",
+      "sha256": "687c4575ff3c8e9d167b50c260444ef35b29220ea26cd9a5b947d28db2c52c90"
+    }
+  ],
+  "processes": [
+    {
+      "name": "feedback_down",
+      "returncode": 0
+    },
+    {
+      "name": "feedback_up",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T074545-35a6027f-g27-feedback_down",
+    "20261223T074545-96a6a5f5-g27-feedback_up"
+  ],
+  "batch_best": 112248.28567055965,
+  "improved": false,
+  "patience": 1,
+  "stop": false
+}

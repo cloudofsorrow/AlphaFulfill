@@ -1,0 +1,39 @@
+{
+  "generation": 16,
+  "motivation": "Test whether a short terminal price taper releases inventory that fluid opportunity costs still reserve.",
+  "previous_best_id": "20261223T062706-d0b7788b-g13-demand_variance",
+  "previous_best": 112251.36508416773,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "fade_short",
+      "path": "work/g16_fade_short.py",
+      "description": "Taper penalties over the final short window. Other settings inherited from the overall incumbent.",
+      "sha256": "b77fdd65f00deef26bbe4e52f123d9fa7544ba03592913f9f9bf1119e4135b64"
+    },
+    {
+      "name": "fade_long",
+      "path": "work/g16_fade_long.py",
+      "description": "Taper penalties over the final longer window. Other settings inherited from the overall incumbent.",
+      "sha256": "3898e909f0911ca25b6d7133e45fd80465fe1d590d5e257aa2098c5e32665031"
+    }
+  ],
+  "processes": [
+    {
+      "name": "fade_short",
+      "returncode": 0
+    },
+    {
+      "name": "fade_long",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T064149-0ec1f873-g16-fade_short",
+    "20261223T064149-a2270dab-g16-fade_long"
+  ],
+  "batch_best": 112250.79047717818,
+  "improved": true,
+  "patience": 0,
+  "stop": false
+}

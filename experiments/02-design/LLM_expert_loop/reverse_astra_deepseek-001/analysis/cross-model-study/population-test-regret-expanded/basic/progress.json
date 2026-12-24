@@ -1,0 +1,10 @@
+{
+  "tier": "basic",
+  "state": "finished",
+  "total": 2700,
+  "completed": 2700,
+  "failed": 0,
+  "successful_trajectories": 2700,
+  "members": 637,
+  "workers": 14
+}

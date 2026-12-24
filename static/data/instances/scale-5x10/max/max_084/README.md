@@ -10,7 +10,7 @@
 | Items (|I|) | 200 |
 | Regions (|J|) | 40 |
 | Facilities (|K|) | 5 (incl. fictitious) |
-| Order types (|Q|) | 260 |
+| Order types (|Q|) | 600 |
 | Horizon T | 10000 |
 | Base T | 100 |
 | Theta | 100 |
@@ -38,6 +38,6 @@ San Bernardino, Washington, Arlington, Louisville
 
 ## Files
 
-- `arrays.npz` — serialized numpy arrays (lam, S, c, b, d, region_pop)
+- `arrays.npz` — serialized arrays (lam, S, costs, b, d, region_pop)
 - `meta.json` — full metadata including order_types and provenance
 - `README.md` — this file

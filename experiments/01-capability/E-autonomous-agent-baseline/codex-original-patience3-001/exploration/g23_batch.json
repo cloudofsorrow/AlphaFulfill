@@ -1,0 +1,39 @@
+{
+  "generation": 23,
+  "motivation": "Check update-schedule sensitivity around the incumbent.",
+  "previous_best_id": "20261223T070816-56fca958-g21-bias_up",
+  "previous_best": 112247.48631648035,
+  "status": "completed",
+  "candidates": [
+    {
+      "name": "cadence_down",
+      "path": "work/g23_cadence_down.py",
+      "description": "Resolve less frequently near the horizon. Other settings inherited from the overall incumbent.",
+      "sha256": "0332577cc790711207a42cbac19dd0d258ac752fa8e6896dc89f54ed00df0503"
+    },
+    {
+      "name": "cadence_up",
+      "path": "work/g23_cadence_up.py",
+      "description": "Resolve more frequently near the horizon. Other settings inherited from the overall incumbent.",
+      "sha256": "8c32459968f19f00b38df0f680ad076660eb4f0426cb28dc88624303c1822d95"
+    }
+  ],
+  "processes": [
+    {
+      "name": "cadence_down",
+      "returncode": 0
+    },
+    {
+      "name": "cadence_up",
+      "returncode": 0
+    }
+  ],
+  "evaluations": [
+    "20261223T071959-ac3329f9-g23-cadence_up",
+    "20261223T071959-cf96af2f-g23-cadence_down"
+  ],
+  "batch_best": 112248.95063573474,
+  "improved": false,
+  "patience": 2,
+  "stop": false
+}

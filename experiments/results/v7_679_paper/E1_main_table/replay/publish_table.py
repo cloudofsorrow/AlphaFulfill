@@ -7,7 +7,7 @@ from collections import defaultdict
 from pathlib import Path
 from statistics import fmean
 
-from run_benchmark import ARCHIVE, ARRIVAL_SEEDS, LABELS, METHODS, PANELS, ROOT, atomic_json
+from run_benchmark import ARCHIVE, ARRIVAL_SEEDS, LABELS, METHODS, PANELS, ROOT, atomic_json, instance_name
 
 SUMMARY_DEST = ROOT/'main_table_appended.md'
 RAW_DEST = ROOT/'main_table_appended_seed_results.csv'
@@ -38,7 +38,7 @@ def bounds_data():
         key=(row['panel'],row['instance'])
         assert key not in bounds and row['cost']>0
         bounds[key]=row['cost']
-    assert set(bounds)=={(p,path.name) for p,paths in PANELS.items() for path in paths}
+    assert set(bounds)=={(p,instance_name(path)) for p,paths in PANELS.items() for path in paths}
     return bounds
 
 
@@ -81,7 +81,7 @@ def paired_grid(records):
             status=expected_status(m,panel)
             for path in paths:
                 for seed in ARRIVAL_SEEDS:
-                    instance=path.name
+                    instance=instance_name(path)
                     key=m,panel,instance,seed
                     keys.add(key)
                     row=records.get(key)
@@ -155,7 +155,7 @@ def verify_archive():
     source = ARCHIVE/'raw/main_table_appended_seed_results.csv'
     with source.open(newline='') as handle:
         records = list(csv.DictReader(handle))
-    expected_keys = {(m, p, path.name, seed)
+    expected_keys = {(m, p, instance_name(path), seed)
                      for m in METHODS for p, paths in PANELS.items()
                      for path in paths for seed in ARRIVAL_SEEDS}
     assert len(records) == len(expected_keys) and {row_key(r) for r in records} == expected_keys
