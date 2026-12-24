@@ -1,0 +1,105 @@
+[
+  {
+    "method": "astra-deepseek-001",
+    "generation": 11,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000036.json",
+    "evidence_sha256": "1a4908c81c60c0e0148e0ab554e82c2908273d1b063c09745abd7e27999337dd",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      277,
+      315,
+      321,
+      311,
+      263,
+      322,
+      241,
+      271,
+      273
+    ]
+  },
+  {
+    "method": "astra-deepseek-001",
+    "generation": 12,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000041.json",
+    "evidence_sha256": "a81d83785746240a7f0424df3ef33fb69cbade9a9a0c215b5a82b00739189d97",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      277,
+      315,
+      321,
+      346,
+      331,
+      311,
+      263,
+      322,
+      241,
+      271,
+      273
+    ]
+  },
+  {
+    "method": "astra-deepseek-001",
+    "generation": 13,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000045.json",
+    "evidence_sha256": "7e0bf6b903c112dd7e838832505dbe18ceaa01942d9ce02533484194a3d336ba",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      366,
+      277,
+      315,
+      321,
+      346,
+      331,
+      311,
+      263,
+      322,
+      241,
+      271
+    ]
+  },
+  {
+    "method": "astra-deepseek-001",
+    "generation": 14,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000050.json",
+    "evidence_sha256": "f047e034e589c10968d217034e870347391edc4318e2ee3555410d76f64a759b",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      366,
+      277,
+      315,
+      321,
+      457,
+      346,
+      331,
+      311,
+      263,
+      322,
+      433
+    ]
+  },
+  {
+    "method": "astra-deepseek-001",
+    "generation": 15,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000053.json",
+    "evidence_sha256": "11855b65c6b8b5f7ca63f541a30d3665bb25fa1c9d9e745629c445ebe1b27ee7",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      465,
+      366,
+      277,
+      315,
+      321,
+      457,
+      346,
+      331,
+      311,
+      263,
+      322
+    ]
+  }
+]

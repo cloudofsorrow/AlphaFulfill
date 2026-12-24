@@ -1,0 +1,430 @@
+[
+  {
+    "method": "guided",
+    "generation": 0,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000002.json",
+    "evidence_sha256": "0bd37c7a47f6757f4f0747c90ad5f03c51c63671642e38486bce7dac5a9ae474",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      18,
+      5,
+      22,
+      7,
+      11,
+      1
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 1,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000004.json",
+    "evidence_sha256": "850bd72d92786addcac27635e2c5d737164e8995513d115d5ff7d5903ae5e76e",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      18,
+      26,
+      44,
+      5,
+      45,
+      34,
+      30,
+      38,
+      43,
+      42,
+      22,
+      7
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 2,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000007.json",
+    "evidence_sha256": "7564b32c7fc488bda8853ea152a640d133f7e6239b0d7096ee6e91e3113d183e",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      53,
+      46,
+      18,
+      26,
+      58,
+      61,
+      44,
+      59,
+      60,
+      5,
+      45,
+      34
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 3,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000011.json",
+    "evidence_sha256": "d611f6d19dd141f1dc7d4ed106f9cce2e6729db8b55d271ac255942c7fd60613",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      53,
+      81,
+      46,
+      80,
+      62,
+      18,
+      26,
+      58,
+      61,
+      73,
+      44
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 4,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000015.json",
+    "evidence_sha256": "bd606e5af8732f78705c4d0fac5001a42394b39959af49b9749cc16fa7e157b4",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      53,
+      81,
+      101,
+      46,
+      80,
+      98,
+      62,
+      18,
+      82,
+      26,
+      58
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 5,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000018.json",
+    "evidence_sha256": "9009193b6ae1eb894a7aa61464f9a7f6e72368de879a5f10d0c529be6e610511",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      53,
+      81,
+      101,
+      107,
+      46,
+      80,
+      98,
+      62,
+      18
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 6,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000023.json",
+    "evidence_sha256": "3fa48e02b87f047357246ce8be429004b0c29aed4a92069a3e6b09d22026a340",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      142,
+      53,
+      81,
+      101,
+      130,
+      139,
+      107,
+      46
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 7,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000027.json",
+    "evidence_sha256": "7e14c82bf3647ea87442c26fc4383f88a898d0de9451178b156f37a32e565486",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      142,
+      220,
+      227,
+      193,
+      205,
+      53,
+      81,
+      101
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 8,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000030.json",
+    "evidence_sha256": "35bf2cb5e4faaafa272901bed12df911a3d65d66da2bfb5390bc20f1bc7ad749",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      241,
+      142,
+      220,
+      227,
+      236,
+      229,
+      193,
+      254,
+      235
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 9,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000032.json",
+    "evidence_sha256": "3d2515e7e9d66b127112f1a789c33e46115b48ed2c446515462e2dd3db2915ad",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      263,
+      241,
+      271,
+      273,
+      142,
+      220,
+      227,
+      236,
+      229,
+      193
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 10,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000034.json",
+    "evidence_sha256": "70e5b536b531cdca9a0141908d014cddf2028854176f7b92f0ee8298db5da297",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      277,
+      263,
+      241,
+      271,
+      273,
+      142,
+      220,
+      227
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 11,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000036.json",
+    "evidence_sha256": "1a4908c81c60c0e0148e0ab554e82c2908273d1b063c09745abd7e27999337dd",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      277,
+      315,
+      321,
+      311,
+      263,
+      322,
+      241,
+      271,
+      273
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 12,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000041.json",
+    "evidence_sha256": "a81d83785746240a7f0424df3ef33fb69cbade9a9a0c215b5a82b00739189d97",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      277,
+      315,
+      321,
+      346,
+      331,
+      311,
+      263,
+      322,
+      241,
+      271,
+      273
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 13,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000045.json",
+    "evidence_sha256": "7e0bf6b903c112dd7e838832505dbe18ceaa01942d9ce02533484194a3d336ba",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      366,
+      277,
+      315,
+      321,
+      346,
+      331,
+      311,
+      263,
+      322,
+      241,
+      271
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 14,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000050.json",
+    "evidence_sha256": "f047e034e589c10968d217034e870347391edc4318e2ee3555410d76f64a759b",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      366,
+      277,
+      315,
+      321,
+      457,
+      346,
+      331,
+      311,
+      263,
+      322,
+      433
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 15,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000053.json",
+    "evidence_sha256": "11855b65c6b8b5f7ca63f541a30d3665bb25fa1c9d9e745629c445ebe1b27ee7",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      465,
+      366,
+      277,
+      315,
+      321,
+      457,
+      346,
+      331,
+      311,
+      263,
+      322
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 16,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000062.json",
+    "evidence_sha256": "806b385008647137463b2d1df96c37dae3b4a2f93e7112e96ed7ae6eee1a7bff",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      513,
+      244,
+      465,
+      366,
+      277,
+      321,
+      315,
+      346,
+      331,
+      311,
+      263,
+      322
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 17,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000065.json",
+    "evidence_sha256": "6bcdaf83d091e19e06083986e3cfc002d20e7a011e50698ecbdb1b29f365de2f",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      513,
+      244,
+      465,
+      366,
+      277,
+      321,
+      346,
+      331,
+      311,
+      529,
+      557,
+      263
+    ]
+  },
+  {
+    "method": "guided",
+    "generation": 18,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000067.json",
+    "evidence_sha256": "569709bf8e61570b9dc4584059ec6f376b14439013de9288c3993518b7e5adb5",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      513,
+      244,
+      465,
+      366,
+      277,
+      321,
+      346,
+      331,
+      311,
+      529,
+      263,
+      608
+    ]
+  },
+  {
+    "method": "control",
+    "generation": 5,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/run/checkpoints/00000001.json",
+    "evidence_sha256": "ddf7e5be9b60e3231a2e8d44e3b89de830cfcbe29268b6d6fbb312b1e5162908",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      53,
+      81,
+      101,
+      107,
+      46,
+      80,
+      98,
+      62,
+      18
+    ]
+  },
+  {
+    "method": "control",
+    "generation": 6,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/run/checkpoints/00000005.json",
+    "evidence_sha256": "c6cb93e6ab925f5cf9bb28bdb0a1622d9980faf3f0e5663bb792a6016ffa55ed",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      53,
+      81,
+      101,
+      107,
+      125,
+      46,
+      80,
+      98,
+      62,
+      18
+    ]
+  },
+  {
+    "method": "control",
+    "generation": 7,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/run/checkpoints/00000008.json",
+    "evidence_sha256": "d32aeda427cba4bc4ac54b4a39f80e30dac60403e6311ec984dc8774c90832b3",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      53,
+      81,
+      101,
+      107,
+      125,
+      46,
+      80,
+      98,
+      62,
+      18
+    ]
+  }
+]

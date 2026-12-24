@@ -1,0 +1,210 @@
+{
+  "human": [
+    {
+      "generation": 15,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 10,
+      "population_size": 10
+    },
+    {
+      "generation": 16,
+      "candidate_id": 493,
+      "total_seconds": 0.6129123583523324,
+      "presolve_seconds": 0.022550166748987976,
+      "dispatch_seconds": 0.5903621916033444,
+      "train_cost": 112489.12885825092,
+      "eligible_candidates": 8,
+      "population_size": 12
+    },
+    {
+      "generation": 17,
+      "candidate_id": 577,
+      "total_seconds": 0.2624948853510432,
+      "presolve_seconds": 0.02262341035238933,
+      "dispatch_seconds": 0.23987147499865386,
+      "train_cost": 112301.11055308473,
+      "eligible_candidates": 8,
+      "population_size": 12
+    },
+    {
+      "generation": 18,
+      "candidate_id": 652,
+      "total_seconds": 0.23418982069997582,
+      "presolve_seconds": 0.08279392495023785,
+      "dispatch_seconds": 0.15139589574973797,
+      "train_cost": 112299.96841652687,
+      "eligible_candidates": 7,
+      "population_size": 12
+    },
+    {
+      "generation": 19,
+      "candidate_id": 679,
+      "total_seconds": 0.18574793119769312,
+      "presolve_seconds": 0.03072034369834,
+      "dispatch_seconds": 0.1550275874993531,
+      "train_cost": 112334.08285640794,
+      "eligible_candidates": 9,
+      "population_size": 12
+    }
+  ],
+  "astra_g015": [
+    {
+      "generation": 15,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 10,
+      "population_size": 10
+    },
+    {
+      "generation": 16,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 11,
+      "population_size": 11
+    },
+    {
+      "generation": 17,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 12,
+      "population_size": 12
+    },
+    {
+      "generation": 18,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 11,
+      "population_size": 12
+    },
+    {
+      "generation": 19,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 11,
+      "population_size": 12
+    }
+  ],
+  "hint_g015": [
+    {
+      "generation": 15,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 10,
+      "population_size": 10
+    },
+    {
+      "generation": 16,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 11,
+      "population_size": 11
+    },
+    {
+      "generation": 17,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 12,
+      "population_size": 12
+    },
+    {
+      "generation": 18,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 12,
+      "population_size": 12
+    },
+    {
+      "generation": 19,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 12,
+      "population_size": 12
+    }
+  ],
+  "evolution_g015": [
+    {
+      "generation": 15,
+      "candidate_id": 319,
+      "total_seconds": 0.6321517584503453,
+      "presolve_seconds": 0.3274904020996473,
+      "dispatch_seconds": 0.304661356350698,
+      "train_cost": 112292.98605003305,
+      "eligible_candidates": 10,
+      "population_size": 10
+    },
+    {
+      "generation": 16,
+      "candidate_id": 476,
+      "total_seconds": 0.6228621403221041,
+      "presolve_seconds": 0.07999271559529006,
+      "dispatch_seconds": 0.542869424726814,
+      "train_cost": 112440.25874941342,
+      "eligible_candidates": 12,
+      "population_size": 12
+    },
+    {
+      "generation": 17,
+      "candidate_id": 476,
+      "total_seconds": 0.6228621403221041,
+      "presolve_seconds": 0.07999271559529006,
+      "dispatch_seconds": 0.542869424726814,
+      "train_cost": 112440.25874941342,
+      "eligible_candidates": 12,
+      "population_size": 12
+    },
+    {
+      "generation": 18,
+      "candidate_id": 476,
+      "total_seconds": 0.6228621403221041,
+      "presolve_seconds": 0.07999271559529006,
+      "dispatch_seconds": 0.542869424726814,
+      "train_cost": 112440.25874941342,
+      "eligible_candidates": 11,
+      "population_size": 12
+    },
+    {
+      "generation": 19,
+      "candidate_id": 476,
+      "total_seconds": 0.6228621403221041,
+      "presolve_seconds": 0.07999271559529006,
+      "dispatch_seconds": 0.542869424726814,
+      "train_cost": 112440.25874941342,
+      "eligible_candidates": 11,
+      "population_size": 12
+    }
+  ]
+}

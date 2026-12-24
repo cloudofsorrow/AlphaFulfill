@@ -1,0 +1,192 @@
+[
+  {
+    "job_key": "5c8a4c7349e13b9a054220bf7874914becbf87492a0d2dc37a059d050772a301",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/5c8a4c7349e13b9a054220bf7874914becbf87492a0d2dc37a059d050772a301.json",
+    "sha256": "7341f60494228a2a19baa0439cc71a8864be2039976cc13e49b32620d844c2ee"
+  },
+  {
+    "job_key": "2cba3bc9061813efef5282ae836b15c3c9ddaee0405bfd63bafa4abc5e926847",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/2cba3bc9061813efef5282ae836b15c3c9ddaee0405bfd63bafa4abc5e926847.json",
+    "sha256": "67443ed04d737adbf738d2f1c92f7957ca3d64a2a922d3c47122c8fcd2856c38"
+  },
+  {
+    "job_key": "071c29b4c99c2afd20720c47fe8f93f552a5d6c6bfdd0fe4176fe9ba8ebfd463",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/071c29b4c99c2afd20720c47fe8f93f552a5d6c6bfdd0fe4176fe9ba8ebfd463.json",
+    "sha256": "f39b7e466925cfa73e15d1bd6d5a5856ddb1ab1e7228dccaf77519edaca78fb8"
+  },
+  {
+    "job_key": "fc3b35df1504d4aff1508dec9cd6ba5c8d4f13f2ada6bb3413a1da6bb97241fe",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/fc3b35df1504d4aff1508dec9cd6ba5c8d4f13f2ada6bb3413a1da6bb97241fe.json",
+    "sha256": "abd81e76d8cd87ec5058be419b3e5bf0fb84d51d00faebb639fc769695174627"
+  },
+  {
+    "job_key": "fde08b299bdaec5608575f3ffd34a335097046c4b1488394f5975e45d4e19b60",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/fde08b299bdaec5608575f3ffd34a335097046c4b1488394f5975e45d4e19b60.json",
+    "sha256": "e3ff7ce94ab4e0f7f23c2f9856d4ab7ffef45106dd073c58a73bd0fd280ce064"
+  },
+  {
+    "job_key": "555a9e4c7f0c9a9e2a86aa33655b091857303160d95051149ea9202c853ac7e3",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/555a9e4c7f0c9a9e2a86aa33655b091857303160d95051149ea9202c853ac7e3.json",
+    "sha256": "2788e7893b42d660ed32201e40d75f77c58938d145de910b73cd7663766029fc"
+  },
+  {
+    "job_key": "69626d7e108f868ebd3889b837de4db388843c537dcfc47633fc75b02e98a5c7",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/69626d7e108f868ebd3889b837de4db388843c537dcfc47633fc75b02e98a5c7.json",
+    "sha256": "411d68c1f711afcb810407c2eba80f0fd8d5f02fb6e080d03a31a619e2f4954a"
+  },
+  {
+    "job_key": "9d9eeaca4c09e36a2ddf40930ef460454581461f1fe62b1e1a318c0e1086ef57",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/9d9eeaca4c09e36a2ddf40930ef460454581461f1fe62b1e1a318c0e1086ef57.json",
+    "sha256": "7cb8ecc6a089e8f4bd619b9ba3d4441f7c55d30fef00a4aa75688b2ba2e2981c"
+  },
+  {
+    "job_key": "6abb3658ec3954c0201b5e9b72fc85d040cc69143e3d2d0e5ddb2c2cbad0b49f",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/6abb3658ec3954c0201b5e9b72fc85d040cc69143e3d2d0e5ddb2c2cbad0b49f.json",
+    "sha256": "5747541855a7ad323236737cb80ffd87666e09b2858c314a44e02c1b523f92b4"
+  },
+  {
+    "job_key": "e8a28ff39b77994dba0ed9dcb9785ac4e37d17ea1793707ac90857eaf18873be",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/e8a28ff39b77994dba0ed9dcb9785ac4e37d17ea1793707ac90857eaf18873be.json",
+    "sha256": "afa316db854940b31c94d8926fde1f7bd370e0e195d739c7110900d32726a726"
+  },
+  {
+    "job_key": "bcf728ca733ecfc02c536b9f9527b479aa8dc212831786b47102fc9fe539c22a",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/bcf728ca733ecfc02c536b9f9527b479aa8dc212831786b47102fc9fe539c22a.json",
+    "sha256": "02c7cb42774962c014901885aa957d0ebdf911b45a4492380f328ce758beaa4a"
+  },
+  {
+    "job_key": "491badb3b418d6d636ce89e75f5fd54bdbc560c170ed288dc913124d64ee67ce",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/491badb3b418d6d636ce89e75f5fd54bdbc560c170ed288dc913124d64ee67ce.json",
+    "sha256": "d03c0ea38e3576a306f1ec0df3f9ea0450a73197364c7b0ec979e567af67b080"
+  },
+  {
+    "job_key": "7165c4c0cffaaf674d6af9456902692cb8bd7a0ae15831331e8044f026555b36",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/7165c4c0cffaaf674d6af9456902692cb8bd7a0ae15831331e8044f026555b36.json",
+    "sha256": "9b214f4afb2de123a8acda21ed9024a1f944438c1213ed8127b6951e4421d66c"
+  },
+  {
+    "job_key": "d51674d1caa8334e5aefa081789ab82831abff82740fe802c5b8da09df3190ef",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/d51674d1caa8334e5aefa081789ab82831abff82740fe802c5b8da09df3190ef.json",
+    "sha256": "51be0c6678286dbb291e30fc0741d0cc597e8bd5177d7d4fc3696d7ea2ce8185"
+  },
+  {
+    "job_key": "81e6ee1f067e9d6b0750238d6c1440867b296c7bd3f3eee9001646fab39c14f4",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/81e6ee1f067e9d6b0750238d6c1440867b296c7bd3f3eee9001646fab39c14f4.json",
+    "sha256": "7f0c62155b9aafff2b21acf1ca72d722410d14eeb835665d7d836c32ba6ea88f"
+  },
+  {
+    "job_key": "2bc96ea4209b9981a3b7a54c0af88ce6f555b7c4e28051427cdcd13b703b6672",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/2bc96ea4209b9981a3b7a54c0af88ce6f555b7c4e28051427cdcd13b703b6672.json",
+    "sha256": "3ca857ad493f9ef97f9167943da9a34254984ea65e5eb55f6526eec2b8eb1030"
+  },
+  {
+    "job_key": "9a2ed151a78fcc1b484c3061bceca8e8bea767c5b871513555e3b86bee3dfb7d",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/analysis/test-cost-g005-g007/cache/9a2ed151a78fcc1b484c3061bceca8e8bea767c5b871513555e3b86bee3dfb7d.json",
+    "sha256": "1b2654f0a886004fe86672cd50cc9a00de19961747f66eda7f2f21ea4df6829d"
+  },
+  {
+    "job_key": "849e145f8614226b0abec297b6140b51126cd045d64bdda84d392730f01f69af",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/849e145f8614226b0abec297b6140b51126cd045d64bdda84d392730f01f69af.json",
+    "sha256": "3f0dfe42286265b9855585647c66041ded1d228b5b9681686cb752e6beaa4de6"
+  },
+  {
+    "job_key": "515991475a69e105669677cbba61cd468e243b3c3c085422f7e260b1cd2dd9f3",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/515991475a69e105669677cbba61cd468e243b3c3c085422f7e260b1cd2dd9f3.json",
+    "sha256": "36ec72285aeeaeb96118a06f4f883411e7977673b6bd80f86b98143095f5609d"
+  },
+  {
+    "job_key": "7e605b28e951244b4bca73cd1c82b1bacf6cfa214da8b6ebb85ba25a48a3c381",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/7e605b28e951244b4bca73cd1c82b1bacf6cfa214da8b6ebb85ba25a48a3c381.json",
+    "sha256": "945e61077ac061d7beb6c577e8f6276dd433821a916ad54f55c98f835c1a27bc"
+  },
+  {
+    "job_key": "55bad8aa925a2b4cb25a2f154113032c3878aa213bb13780fb70a4267ac8e290",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/55bad8aa925a2b4cb25a2f154113032c3878aa213bb13780fb70a4267ac8e290.json",
+    "sha256": "86cf42959220beafbfa0dba550bde62aa5e6176a84df0961adfffd5f452f737c"
+  },
+  {
+    "job_key": "911d8762ef3863aeb0ba88e546c5a0f19b85de93d1f5a9997e32658ca23be276",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/911d8762ef3863aeb0ba88e546c5a0f19b85de93d1f5a9997e32658ca23be276.json",
+    "sha256": "c5aaf7fc0f855462e40eb604e0b94290fd1181d8e71786ab242db4f73e7787c8"
+  },
+  {
+    "job_key": "bfafb7923912816ac3771f9e949dc363d27cc5cef50c65ace81b0844cc3cb8f4",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/bfafb7923912816ac3771f9e949dc363d27cc5cef50c65ace81b0844cc3cb8f4.json",
+    "sha256": "4d213b23fa9edc27f6443cfeff7160dd03328272e04e662900accda9997a53c5"
+  },
+  {
+    "job_key": "6bf4c788447b8f4021bf525fe8432a8f29be66c82507d02e2c27e94e8761bd07",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/6bf4c788447b8f4021bf525fe8432a8f29be66c82507d02e2c27e94e8761bd07.json",
+    "sha256": "610591a9e6b437a328e84c6545fba7e05d0d5d4a3c0f583a58d1356948f7f925"
+  },
+  {
+    "job_key": "2a2a0b957966d3ffdc72948f588ef3dfb0f1cda637a0b004d24872b642061e2e",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/2a2a0b957966d3ffdc72948f588ef3dfb0f1cda637a0b004d24872b642061e2e.json",
+    "sha256": "982d73d56e2f6cdf47d280a763632b1e719ffed5757e4b519ed80627c5524148"
+  },
+  {
+    "job_key": "0969a3c7127442e17d0614b2f161ac6b581b89e694cc81a86c69512c294c6ed7",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/0969a3c7127442e17d0614b2f161ac6b581b89e694cc81a86c69512c294c6ed7.json",
+    "sha256": "9d1f0bf2b8f0bdd9f14615b149c749e1e37aa35d5c58ad98cb8dc4c534599333"
+  },
+  {
+    "job_key": "f575c0ab1d3746af6bd3eb007a33f526b8d54d0811a39131c523b0cf8b873e31",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/f575c0ab1d3746af6bd3eb007a33f526b8d54d0811a39131c523b0cf8b873e31.json",
+    "sha256": "74ec2c83f112364a3f7f2141d6a8782f9d50125fc6d780910a5409bf981c8af3"
+  },
+  {
+    "job_key": "7f97aeb4a1e3b5236b869eec6954b3165c3b8319d10784705efeee71a055e202",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/7f97aeb4a1e3b5236b869eec6954b3165c3b8319d10784705efeee71a055e202.json",
+    "sha256": "34af32b8c047e6a39823ae30a640211f1abe787785748ad5d9bcfc745c4c1a39"
+  },
+  {
+    "job_key": "16f89776dcdf20668ae97b836c340a3b748106f77ef17e13e9e28fb32eb0ac23",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/16f89776dcdf20668ae97b836c340a3b748106f77ef17e13e9e28fb32eb0ac23.json",
+    "sha256": "fc3bf4f3758f71da9356654f85215e0477b8762b1abe028bc19093f157d44c61"
+  },
+  {
+    "job_key": "f69f56eb8e24497eec8eb5954c8d76363c2d9796118cf504ba4e36b65e05a372",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/f69f56eb8e24497eec8eb5954c8d76363c2d9796118cf504ba4e36b65e05a372.json",
+    "sha256": "f09061a88695afac40034d70cde251f8b8f092d738f70fcbe5141fe5e768a0b2"
+  },
+  {
+    "job_key": "1e900f2e23ba0791f6cc154347d8c59c03f3ef8cf316818aa23e825f47fc1422",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/1e900f2e23ba0791f6cc154347d8c59c03f3ef8cf316818aa23e825f47fc1422.json",
+    "sha256": "3f8d527904960054966f69ce282b08548417b59e6351866fb4c8ad8d6e28adf3"
+  },
+  {
+    "job_key": "3bec25448954f6ddd2614a811885389179cfa846e28cbf20024a3214aa9d5fc0",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/3bec25448954f6ddd2614a811885389179cfa846e28cbf20024a3214aa9d5fc0.json",
+    "sha256": "b35d71edfaadcdda202d2a4de22c78e8f167e6fa7d72ca7e66a8fa7da63e9883"
+  },
+  {
+    "job_key": "26e3d82c0f2a1ba7c273bfdfe5e8960f72123a250c67a1e8444b4c7ad800fd95",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g011-g015/cache/26e3d82c0f2a1ba7c273bfdfe5e8960f72123a250c67a1e8444b4c7ad800fd95.json",
+    "sha256": "ef24c92f88fdb04875cd291229ead0f27db17150c67ac951b4186100afd949f2"
+  },
+  {
+    "job_key": "daf05de4b19aaf7daa86560e538806d238b3570d724cf730e6eebe3dfc510608",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g015-g018/cache/daf05de4b19aaf7daa86560e538806d238b3570d724cf730e6eebe3dfc510608.json",
+    "sha256": "2ca1d30032984a7d4d8724bfb59762f3e28a0608f7900bc0303cd05a846d95e3"
+  },
+  {
+    "job_key": "ee70cf50498f13e2e2d45ba6b4768fb9f77df403f69dc658ba35703793cf86c7",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g015-g018/cache/ee70cf50498f13e2e2d45ba6b4768fb9f77df403f69dc658ba35703793cf86c7.json",
+    "sha256": "cf7993307b1a24a027de932c83c12fb6ba03166d34e86fe1a480b33a47f1e608"
+  },
+  {
+    "job_key": "b305e6a57f5273f08b45d3414adcf2722361e70cdb22492b5229f8e2c085d31c",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g015-g018/cache/b305e6a57f5273f08b45d3414adcf2722361e70cdb22492b5229f8e2c085d31c.json",
+    "sha256": "1b13f67c49cc30cbdee3b8dfe2e20b163eea655ad5fa92ee4d409066be5a394b"
+  },
+  {
+    "job_key": "9dc67720fef85d71d2c98732c4437de80c3610bdcb74f842d5840aadb3543ae7",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/test-cost-g015-g018/cache/9dc67720fef85d71d2c98732c4437de80c3610bdcb74f842d5840aadb3543ae7.json",
+    "sha256": "74e0f1b09d1f23aa6045d93a2f85332c03fbd77f9e70838df93d576d597f3076"
+  },
+  {
+    "job_key": "aba4d2176715033dc3af853f345392ffa5d5096cccb67505c48a01095da85bce",
+    "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/cache/aba4d2176715033dc3af853f345392ffa5d5096cccb67505c48a01095da85bce.json",
+    "sha256": "e2464bbb8ebd811c4aa4e8b1ba7a018f5b63b15790b7982a403ddf216616586c"
+  }
+]

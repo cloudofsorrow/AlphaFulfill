@@ -23,6 +23,18 @@ def cost_curve(rows, method):
     return [int(r['generation']) for r in group], [float(r['best_mean_cost']) for r in group]
 
 
+def compatible_curve(path, protocol, method, generations):
+    overlay_protocol = json.loads((path.parent / 'protocol.json').read_text())
+    if overlay_protocol['fingerprint'] != protocol['fingerprint']:
+        raise ValueError(f'{method} and historical curves must use the same test protocol')
+    with path.open() as source:
+        overlay = [row for row in csv.DictReader(source) if row['status'] == 'ok']
+    xs, ys = cost_curve(overlay, method)
+    if xs != list(generations):
+        raise ValueError(f'{method} must contain a complete curve for g{generations[0]:03d}–g{generations[-1]:03d}')
+    return dict(zip(xs, ys, strict=True))
+
+
 def runtime_curve(spec):
     from compare_test_populations import load_populations
 
@@ -83,6 +95,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--analysis', type=Path, default=ANALYSIS)
+    parser.add_argument('--astra-mainline', type=Path, help='Add a compatible Astra trajectory CSV to the main axis')
+    parser.add_argument('--codex-mainline', type=Path, help='Add a compatible Codex trajectory CSV to the main axis')
     args = parser.parse_args()
     analysis = args.analysis.resolve()
     output = args.output.resolve()
@@ -97,10 +111,21 @@ def main():
 
     with (analysis / 'generation_best_cost.csv').open() as source:
         rows = list(csv.DictReader(source))
+    astra = codex = None
+    if args.astra_mainline or args.codex_mainline:
+        protocol = json.loads((analysis / 'protocol.json').read_text())
+        if args.astra_mainline:
+            astra = compatible_curve(args.astra_mainline, protocol, 'guided', range(19))
+        if args.codex_mainline:
+            codex = compatible_curve(args.codex_mainline, protocol, 'codex_autonomous', range(1, 8))
     specs = json.loads((analysis / 'branches.json').read_text())
     reference = statistics.mean(json.loads((analysis / 'dlp.json').read_text())['costs'])
-    runtime = {spec['method']: runtime_curve(spec) for spec in specs
-               if spec['kind'] == 'human' or spec['fork_generation'] == 15}
+    runtime_path = analysis / 'runtime_curves.json'
+    if runtime_path.is_file():
+        runtime = json.loads(runtime_path.read_text())
+    else:
+        runtime = {spec['method']: runtime_curve(spec) for spec in specs
+                   if spec['kind'] == 'human' or spec['fork_generation'] == 15}
     plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 9.5,
                          'axes.spines.top': False, 'axes.spines.right': False,
                          'axes.unicode_minus': False, 'svg.fonttype': 'none'})
@@ -110,6 +135,10 @@ def main():
     ax = fig.add_subplot(grid[0, :])
     transform = lambda value: value - reference
     values = [float(r['best_mean_cost']) for r in rows if r['status'] == 'ok']
+    if astra:
+        values.extend(astra.values())
+    if codex:
+        values.extend(codex.values())
     for spec in specs:
         x, costs = cost_curve(rows, spec['method'])
         kind, fork = spec['kind'], spec['fork_generation']
@@ -119,6 +148,14 @@ def main():
                 markersize=4.0 if kind == 'human' else 4.2,
                 markerfacecolor='white' if kind == 'astra' else COLORS[kind], label=label,
                 alpha=.94, zorder=4 if kind == 'human' else 3)
+    if astra:
+        ax.plot(list(astra), [transform(v) for v in astra.values()], color='#7b3599',
+                linewidth=2.4, marker='o', markersize=4.2, zorder=5,
+                label='Astra generator + DeepSeek expert')
+    if codex:
+        ax.plot(list(codex), [transform(v) for v in codex.values()], color='#b73849',
+                linewidth=2.4, marker='v', markersize=4.8, zorder=5,
+                label='Codex self-evolution', gid='codex-self-evolution')
     ax.set_yscale('log')
     displayed = [transform(value) for value in values]
     lo, hi = math.log(min(displayed)), math.log(max(displayed))
@@ -139,6 +176,9 @@ def main():
         ax.axvline(generation, color='#8e99a5', linestyle='--', linewidth=1, zorder=0)
         ax.scatter([generation], [transform(human[generation])], s=85, facecolor='white',
                    edgecolor=COLORS['human'], linewidth=1.5, zorder=6)
+        if astra:
+            ax.scatter([generation], [transform(astra[generation])], s=60, facecolor='white',
+                       edgecolor='#7b3599', linewidth=1.5, zorder=6)
     ax.legend(loc='upper right', ncol=2, frameon=True, facecolor='white',
               edgecolor='#e1e5ea', fontsize=8.2, columnspacing=1.3, handlelength=2.8)
     draw_cost_axis(fig.add_subplot(grid[1, 0]), rows, specs, 5)
@@ -161,7 +201,11 @@ def main():
     runtime_ax.set_xlabel('Generation')
     runtime_ax.set_ylabel('Minimum recorded P + D time (s)')
     runtime_ax.grid(True, color='#e1e5ea', alpha=.7, linewidth=.6)
-    fig.suptitle('Human and AI Experts from Shared Populations', x=.065, y=.965,
+    title = ('DeepSeek and Astra Evolution with Expert Guidance'
+             if astra else 'Human and AI Experts from Shared Populations')
+    if codex:
+        title = 'Expert-Guided Evolution and Codex Self-Evolution'
+    fig.suptitle(title, x=.065, y=.965,
                  ha='left', fontsize=16, fontweight='bold')
     output.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(output, format='svg', bbox_inches='tight', pad_inches=.08, facecolor='white')

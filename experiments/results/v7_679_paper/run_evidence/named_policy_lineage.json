@@ -1,0 +1,312 @@
+[
+  {
+    "run": "deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify",
+    "candidate": "00435",
+    "generation": 15,
+    "origin": "human_tag_presolve_mutation",
+    "parents": [
+      312
+    ],
+    "result": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00435/result.json",
+    "training_cost": 112288.82659077423,
+    "training_error": null,
+    "policy": {
+      "presolve": {
+        "path": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00435/presolve.py",
+        "sha256": "d07b2617f2cc40b7f8b9b69cdb9eb9db168a33527df2f614d736e3261af04727",
+        "reported_call_ids": [],
+        "exact_extraction_matches": [
+          {
+            "call_id": 548,
+            "extracted_path": "extracted/0548_presolve_mutate_00.py",
+            "extracted_archive": "records-01.tar.gz",
+            "call_metadata_path": "llm_raw/0548_presolve_mutate/meta.json",
+            "call_metadata_archive": "model_calls-01.tar.gz"
+          }
+        ]
+      },
+      "dispatch": {
+        "path": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00435/dispatch.py",
+        "sha256": "378aaa8ac75d82775285ed761b01c81a04438315f14b6a822ae604854c702d0c",
+        "reported_call_ids": [],
+        "exact_extraction_matches": [
+          {
+            "call_id": 587,
+            "extracted_path": "extracted/0587_dispatch_adapt_1_00.py",
+            "extracted_archive": "records-01.tar.gz",
+            "call_metadata_path": "llm_raw/0587_dispatch_adapt_1/meta.json",
+            "call_metadata_archive": "model_calls-01.tar.gz"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "run": "deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify",
+    "candidate": "00531",
+    "generation": 16,
+    "origin": "human_tag_dispatch_mutation",
+    "parents": [
+      405
+    ],
+    "result": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00531/result.json",
+    "training_cost": 112297.95413084298,
+    "training_error": null,
+    "policy": {
+      "presolve": {
+        "path": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00531/presolve.py",
+        "sha256": "ba9e9c95355a7e83487c67eea0db2f24ddc5012c0b0d9f50a2105605457a5f55",
+        "reported_call_ids": [],
+        "exact_extraction_matches": [
+          {
+            "call_id": 436,
+            "extracted_path": "extracted/0436_presolve_mutate_00.py",
+            "extracted_archive": "records-01.tar.gz",
+            "call_metadata_path": "llm_raw/0436_presolve_mutate/meta.json",
+            "call_metadata_archive": "model_calls-01.tar.gz"
+          }
+        ]
+      },
+      "dispatch": {
+        "path": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00531/dispatch.py",
+        "sha256": "f8418bc0c5627a8f3dcb2f6b10a19aee725ec9d160f81716e83a04bf27dbaafe",
+        "reported_call_ids": [],
+        "exact_extraction_matches": [
+          {
+            "call_id": 638,
+            "extracted_path": "extracted/0638_dispatch_mutate_00.py",
+            "extracted_archive": "records-01.tar.gz",
+            "call_metadata_path": "llm_raw/0638_dispatch_mutate/meta.json",
+            "call_metadata_archive": "model_calls-01.tar.gz"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "run": "deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify",
+    "candidate": "00679",
+    "generation": 19,
+    "origin": "human_tag_presolve_mutation",
+    "parents": [
+      652
+    ],
+    "result": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00679/result.json",
+    "training_cost": 112334.08285640794,
+    "training_error": null,
+    "policy": {
+      "presolve": {
+        "path": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00679/presolve.py",
+        "sha256": "3a41db53e45673a64ed6f940e4a7744eda9940012441939d8e0d64fb68528a75",
+        "reported_call_ids": [],
+        "exact_extraction_matches": [
+          {
+            "call_id": 865,
+            "extracted_path": "extracted/0865_presolve_mutate_00.py",
+            "extracted_archive": "records-01.tar.gz",
+            "call_metadata_path": "llm_raw/0865_presolve_mutate/meta.json",
+            "call_metadata_archive": "model_calls-02.tar.gz"
+          }
+        ]
+      },
+      "dispatch": {
+        "path": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify/individuals/00679/dispatch.py",
+        "sha256": "b9383775b1181813819896ead5eecca666c27dec8a7f314933ff4a6bb5461922",
+        "reported_call_ids": [],
+        "exact_extraction_matches": [
+          {
+            "call_id": 900,
+            "extracted_path": "extracted/0900_dispatch_adapt_4_00.py",
+            "extracted_archive": "records-01.tar.gz",
+            "call_metadata_path": "llm_raw/0900_dispatch_adapt_4/meta.json",
+            "call_metadata_archive": "model_calls-02.tar.gz"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "run": "astra-deepseek-001",
+    "candidate": "00053",
+    "generation": 2,
+    "origin": "presolve_mutation",
+    "parents": [
+      26
+    ],
+    "result": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00053/result.json",
+    "training_cost": 112353.78537525827,
+    "training_error": null,
+    "policy": {
+      "presolve": {
+        "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00053/presolve.py",
+        "sha256": "f682c14d902069b1c1cb253241643cdb3be1a4f53ee3ce1f68a76b28ecd9845a",
+        "reported_call_ids": [
+          58
+        ],
+        "exact_extraction_matches": [
+          {
+            "call_id": 58,
+            "extracted_path": "extracted/0058_presolve_mutate_00.py",
+            "extracted_archive": "records-03.tar.gz",
+            "call_metadata_path": "llm_raw/0058_presolve_mutate/meta.json",
+            "call_metadata_archive": "model_calls-01.tar.gz"
+          }
+        ]
+      },
+      "dispatch": {
+        "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00053/dispatch.py",
+        "sha256": "69d1904e23e1a97601aba6de0da694ff92a945eaa73070b48042bc97cf7825a5",
+        "reported_call_ids": [
+          70
+        ],
+        "exact_extraction_matches": [
+          {
+            "call_id": 70,
+            "extracted_path": "extracted/0070_dispatch_adapt_4_00.py",
+            "extracted_archive": "records-03.tar.gz",
+            "call_metadata_path": "llm_raw/0070_dispatch_adapt_4/meta.json",
+            "call_metadata_archive": "model_calls-01.tar.gz"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "run": "astra-deepseek-001",
+    "candidate": "00513",
+    "generation": 16,
+    "origin": "expert_extra_presolve",
+    "parents": [
+      277
+    ],
+    "result": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00513/result.json",
+    "training_cost": 112262.11851032676,
+    "training_error": null,
+    "policy": {
+      "presolve": {
+        "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00513/presolve.py",
+        "sha256": "7636aff4db69b619d02e7406a611b3403ae5c4955cf6cbee315a0dc3342b0cdc",
+        "reported_call_ids": [
+          609
+        ],
+        "exact_extraction_matches": [
+          {
+            "call_id": 609,
+            "extracted_path": "extracted/0609_presolve_mutate_00.py",
+            "extracted_archive": "records-03.tar.gz",
+            "call_metadata_path": "llm_raw/0609_presolve_mutate/meta.json",
+            "call_metadata_archive": "model_calls-02.tar.gz"
+          }
+        ]
+      },
+      "dispatch": {
+        "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00513/dispatch.py",
+        "sha256": "4d39ac79544cb1c423d68316f1df6a8b8c220bf1821f21ec202e9aea08dcc8fc",
+        "reported_call_ids": [
+          650
+        ],
+        "exact_extraction_matches": [
+          {
+            "call_id": 650,
+            "extracted_path": "extracted/0650_dispatch_adapt_1_00.py",
+            "extracted_archive": "records-03.tar.gz",
+            "call_metadata_path": "llm_raw/0650_dispatch_adapt_1/meta.json",
+            "call_metadata_archive": "model_calls-02.tar.gz"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "run": "astra-deepseek-001",
+    "candidate": "00531",
+    "generation": 17,
+    "origin": "expert_extra_presolve",
+    "parents": [
+      244
+    ],
+    "result": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00531/result.json",
+    "training_cost": null,
+    "training_error": "static.src.evolve_v7.evaluator.evaluate_pair exceeded 300.0s",
+    "policy": {
+      "presolve": {
+        "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00531/presolve.py",
+        "sha256": "fba6207100a47ccbaa50c552d67dd6fa68a0e82b3f05a7bc54879066235e5216",
+        "reported_call_ids": [
+          655
+        ],
+        "exact_extraction_matches": [
+          {
+            "call_id": 655,
+            "extracted_path": "extracted/0655_presolve_mutate_00.py",
+            "extracted_archive": "records-03.tar.gz",
+            "call_metadata_path": "llm_raw/0655_presolve_mutate/meta.json",
+            "call_metadata_archive": "model_calls-02.tar.gz"
+          }
+        ]
+      },
+      "dispatch": {
+        "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00531/dispatch.py",
+        "sha256": "b8919a82fedd8348ca96ffbf518c6384d804b21472c809f8d7be1bea8b654b33",
+        "reported_call_ids": [
+          676
+        ],
+        "exact_extraction_matches": [
+          {
+            "call_id": 676,
+            "extracted_path": "extracted/0676_dispatch_adapt_3_00.py",
+            "extracted_archive": "records-03.tar.gz",
+            "call_metadata_path": "llm_raw/0676_dispatch_adapt_3/meta.json",
+            "call_metadata_archive": "model_calls-02.tar.gz"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "run": "astra-deepseek-001",
+    "candidate": "00746",
+    "generation": 19,
+    "origin": "presolve_mutation",
+    "parents": [
+      244
+    ],
+    "result": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00746/result.json",
+    "training_cost": 112263.96299562222,
+    "training_error": null,
+    "policy": {
+      "presolve": {
+        "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00746/presolve.py",
+        "sha256": "3c54e0ec12b9f0d4982091d193b09b11f3eabea561de1077796c9198d0b65369",
+        "reported_call_ids": [
+          946
+        ],
+        "exact_extraction_matches": [
+          {
+            "call_id": 946,
+            "extracted_path": "extracted/0946_presolve_mutate_00.py",
+            "extracted_archive": "records-04.tar.gz",
+            "call_metadata_path": "llm_raw/0946_presolve_mutate/meta.json",
+            "call_metadata_archive": "model_calls-03.tar.gz"
+          }
+        ]
+      },
+      "dispatch": {
+        "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/individuals/00746/dispatch.py",
+        "sha256": "57351bba43121865d24657b9ee3ee83bdfa1ba8587113298fbc1d68430bac65b",
+        "reported_call_ids": [
+          973
+        ],
+        "exact_extraction_matches": [
+          {
+            "call_id": 973,
+            "extracted_path": "extracted/0973_dispatch_adapt_1_00.py",
+            "extracted_archive": "records-04.tar.gz",
+            "call_metadata_path": "llm_raw/0973_dispatch_adapt_1/meta.json",
+            "call_metadata_archive": "model_calls-03.tar.gz"
+          }
+        ]
+      }
+    }
+  }
+]

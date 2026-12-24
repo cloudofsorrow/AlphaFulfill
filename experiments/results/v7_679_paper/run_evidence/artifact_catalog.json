@@ -1,0 +1,734 @@
+{
+  "artifacts": [
+    {
+      "name": "Population regret — basic",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/basic/population_regret_four_runs.svg",
+          "sha256": "28baaf1d41a538039faf20b1e0b3b02638dda6ad763f709aeb5ff3bf751bbc58"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/basic/population_regret_reciprocal_experts.svg",
+          "sha256": "50025aea17a9e6830f189611951c461f6a3eec6f9d4567be7a678216b0874a97"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/basic/protocol.json",
+          "sha256": "f28c99912aaee01fabdca2af601727e3883cdf68e87a8f597fff64cddafd8d87"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/basic/generation_best_regret.csv",
+          "sha256": "7b2b7d597464864877e65362bac2588600667732d16aed4421e0d667d3c1a738"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/basic/candidate_regret_audit.csv",
+          "sha256": "7f00edda1f58e12b863ecf4be39a8f51383dbd58ba7e42d3efc3bebfd4ce0445"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/basic/seed_results.csv",
+          "sha256": "0a0a1d4d7a9c5c67862e8bcac5c5d1db7cd16b937c8a356d03ab0cf416aa3481"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/basic/dlp_bounds.json",
+          "sha256": "16d5cfd0f4dc8ae8b616d27bf16ef257dc35aff35ef8eae9f525f04fd0311c5d"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/plot_population_main_table.py",
+          "sha256": "18a2ac0679cfecbe8a402ace4832676c0af6805b93bb5b20ebda0f41a8d70db9"
+        }
+      ]
+    },
+    {
+      "name": "Population regret — high",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/high/population_regret_four_runs.svg",
+          "sha256": "dd26bfeb159ccf6f5d53055ae3f83f7c18023c9e6f080192382ad0ce2486c001"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/high/population_regret_reciprocal_experts.svg",
+          "sha256": "900616793ef1607d19fb21e499c50ae36eb55809f8cf455f70090143cc1c3a84"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/high/protocol.json",
+          "sha256": "4c564330cd3996cc9260c27fdaf0521e81843750ee29438e55a068090502db36"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/high/generation_best_regret.csv",
+          "sha256": "6850e0a121b17a1cbcce0ee73caa234dd007e519d3b93f964a920c1b473431e6"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/high/candidate_regret_audit.csv",
+          "sha256": "a36dd55b9947ffebe32a6ac475e83699ff07494cbafd4c718b8852ef90f3cdd6"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/high/seed_results.csv",
+          "sha256": "b3103a7113f574a8255fea581cff23de23199603e034e65ef2b733a89d2f46ea"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/high/dlp_bounds.json",
+          "sha256": "c40597bc52325efa5bfcca914de94926f90e6eb6a1fe1a6c43964969bad2518f"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/plot_population_main_table.py",
+          "sha256": "18a2ac0679cfecbe8a402ace4832676c0af6805b93bb5b20ebda0f41a8d70db9"
+        }
+      ]
+    },
+    {
+      "name": "Population regret — max",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/max/population_regret_four_runs.svg",
+          "sha256": "9e5bd7e1b82e88cbbe3fd9e387167b6cfde986ca991a36adcb0896d6a21f3ee1"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/max/population_regret_reciprocal_experts.svg",
+          "sha256": "d8df03e49277855940a36091e692628f1804fbfe0358c4e037c4d4b21af4b8ab"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/max/protocol.json",
+          "sha256": "3b665db4647ff6364a17c6749726465f8b36c3e846ab1f1f64cf261f1e696891"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/max/generation_best_regret.csv",
+          "sha256": "31088040322bd8963877b14a2f8df3c7265574152dee075605bb2ca04a7ce2c2"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/max/candidate_regret_audit.csv",
+          "sha256": "3bffd1e0f837ca39cde8ff9ba57d19d059c7310f9661054cf9c2f60b519bef9b"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/max/seed_results.csv",
+          "sha256": "6ce1d94ac852d7549afc404f52b76d7f941656c9bae72717ae64628de210919f"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-expanded/max/dlp_bounds.json",
+          "sha256": "bfdf5c0bf82ed826a2166c3a09a43d14655aa92838128302314204d9f666fd8f"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/plot_population_main_table.py",
+          "sha256": "18a2ac0679cfecbe8a402ace4832676c0af6805b93bb5b20ebda0f41a8d70db9"
+        }
+      ]
+    },
+    {
+      "name": "Population regret — historical-basic",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-main-table/population_regret_four_runs.svg",
+          "sha256": "8701f83991d960a33f25a5a764614025af08afa648cbc341844cf52fab153123"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-main-table/population_regret_reciprocal_experts.svg",
+          "sha256": "bfb12b455cff943fec6b54b6202de9ec945e88ef31485238f1af7ff9a11d791c"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-main-table/protocol.json",
+          "sha256": "5870816c0acb41ee9ca3fd21fc6a27a459cbf29e5c193524442285d0556f88cf"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-main-table/generation_best_regret.csv",
+          "sha256": "57fc275be87f0466361793f2d400f49f174b1717d79b9d530a80b8c93e7b3980"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-main-table/candidate_regret_audit.csv",
+          "sha256": "2b63045f46a0b58300a739b96a1dc1cbbe944892ff0a76d32645502e867841d1"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-main-table/seed_results.csv",
+          "sha256": "22863d8de5f5b3bd5a6595ac44fce71bdc61fe1327e11c8a3fbd51065e214965"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/plot_population_main_table.py",
+          "sha256": "18a2ac0679cfecbe8a402ace4832676c0af6805b93bb5b20ebda0f41a8d70db9"
+        }
+      ]
+    },
+    {
+      "name": "Population regret — original-codex",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-original-codex/population_regret_four_runs.svg",
+          "sha256": "8e67c99b07c0513e422349ac95c1c274b11f8dae61e2945991f0a2e45e5cf281"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-original-codex/protocol.json",
+          "sha256": "2af9e01d0cf97e6644f441f8f891a3270d5f7596092072ab6ca482d641e62475"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-original-codex/generation_best_regret.csv",
+          "sha256": "8b3a5a20de4d1e3f6873c2f3aa977d4ad8e8b1e1faa353b09d50fdc981b63b4c"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-original-codex/candidate_regret_audit.csv",
+          "sha256": "beeadce2e15cd7da4247783b2004aa280c88fdde2bebf860072cbb13ec4bf1f8"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-original-codex/seed_results.csv",
+          "sha256": "6d4e2f56bd991ae1cfb1f4a1d22c2d8b40eb2db49ce7cb4f4faa011873c19e57"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/plot_population_main_table.py",
+          "sha256": "18a2ac0679cfecbe8a402ace4832676c0af6805b93bb5b20ebda0f41a8d70db9"
+        }
+      ]
+    },
+    {
+      "name": "Human and Astra shared fork",
+      "outputs": [
+        {
+          "path": "HUMAN_AI_SHARED_FORK_EXPERIMENT.svg",
+          "sha256": "323439958c9bdbf04d92786774bc5af16debeb743526bd952292805f5506a8aa"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/protocol.json",
+          "sha256": "2f03138c5a7d84e83d610dc2ab74bf716040d417d8015ec240c134dec2fb6e35"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/branches.json",
+          "sha256": "d11d8901a0710e6deb37c745f649e3c9480b5afc47fe936339bd2db887dba99b"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/dlp.json",
+          "sha256": "73bef0d45a0dd81b3fa39ec30198bb15ce2dc4c730f3f8928710da7b019b8758"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/generation_best_cost.csv",
+          "sha256": "829ea547fcdd6743ee9df635b1c6951598ab041b625739091160e4ecf95bb867"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/runtime_curves.json",
+          "sha256": "d871de3a69b1f29d239d8de3e0f3fe947b8c75cbded97fadc9b47928bc92cd8f"
+        },
+        {
+          "path": "HUMAN_AI_SHARED_FORK_EXPERIMENT.md",
+          "sha256": "130ad1432017a9a71c53c2cdce79c67b6e199114d39b468355f18e52163e9378"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/plot_human_ai_shared_fork.py",
+          "sha256": "15c7c44cef77e9193441d85a572354f0934093ca4d3da11cc72e5d49f7b76edb"
+        }
+      ]
+    },
+    {
+      "name": "Human and Astra legacy branch tree",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/cost_branch_tree.pdf",
+          "sha256": "1959d117494f4a04b2403d1745b3dec22f13cc6584428073f5615b999fbd91df"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/cost_branch_tree.png",
+          "sha256": "1867f6be7db8b7ac362b755a817fb59d130d90b854efa06b37a704e914db8b19"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/cost_branch_tree.svg",
+          "sha256": "bd2707808578031fbe42bd2e85527aeb6c1a947779d4a632f9d0a933318e9341"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/cost_branch_tree_linear.pdf",
+          "sha256": "61ad2f51be0a66ba37081090820aa5c889435103250229d339df6d77de9cdeda"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/cost_branch_tree_linear.png",
+          "sha256": "d45bc3992eeeef512b8ad62ed2e264fc424defc2b1b5b5284c4b03bb82dd3c7f"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/cost_branch_tree_linear.svg",
+          "sha256": "bf3c80dec16a8fca51d3cc0a4cf5e2c378586d422aa9b3b13b19708836021b03"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/protocol.json",
+          "sha256": "2f03138c5a7d84e83d610dc2ab74bf716040d417d8015ec240c134dec2fb6e35"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/branches.json",
+          "sha256": "d11d8901a0710e6deb37c745f649e3c9480b5afc47fe936339bd2db887dba99b"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/dlp.json",
+          "sha256": "73bef0d45a0dd81b3fa39ec30198bb15ce2dc4c730f3f8928710da7b019b8758"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/generation_best_cost.csv",
+          "sha256": "829ea547fcdd6743ee9df635b1c6951598ab041b625739091160e4ecf95bb867"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/runtime_curves.json",
+          "sha256": "d871de3a69b1f29d239d8de3e0f3fe947b8c75cbded97fadc9b47928bc92cd8f"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/plot_human_branch_tree.py",
+          "sha256": "30cb0624f0145877e1e4662bb39f21aadaf639345fb550b2bb503b188f5561d8"
+        }
+      ]
+    },
+    {
+      "name": "ASTRA_DEEPSEEK_HUMAN_EXPERT_OVERLAY.svg",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/ASTRA_DEEPSEEK_HUMAN_EXPERT_OVERLAY.svg",
+          "sha256": "615d01fe90b47b5ee600064cefb982bb9387fd8db1e835dda4b4ffd8de6338a4"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/protocol.json",
+          "sha256": "2f03138c5a7d84e83d610dc2ab74bf716040d417d8015ec240c134dec2fb6e35"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/branches.json",
+          "sha256": "d11d8901a0710e6deb37c745f649e3c9480b5afc47fe936339bd2db887dba99b"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/dlp.json",
+          "sha256": "73bef0d45a0dd81b3fa39ec30198bb15ce2dc4c730f3f8928710da7b019b8758"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/generation_best_cost.csv",
+          "sha256": "829ea547fcdd6743ee9df635b1c6951598ab041b625739091160e4ecf95bb867"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/runtime_curves.json",
+          "sha256": "d871de3a69b1f29d239d8de3e0f3fe947b8c75cbded97fadc9b47928bc92cd8f"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/protocol.json",
+          "sha256": "4c4037a036089e4251d6ec435652972fd2a823641427d707db5db816f0e56aba"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/generation_best_cost.csv",
+          "sha256": "901955a1e7ab76e3c891b4251b7214cd107b6d7b3f562c811690be1b8a592135"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/plot_human_ai_shared_fork.py",
+          "sha256": "15c7c44cef77e9193441d85a572354f0934093ca4d3da11cc72e5d49f7b76edb"
+        }
+      ]
+    },
+    {
+      "name": "ASTRA_DEEPSEEK_HUMAN_CODEX_OVERLAY.svg",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/ASTRA_DEEPSEEK_HUMAN_CODEX_OVERLAY.svg",
+          "sha256": "602359152d89a892ed8536ee062ea23af7bd1a5ba4f269bcf02917ffc5298706"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/protocol.json",
+          "sha256": "2f03138c5a7d84e83d610dc2ab74bf716040d417d8015ec240c134dec2fb6e35"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/branches.json",
+          "sha256": "d11d8901a0710e6deb37c745f649e3c9480b5afc47fe936339bd2db887dba99b"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/dlp.json",
+          "sha256": "73bef0d45a0dd81b3fa39ec30198bb15ce2dc4c730f3f8928710da7b019b8758"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/generation_best_cost.csv",
+          "sha256": "829ea547fcdd6743ee9df635b1c6951598ab041b625739091160e4ecf95bb867"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/analysis/human_branch_tree_with_evolution/runtime_curves.json",
+          "sha256": "d871de3a69b1f29d239d8de3e0f3fe947b8c75cbded97fadc9b47928bc92cd8f"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/protocol.json",
+          "sha256": "4c4037a036089e4251d6ec435652972fd2a823641427d707db5db816f0e56aba"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/generation_best_cost.csv",
+          "sha256": "901955a1e7ab76e3c891b4251b7214cd107b6d7b3f562c811690be1b8a592135"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/codex-autonomous-evolve/protocol.json",
+          "sha256": "d2c6171a313fbfb7ed3c15ef77bc6aa6068184f597956d8090f73344d93811d4"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/codex-autonomous-evolve/generation_best_cost.csv",
+          "sha256": "88d939e031ca07a30e3772acdb6e877d4baf7ca685b355ef6c6791f6d40852d8"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/plot_human_ai_shared_fork.py",
+          "sha256": "15c7c44cef77e9193441d85a572354f0934093ca4d3da11cc72e5d49f7b76edb"
+        }
+      ]
+    },
+    {
+      "name": "Astra g005 ablation",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/ASTRA_DEEPSEEK_ABLATION_G018.svg",
+          "sha256": "260f6a95d2c0205080313dcca6c09f0ca0c5dbb3ff169c4c123f92ac63ab2563"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/generation_best_cost.csv",
+          "sha256": "901955a1e7ab76e3c891b4251b7214cd107b6d7b3f562c811690be1b8a592135"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/protocol.json",
+          "sha256": "4c4037a036089e4251d6ec435652972fd2a823641427d707db5db816f0e56aba"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/dlp.json",
+          "sha256": "0c9057ef8fbc5da6b95db8a080fc2208e82de26c7e2f3fd66154f2696fc06cb2"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/population_membership.json",
+          "sha256": "4179d3bb65fe07602c489655205e34580dcb54e5e5c16bd4af34590e78d695ca"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/figure-g000-g018/tests.csv",
+          "sha256": "799d787538dd94ea44deb7d74401d7883d0bce67ca6eef102e44456ccb84c886"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/plot_expert_ablation.py",
+          "sha256": "1ab2d2e3f6c3812e017bbf90f7bfd2608f125c3c6f9e732a153b7f42369289bf"
+        }
+      ]
+    },
+    {
+      "name": "One-factor sensitivity",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/cost_and_runtime.svg",
+          "sha256": "300c142ab21bc808cdd48fd76d40fb8938ec036f276cf48785a576355031a7fb"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/scenario_summary.csv",
+          "sha256": "411941e996dcd5986f82e74b9b1bb3721b73f35f5d36a41bb54298464840c0ff"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/protocol.json",
+          "sha256": "6238276b849b05625a957789df9677958c88409e8a97fc6366800d8817071b22"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/instance_dimensions.csv",
+          "sha256": "3018c28342cb983e65bbeba53dabf9faa437f0e7cbb2286f2a112f1245240e16"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/dlp_bounds.json",
+          "sha256": "dded70cc6f490a78cd89c6bf54fb1a1cb2a9ca9ed16c7f820a8f986d95926822"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/tests.csv",
+          "sha256": "bdb3fa7819d56d72b8c76f7c5963f732c441cbb0b283c96633b295cc74b02fad"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/dispatch_timing_protocol.json",
+          "sha256": "c2d20ce6c606645bffd76709de1b574694a995198c9719727da6871f8dfd6a91"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/complexity_one_factor.py",
+          "sha256": "514069fc660c7765a2b89e7873f6132f08e54f775ccc58aad5318b2da8f9c9e9"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/measure_one_factor_dispatch.py",
+          "sha256": "8974ac0d28d47b2c433aabad7ad7ff2c5452b1ff4e15890af5274d56775003ab"
+        }
+      ]
+    },
+    {
+      "name": "Historical full-population scaling",
+      "outputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/scale-5x10-population/node_summary.csv",
+          "sha256": "af131c1b6f82450619a65ab50bd48a2a26e33f118538d1c8eda729adb929dfae"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/scale-5x10-population/tests.csv",
+          "sha256": "1cf16b8ee1c8b2a7c93b0683cd0e8280d49bf3bb18d87348114d3dc826886f43"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/scale-5x10-population/protocol.json",
+          "sha256": "c62e1dd9bd57cd447b7f9e725a1ec85207af520cccc56b0b09d0c9dfd6cae350"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/scale-5x10-population/instance_dimensions.csv",
+          "sha256": "fe284584f45401c595b476cd527ab2ba40afdd20b97f92d1b557159f81e490f2"
+        },
+        {
+          "path": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/scale-5x10-population/candidate_summary.csv",
+          "sha256": "f474a5e5a639f2c017f5434c44f5e5d67c1562a2774e030b076611d8bc69903b"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/02-design/LLM_expert_loop/complexity_stress_population.py",
+          "sha256": "9841a05920cd2abf0121def6f6989ab86a069e719eba2fb45a3a371eaf862260"
+        }
+      ]
+    },
+    {
+      "name": "E1 and supplemental tables",
+      "outputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table.csv",
+          "sha256": "34ed6bc2cdda39ddbbbd59b9a7da0ca5cde10ced04745f51b13a090e658231b2"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table_appended.md",
+          "sha256": "0206dfa94d61410b3085d3876cf69e53d7484cc5accb70da57d19b2c8fb3a039"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/manifest.json",
+          "sha256": "3d4bc188de2569a5f85443d5044f0f558b45304296c8b0f585f4998ce5a4b287"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/raw/seed_results.csv",
+          "sha256": "dd69862d4d8b7a53be50fa837b79118b47815dd7da22d724182fa340e6de806c"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/blackbox/seed_results.csv",
+          "sha256": "8e272a5d2081411b29ccffb2777d05e3463ee8258fa17c06eea38d29891c6eee"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/raw/main_table_appended_seed_results.csv",
+          "sha256": "9b68b5856a536e0fdc06491b65b741f625d3b7fc5fc923073d6c6e13e3236c5d"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/recorded_protocol.json",
+          "sha256": "bae6ff6b47b324008f77f1b5deb841cfedb4a2ace6151482e31f66206beb4847"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/dlp_bounds.json",
+          "sha256": "28830379da0cb6fdb418325c7a00b9a26bebd1d0096730b0aa2b6bfcda559d25"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/run_benchmark.py",
+          "sha256": "25bf3f5d833479a0b20b528f09aa102c139e349054b9026203888ef88f14c626"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/publish_table.py",
+          "sha256": "4448e724e93cbf225c3c44c0e9f4653d5b3a9ae23172dab5bffed93d3981d9b3"
+        }
+      ]
+    },
+    {
+      "name": "E2_scaling",
+      "outputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E2_scaling/aggregate/scenario_algorithm_summary.csv",
+          "sha256": "b0387d56deb66df8df7f2bc55e624c87ad8876385c1a4fb53c5d9b706a5153cd"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E2_scaling/archive_manifest.json",
+          "sha256": "6f3472250e394eb7c8f5b22cf44fbc1d10f9561fff6439b1027bc2f030c9d546"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E2_scaling/raw/seed_results.csv",
+          "sha256": "db3b057570c2a9fffca1d2a8f68e9bcb5f097795c81f50231c689364146cca57"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/v7_679_paper/e2.py",
+          "sha256": "59421e791f8926d08f3eedca9bbd06341d0c193fbba7efb3345743a867798a77"
+        }
+      ]
+    },
+    {
+      "name": "E3_lineage",
+      "outputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E3_lineage/aggregate/lineage_summary.csv",
+          "sha256": "ac785a5e4fd9f6a8dbd66f3a2266c7e9bdc05f7a070a4a1568354d8ce7f97a6a"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E3_lineage/tables/cost_trajectory.csv",
+          "sha256": "96ac4c205acca8b1637f952c73dd75b3f432ed98ed5bac1fa44836e2dc2f8071"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E3_lineage/archive_manifest.json",
+          "sha256": "b061e96af3abe6c73ffb387e7475c45bcd1c053ee81226893d6dbafcc7bd05f9"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E3_lineage/raw/seed_results.csv",
+          "sha256": "2d9f65b231518ef30b59b8d9250702ac9b370429a2a5a7a05a3bbeead4df9dc4"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/v7_679_paper/e3.py",
+          "sha256": "2149bdd4b9daa05962fc3c439f19f5d254953624dbc9f80cf0ccfac27cc196da"
+        }
+      ]
+    },
+    {
+      "name": "E4_late_shift",
+      "outputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E4_late_shift/aggregate/shock_algorithm_summary.csv",
+          "sha256": "646d2077d328bad3d625c16af544d959d255f9118ef3ac5263ca0479d540c845"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E4_late_shift/archive_manifest.json",
+          "sha256": "3e78860f806117a758198e799d7da547ef55c32cbc1dbaeaef587c0300406fbc"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E4_late_shift/raw/seed_results.csv",
+          "sha256": "7d14b51edb7336fd7db49cb70b632ebac9600719cc206d04dd6393ca3d6761ed"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/v7_679_paper/e4.py",
+          "sha256": "d2dca5cc825d3e0355bfcf11d3b4fc2541ccc9c1f4d7db6e933a64102c40b718"
+        }
+      ]
+    },
+    {
+      "name": "baseline-panel-v2-20261119",
+      "outputs": [
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/baseline-panel-v2-20261119/summary.md",
+          "sha256": "c6ff9e798b5f55e11e500519f263d5955e60dbf053653e6ae2f8711a80a7ecb6"
+        },
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/baseline-panel-v2-20261119/summary.csv",
+          "sha256": "3a2a85b3a20733a0d313a8e76d7bdf2a63b4c5209c3604af4c5c7619d21a9ae0"
+        },
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/baseline-panel-v2-20261119/summary.json",
+          "sha256": "647226772753ef8a6f4a5d7bfab372d70902c3f9cb3a876d810f53f00692f4e3"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/baseline-panel-v2-20261119/plan.json",
+          "sha256": "6f45caa8e511a8faf1de677dea1120f088e7cb22433d6d6dc9edb5674e171c6b"
+        },
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/baseline-panel-v2-20261119/scenario_results.csv",
+          "sha256": "54ab857b463b952bf2b0745e3ea05364650ba13b85448663b0259e43fc023e0d"
+        },
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/baseline-panel-v2-20261119/worker_errors.json",
+          "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+        }
+      ],
+      "code": [
+        {
+          "path": "scripts/run_dynamic.py",
+          "sha256": "b85b189a600c047a141f3ecd526d2675571ead5a1644a97eadf7a471de3660c5"
+        }
+      ]
+    },
+    {
+      "name": "our-method-435-v2-20261119",
+      "outputs": [
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/our-method-435-v2-20261119/summary.md",
+          "sha256": "9e948b42df8e3aac23ff8a1f93433d0206bbe1fadd7d6b6e63d8939dac4dd87d"
+        },
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/our-method-435-v2-20261119/summary.csv",
+          "sha256": "2a2e44a36634728b90b2ccd6f9058993b3b35503ac086c3e778870152b97e91a"
+        },
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/our-method-435-v2-20261119/summary.json",
+          "sha256": "04bb50cd073754c168c7170d481de9aef135e774e4891a471361a858ec245c22"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/our-method-435-v2-20261119/plan.json",
+          "sha256": "7530f9afd064bff966cf265934939b261a667178bd8839288add2b9e3bb7b46a"
+        },
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/our-method-435-v2-20261119/scenario_results.csv",
+          "sha256": "c06f862a143836cf8be34b1d62b95014db8cd43723fad185255144aefdf76887"
+        },
+        {
+          "path": "results/04-boundary/R-dynamic-transfer/our-method-435-v2-20261119/worker_errors.json",
+          "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+        }
+      ],
+      "code": [
+        {
+          "path": "scripts/run_dynamic.py",
+          "sha256": "b85b189a600c047a141f3ecd526d2675571ead5a1644a97eadf7a471de3660c5"
+        }
+      ]
+    },
+    {
+      "name": "Historical geography illustrations",
+      "outputs": [
+        {
+          "path": "static/data/instances/jasin-kmeans/visual/geography_and_costs.png",
+          "sha256": "8b3103dc5c9abc06d0ac06338da0556880f207c0633e434e75dad89c321a1be0"
+        },
+        {
+          "path": "static/data/instances/jasin-kmeans/visual/order_type_heatmap.png",
+          "sha256": "e2c1e19605813eb1488d86420d85e97e066f19377ca54022b3c50007f6281145"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "static/data/instances/jasin-kmeans/meta.json",
+          "sha256": "b8f34b44d32728a3eb0acc25efb6b291825f0e9dc1d0ecd76dab51bd8c065eb9"
+        },
+        {
+          "path": "static/data/instances/jasin-kmeans/arrays.npz",
+          "sha256": "5fc1a78fc832794f2594229f533c52cd1763a3515e21ffe2631044dd552acdf9"
+        }
+      ],
+      "code": []
+    }
+  ]
+}

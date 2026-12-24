@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "updated_at": "2026-09-07T16:00:44",
+  "tags": [
+    {
+      "id": "consistency_fix_01",
+      "status": "deactivated",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "checker-flagged intent-vs-implementation inconsistency",
+      "instruction": "- [presolve] The presolve purpose and Artifact description claim rates come from an exact assignment-pattern fluid LP that captures per-order box fees exactly, but _solve_flow_orders falls back to an item-level relaxation or greedy heuristic when the exact LP is too large, unavailable, or fails.",
+      "rationale": "Automated consistency audit found the implementation diverges from its own stated intent (comments / Artifact metadata) or from the environment semantics; fix the mismatch while preserving the idea.",
+      "created_at": "2026-08-31",
+      "source": "checker:gpt-5.5",
+      "deactivated_at": "2026-08-31T21:09:05",
+      "deactivated_by": "checker:gpt-5.5",
+      "deactivation_reason": "The current purpose and Artifact description no longer claim an exact assignment-pattern LP and explicitly disclose the relaxation and greedy fallback.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-08-31T18:27:30",
+          "by": "checker:gpt-5.5",
+          "issues": [
+            "[presolve] The presolve purpose/description claims rates come from an exact assignment-pattern fluid LP that captures per-order box fees exactly, but _solve_flow_orders falls back to an item-level relaxation or greedy heuristic when the exact pattern LP is too large or unavailable."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-08-31T19:43:49",
+          "by": "checker:gpt-5.5",
+          "issues": [
+            "[presolve] The presolve purpose and Artifact description claim rates come from an exact assignment-pattern fluid LP that captures per-order box fees exactly, but _solve_flow_orders falls back to an item-level relaxation or greedy heuristic when the exact LP is too large, unavailable, or fails."
+          ]
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-08-31T21:09:05",
+          "by": "checker:gpt-5.5",
+          "reason": "The current purpose and Artifact description no longer claim an exact assignment-pattern LP and explicitly disclose the relaxation and greedy fallback."
+        }
+      ]
+    },
+    {
+      "id": "consistency_fix_02",
+      "status": "open",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "checker-flagged intent-vs-implementation inconsistency",
+      "instruction": "- [presolve] The presolve intentionally uses an aggregate fluid LP with fractional facility-opening variables, so per-order box fees are represented by a relaxation rather than modeled exactly as required by the environment contract.",
+      "rationale": "Automated consistency audit found the implementation diverges from its own stated intent (comments / Artifact metadata) or from the environment semantics; fix the mismatch while preserving the idea.",
+      "created_at": "2026-08-31",
+      "source": "checker:gpt-5.5",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-08-31T21:09:05",
+          "by": "checker:gpt-5.5",
+          "issues": [
+            "[presolve] The presolve intentionally uses an aggregate fluid LP with fractional facility-opening variables, so per-order box fees are represented by a relaxation rather than modeled exactly as required by the environment contract."
+          ]
+        }
+      ]
+    }
+  ]
+}

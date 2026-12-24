@@ -1,0 +1,451 @@
+{
+  "iteration": 19,
+  "api_calls": 940,
+  "generation_stats": [
+    {
+      "iteration": 0,
+      "population_size": 3,
+      "distinct_presolve": 3,
+      "distinct_artifact_ids": 3,
+      "artifact_ids": [
+        "cost_stock_score",
+        "item_facility_region_scarcity_priority",
+        "preferred_demand_rate_by_facility_item"
+      ],
+      "cost_min": 113034.28708817724,
+      "cost_max": 120358.40986215428,
+      "n_offspring": 0,
+      "offspring_by_origin": {}
+    },
+    {
+      "iteration": 1,
+      "population_size": 8,
+      "distinct_presolve": 6,
+      "distinct_artifact_ids": 6,
+      "artifact_ids": [
+        "cost_stock_score",
+        "fluid_preferred_rate_by_facility_item",
+        "item_facility_region_scarcity_priority",
+        "lagrangian_bid_price_inventory",
+        "order_level_shortage_cost_with_demand_rate",
+        "preferred_demand_rate_by_facility_item"
+      ],
+      "cost_min": 112530.75639901788,
+      "cost_max": 120358.40986215428,
+      "n_offspring": 7,
+      "offspring_by_origin": {
+        "presolve_mutation": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 2,
+      "population_size": 9,
+      "distinct_presolve": 6,
+      "distinct_artifact_ids": 6,
+      "artifact_ids": [
+        "box_aware_item_facility_region_scarcity_priority",
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "item_facility_region_scarcity_priority",
+        "lagrangian_bid_price_inventory",
+        "preferred_demand_rate_by_facility_item"
+      ],
+      "cost_min": 112530.75639901788,
+      "cost_max": 114407.25747737379,
+      "n_offspring": 7,
+      "offspring_by_origin": {
+        "presolve_mutation": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 3,
+      "population_size": 11,
+      "distinct_presolve": 7,
+      "distinct_artifact_ids": 7,
+      "artifact_ids": [
+        "capacity_aware_fluid_demand_rate",
+        "current_corrected_fluid_slope",
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "lagrangian_bid_price_inventory",
+        "preferred_demand_rate_by_facility_item",
+        "unconstrained_preferred_rate_by_facility_item"
+      ],
+      "cost_min": 112530.75639901788,
+      "cost_max": 113179.76127787102,
+      "n_offspring": 8,
+      "offspring_by_origin": {
+        "presolve_mutation": 4,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 4,
+      "population_size": 10,
+      "distinct_presolve": 5,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "policy_bidprice_target",
+        "preferred_demand_rate_by_facility_item",
+        "stochastic_shadow_price_backed_rate"
+      ],
+      "cost_min": 112462.31209445503,
+      "cost_max": 112858.82086844991,
+      "n_offspring": 8,
+      "offspring_by_origin": {
+        "presolve_mutation": 4,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 5,
+      "population_size": 10,
+      "distinct_presolve": 5,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "policy_bidprice_target",
+        "preferred_demand_rate_by_facility_item",
+        "stochastic_shadow_price_backed_rate"
+      ],
+      "cost_min": 112462.31209445503,
+      "cost_max": 112858.82086844991,
+      "n_offspring": 7,
+      "offspring_by_origin": {
+        "presolve_mutation": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 6,
+      "population_size": 12,
+      "distinct_presolve": 7,
+      "distinct_artifact_ids": 6,
+      "artifact_ids": [
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "lp_fluid_preferred_rate_by_facility_item",
+        "policy_bidprice_target",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_backed_rate_v2"
+      ],
+      "cost_min": 112445.48690409074,
+      "cost_max": 112641.92117173361,
+      "n_offspring": 9,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 2,
+        "presolve_mutation": 2,
+        "human_tag_dispatch_mutation": 3,
+        "dispatch_only_mutation": 2
+      }
+    },
+    {
+      "iteration": 7,
+      "population_size": 8,
+      "distinct_presolve": 5,
+      "distinct_artifact_ids": 3,
+      "artifact_ids": [
+        "fluid_preferred_rate_by_facility_item",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_backed_rate_v2"
+      ],
+      "cost_min": 112445.48690409074,
+      "cost_max": 112462.46722738627,
+      "n_offspring": 13,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 2,
+        "presolve_mutation": 4,
+        "human_tag_dispatch_mutation": 4,
+        "dispatch_only_mutation": 3
+      }
+    },
+    {
+      "iteration": 8,
+      "population_size": 10,
+      "distinct_presolve": 7,
+      "distinct_artifact_ids": 4,
+      "artifact_ids": [
+        "lp_shadow_rate",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_backed_rate_v2",
+        "stochastic_shadow_price_rate_with_cap"
+      ],
+      "cost_min": 112334.57440987272,
+      "cost_max": 112457.76804044405,
+      "n_offspring": 15,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 5,
+        "presolve_mutation": 2,
+        "human_tag_dispatch_mutation": 7,
+        "dispatch_only_mutation": 1
+      }
+    },
+    {
+      "iteration": 9,
+      "population_size": 12,
+      "distinct_presolve": 8,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "lp_shadow_rate",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_backed_rate_v2",
+        "stochastic_shadow_price_backed_rate_with_cap",
+        "stochastic_shadow_price_rate_with_cap"
+      ],
+      "cost_min": 112334.57440987272,
+      "cost_max": 112457.76804044405,
+      "n_offspring": 9,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 3,
+        "presolve_mutation": 1,
+        "human_tag_dispatch_mutation": 3,
+        "dispatch_only_mutation": 2
+      }
+    },
+    {
+      "iteration": 10,
+      "population_size": 12,
+      "distinct_presolve": 8,
+      "distinct_artifact_ids": 6,
+      "artifact_ids": [
+        "binomial_scarcity_rate",
+        "lp_shadow_rate",
+        "scenario_lp_fluid_rate_v1",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_backed_rate_v2",
+        "stochastic_shadow_price_rate_with_item_caps"
+      ],
+      "cost_min": 112330.7931916415,
+      "cost_max": 112446.33913163948,
+      "n_offspring": 25,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 5,
+        "consistency_fix_presolve_mutation": 3,
+        "presolve_mutation": 3,
+        "human_tag_dispatch_mutation": 7,
+        "consistency_fix_dispatch_mutation": 6,
+        "dispatch_only_mutation": 1
+      }
+    },
+    {
+      "iteration": 11,
+      "population_size": 12,
+      "distinct_presolve": 8,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "binomial_scarcity_rate",
+        "lp_shadow_rate",
+        "scenario_lp_fluid_rate_v1",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_rate_with_item_caps"
+      ],
+      "cost_min": 112330.7931916415,
+      "cost_max": 112416.35363536936,
+      "n_offspring": 8,
+      "offspring_by_origin": {
+        "presolve_mutation": 4,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 12,
+      "population_size": 9,
+      "distinct_presolve": 6,
+      "distinct_artifact_ids": 2,
+      "artifact_ids": [
+        "lp_shadow_rate",
+        "lp_shadow_rate_future"
+      ],
+      "cost_min": 112292.98605003305,
+      "cost_max": 112342.20203989602,
+      "n_offspring": 9,
+      "offspring_by_origin": {
+        "presolve_mutation": 3,
+        "human_tag_presolve_mutation": 1,
+        "human_tag_dispatch_mutation": 1,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 13,
+      "population_size": 12,
+      "distinct_presolve": 9,
+      "distinct_artifact_ids": 3,
+      "artifact_ids": [
+        "future_lp_shadow_rate",
+        "lp_shadow_rate",
+        "lp_shadow_rate_future"
+      ],
+      "cost_min": 112292.98605003305,
+      "cost_max": 112334.53516207993,
+      "n_offspring": 12,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 6,
+        "human_tag_dispatch_mutation": 4,
+        "dispatch_only_mutation": 2
+      }
+    },
+    {
+      "iteration": 14,
+      "population_size": 9,
+      "distinct_presolve": 5,
+      "distinct_artifact_ids": 3,
+      "artifact_ids": [
+        "lp_shadow_rate",
+        "lp_shadow_rate_caps",
+        "lp_shadow_rate_future"
+      ],
+      "cost_min": 112292.98605003305,
+      "cost_max": 112328.30397537348,
+      "n_offspring": 20,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 8,
+        "human_tag_dispatch_mutation": 12
+      }
+    },
+    {
+      "iteration": 15,
+      "population_size": 10,
+      "distinct_presolve": 5,
+      "distinct_artifact_ids": 2,
+      "artifact_ids": [
+        "lp_shadow_rate",
+        "lp_shadow_rate_future"
+      ],
+      "cost_min": 112288.82659077423,
+      "cost_max": 112297.95413084298,
+      "n_offspring": 24,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 9,
+        "presolve_mutation": 3,
+        "human_tag_dispatch_mutation": 11,
+        "dispatch_only_mutation": 1
+      }
+    },
+    {
+      "iteration": 16,
+      "population_size": 12,
+      "distinct_presolve": 11,
+      "distinct_artifact_ids": 9,
+      "artifact_ids": [
+        "binomial_base_bid_rate",
+        "binomial_base_rate_future",
+        "capacity_rate_lp",
+        "fluid_shadow_rate",
+        "lp_inventory_value",
+        "lp_shadow_rate",
+        "lp_shadow_rate_future",
+        "lp_shadow_rate_sparse",
+        "stochastic_bid_rates"
+      ],
+      "cost_min": 112288.82659077423,
+      "cost_max": 113463.03515196491,
+      "n_offspring": 27,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 13,
+        "human_tag_dispatch_mutation": 14
+      }
+    },
+    {
+      "iteration": 17,
+      "population_size": 12,
+      "distinct_presolve": 10,
+      "distinct_artifact_ids": 8,
+      "artifact_ids": [
+        "binomial_base_bid_rate",
+        "binomial_base_rate_future",
+        "capacity_rate_lp",
+        "flow_shadow_rate",
+        "lp_inventory_value",
+        "lp_shadow_rate",
+        "lp_shadow_rate_future",
+        "stochastic_bid_rates"
+      ],
+      "cost_min": 112288.82659077423,
+      "cost_max": 113463.03515196491,
+      "n_offspring": 25,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 10,
+        "consistency_fix_presolve_mutation": 2,
+        "human_tag_dispatch_mutation": 9,
+        "consistency_fix_dispatch_mutation": 3,
+        "dispatch_only_mutation": 1
+      }
+    },
+    {
+      "iteration": 18,
+      "population_size": 12,
+      "distinct_presolve": 9,
+      "distinct_artifact_ids": 8,
+      "artifact_ids": [
+        "binomial_base_bid_rate",
+        "capacity_rate_lp",
+        "exact_base_rate_future",
+        "flow_shadow_rate",
+        "fluid_target_rate",
+        "lp_inventory_value",
+        "lp_shadow_rate",
+        "lp_shadow_rate_future"
+      ],
+      "cost_min": 112288.82659077423,
+      "cost_max": 113463.03515196491,
+      "n_offspring": 29,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 8,
+        "consistency_fix_presolve_mutation": 5,
+        "presolve_mutation": 1,
+        "human_tag_dispatch_mutation": 8,
+        "consistency_fix_dispatch_mutation": 6,
+        "dispatch_only_mutation": 1
+      }
+    },
+    {
+      "iteration": 19,
+      "population_size": 12,
+      "distinct_presolve": 10,
+      "distinct_artifact_ids": 8,
+      "artifact_ids": [
+        "binomial_base_bid_rate",
+        "compact_fluid_rates",
+        "flow_shadow_rate",
+        "fluid_target_rate",
+        "lp_inventory_value",
+        "lp_shadow_rate",
+        "lp_shadow_rate_future",
+        "no_stock_order_rates"
+      ],
+      "cost_min": 112288.82659077423,
+      "cost_max": 113398.73068485102,
+      "n_offspring": 23,
+      "offspring_by_origin": {
+        "human_tag_presolve_mutation": 10,
+        "human_tag_dispatch_mutation": 13
+      }
+    }
+  ],
+  "early_stopping": {
+    "best_cost": 112288.82659077423,
+    "iterations_without_improvement": 0
+  },
+  "population_ids": [
+    435,
+    319,
+    652,
+    721,
+    577,
+    722,
+    679,
+    717,
+    600,
+    699,
+    691,
+    726
+  ],
+  "checkpoint_index": [],
+  "status": null
+}

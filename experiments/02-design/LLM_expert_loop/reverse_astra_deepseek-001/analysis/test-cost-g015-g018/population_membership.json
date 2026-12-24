@@ -1,0 +1,86 @@
+[
+  {
+    "method": "astra-deepseek-001",
+    "generation": 15,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000053.json",
+    "evidence_sha256": "11855b65c6b8b5f7ca63f541a30d3665bb25fa1c9d9e745629c445ebe1b27ee7",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      244,
+      465,
+      366,
+      277,
+      315,
+      321,
+      457,
+      346,
+      331,
+      311,
+      263,
+      322
+    ]
+  },
+  {
+    "method": "astra-deepseek-001",
+    "generation": 16,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000062.json",
+    "evidence_sha256": "806b385008647137463b2d1df96c37dae3b4a2f93e7112e96ed7ae6eee1a7bff",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      513,
+      244,
+      465,
+      366,
+      277,
+      321,
+      315,
+      346,
+      331,
+      311,
+      263,
+      322
+    ]
+  },
+  {
+    "method": "astra-deepseek-001",
+    "generation": 17,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000065.json",
+    "evidence_sha256": "6bcdaf83d091e19e06083986e3cfc002d20e7a011e50698ecbdb1b29f365de2f",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      513,
+      244,
+      465,
+      366,
+      277,
+      321,
+      346,
+      331,
+      311,
+      529,
+      557,
+      263
+    ]
+  },
+  {
+    "method": "astra-deepseek-001",
+    "generation": 18,
+    "evidence": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001/checkpoints/00000067.json",
+    "evidence_sha256": "569709bf8e61570b9dc4584059ec6f376b14439013de9288c3993518b7e5adb5",
+    "loader": "generation_complete_checkpoint",
+    "candidate_ids": [
+      513,
+      244,
+      465,
+      366,
+      277,
+      321,
+      346,
+      331,
+      311,
+      529,
+      263,
+      608
+    ]
+  }
+]

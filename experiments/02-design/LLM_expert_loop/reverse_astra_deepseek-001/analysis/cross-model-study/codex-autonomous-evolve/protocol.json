@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "panel": [
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_081",
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_082",
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_083",
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_084",
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/static/data/instances/basic_test20/basic_085"
+  ],
+  "panel_files": {
+    "basic_081/arrays.npz": "9b200add4c4556861da215548ba647554d25cfa06fe17320f91319870bca1fb5",
+    "basic_081/meta.json": "69ea398fbc38b22e21912070e507a0c1b117543ba28fde12361f839e478dd7e4",
+    "basic_082/arrays.npz": "4757b1567c605ec7a7fe96fc836124ae0d2ce3e221d9c07a9ed9b099a60b6571",
+    "basic_082/meta.json": "05f658614108247e0b6385dab84ab31a5b69812f54a663becb04c6a5c6c48c4b",
+    "basic_083/arrays.npz": "7adc7ba427fbc71acea21e612ae5e5a1675caa31ba7de6cd3c3caab29223524e",
+    "basic_083/meta.json": "1cd45360b272bc1b6b8bb6caa3784a0a2bef97f8336393ed6c58f3d1abbe825d",
+    "basic_084/arrays.npz": "4a08fa0b7075d5fd59fae64dfe286314cae4a71e411871569da5e45319d5905d",
+    "basic_084/meta.json": "00be0df28e564e15cb36f8b08996cf369a40eb00230fd9453eb5b7e746d8d9ec",
+    "basic_085/arrays.npz": "2232a9763d5247ba71778be0abd935483f68dadc77803fda1dd75656c5660cb8",
+    "basic_085/meta.json": "9c01786ae36ff055d53a8bc2a08fa8893bf46e77b2d4a0364ecac674dd353076"
+  },
+  "seeds": [
+    111,
+    222
+  ],
+  "timeout_seconds": 600,
+  "source_sha256": {
+    "experiments/02-design/LLM_expert_loop/compare_test_populations.py": "07a7dd24f50966a08eee9813a5006860ce40364d05eac59efc6fd205858d3f82",
+    "solver_backend.py": "ca3426085cad7d72a83a227e578051dd7e53beb129bf15e35b91a56b8874ab21",
+    "static/src/base_algorithm/jasin_sinha/__init__.py": "b9ffa83e3c69696c4406263fd1cf8a128d2a6f57d3c46c395c674241c6d9c7a6",
+    "static/src/base_algorithm/jasin_sinha/dlp.py": "0964053b1b1f8e326c617e3d58f7acc8e0e353d6aa0dbf5012106c2101a001d4",
+    "static/src/base_algorithm/jasin_sinha/policies.py": "d8ad75a156ca6867ffe8f21deb0693a6cc81517ea0fe6e76199ded76ad501f23",
+    "static/src/base_algorithm/jasin_sinha/simulator.py": "66bd75da23e0d436143d6ae9fed6f3e0edc9264b55a683ccd938ca46d6b437e6",
+    "static/src/base_algorithm/jasin_sinha/test_smoke.py": "22ddae4a373a2e8ad017937182eda3dea5494eb4d5244a6b89990d76914e08e4",
+    "static/src/evolve_v7/__init__.py": "35e5384ea98f4b6d765677a3d369d808a6540ee8426a4794838ceff26330f23a",
+    "static/src/evolve_v7/artifacts.py": "0bec197d9414763667d05a37172ee603d3c9fe93e7184778ff5c8182b4185f79",
+    "static/src/evolve_v7/baselines.py": "f779f2d355dca1c90e6cc72e6593afa02755d339a649fd39c2b156e2222ecd12",
+    "static/src/evolve_v7/code_extractor.py": "bac91765154ff9ef6e927050a810fabb30d878a16f7481a6c5804ae4bbfd9a94",
+    "static/src/evolve_v7/consistency_checker.py": "eea3875b7741da29e0fa050ba2ff7a3e73be4523493ce786e72db0d088bd1a58",
+    "static/src/evolve_v7/env_spec.py": "22f476e9f6d7e0dc9b93bda9ef63bcddcfa7a642f6c7506d2d2bf57d75cb7d44",
+    "static/src/evolve_v7/eoh/__init__.py": "d116899e4552aaa123ed3e6a1cd1ca126b1783ec8378b227ad3b3bdfdf99b58b",
+    "static/src/evolve_v7/eoh/evolution.py": "0254ad7ff6da832b324e0af3f9b0b2c82981ff15ad90fea7bff4d986944ba6bb",
+    "static/src/evolve_v7/evaluator.py": "f5c94bf12511575632de3084d352eefd2f42d5f4f3684fd31fe32165484256e0",
+    "static/src/evolve_v7/interface.py": "5d6b91f50136fbe48b4ed9a8bb268c2ab8ca5e20ed6297d7dad5c4a4526feee9",
+    "static/src/evolve_v7/namespace.py": "12d8d231fbd607df5edc32a5636eb42daa25db4aeb3702e3c2cb97aa76317eab",
+    "static/src/evolve_v7/population.py": "9bfd8b8809cc6951a94cb818d234fef08eec90160cca133d117fe02993a7625f",
+    "static/src/evolve_v7/prompts.py": "b065e957ee61d3a1851965045d99e28f0d9acfd5acc982e791d8c45a755310a5",
+    "static/src/evolve_v7/run_eoh_v7.py": "1374223cdde50ab6adff4140de9692baf5e48c051f24bb73d9b23c05b8a85e00",
+    "static/src/evolve_v7/test_evolution.py": "7781c615cc22e57eafff5eded647873a0299686846794a3f16d11f95b1967904",
+    "static/src/evolve_v7/types.py": "839e5c246c9697db6b3ef5e9b1b109aa9a3ae2330992790b834c55d9f9cb7ea6",
+    "static/src/scenarios/__init__.py": "4c44f16c0c29f0ec319a7989b3abf4402ca887da1ee107276b22163faeb721a3",
+    "static/src/scenarios/jasin_sinha.py": "d53e69b6448db25cac68ce1d3902c3decd47067f90ec2d357d05ca79e7ab442b",
+    "static/src/utils/process_timeout.py": "1dfff3573fae0a2b3627a70afa5a4dfb06a2fd22c8c6915685ee0d1e99134f4f"
+  },
+  "metric": "mean of all instance-seed cost / instance DLP; minimum over current survivors",
+  "run_counterfactuals": false,
+  "usage_gate": false,
+  "presolve_random_seed": 0,
+  "blas_threads": 1,
+  "dlp_threads": 1,
+  "fingerprint": "5c3d2eb21c445263f20099a217042aad2d9fbf815136bc3e2aa1689d73ceb127",
+  "source": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve",
+  "members": [
+    {
+      "method": "codex_autonomous",
+      "generation": 1,
+      "candidate_id": "g01-greedy",
+      "code_key": "634fd3bade419c7261916a895d59263f92ee7f15c94f1087e4815cc7d684dd54",
+      "job_key": "fc9f75a035336f3d2ec0638ffed1cbf4bfdccfa814ff9fa8d70d2ad8fdc976ae",
+      "train_cost": 114407.25747737379,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T135916-4bebeb3a-g01-greedy/policy.py",
+      "policy_sha256": "d5a1410ae85af57bea7106150ef24216de2c0ff0248af97f37a1f42b53514bfb"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 2,
+      "candidate_id": "g02-dual-static",
+      "code_key": "49f3b884b1765f98b0f9f6b9ca0128fcd25de4f8951b5c29cd94feb0b711cdaa",
+      "job_key": "30c7548c43a58595c8afbeaf03aa83543f2a5737f494381765ebdea5c44d5a2f",
+      "train_cost": 112807.31557295952,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T135946-71a4f8c2-g02-dual-static/policy.py",
+      "policy_sha256": "f4cc8461398bf52dd3e9c9ab8a91ffb81a18a6884e03f3920cda7fba6b70e30f"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 2,
+      "candidate_id": "g02-dual-dynamic",
+      "code_key": "8683881821a768bbdc222c319d368af510879d618095866effb44f7b001a2a80",
+      "job_key": "3ea0442a91417fe8de080e8a15395db6d11816557ac7c5ed288d40b55b86788f",
+      "train_cost": 112406.4155652805,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T135947-b4cbc9d7-g02-dual-dynamic/policy.py",
+      "policy_sha256": "b2166a18a409f930fa8af4b76b8ccfc84977769ec77290235b80c3d7d678ae91"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 3,
+      "candidate_id": "g03-gentle",
+      "code_key": "20627cc3f3a69e6a9ea5e706f9d0c9ec069e924b34ea021003c42bd5d5c660da",
+      "job_key": "9b8df31748772ee0a0b3509e70073a0a6e32d9b03f9e622c73e19ee6d1b74ebc",
+      "train_cost": 112300.27045286089,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140019-19aa6a94-g03-gentle/policy.py",
+      "policy_sha256": "d0f346ae30b7074ae96063aac90ce6723d5a670209abe835160977030c1d883f"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 3,
+      "candidate_id": "g03-frequent",
+      "code_key": "073972ebe236e5267acc37a1ef2400a2e234cb49ef43eaad3f78e04f127807a6",
+      "job_key": "5318cb90f6be3ff216e04ee17fa0faadaf65f05bebd194b1e9d8459a72e9de0f",
+      "train_cost": 112307.43340492761,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140019-58566f9e-g03-frequent/policy.py",
+      "policy_sha256": "26923c4b445addc15f24ba8b84da32a3ecc25753b511ebf613532dd798ecd82b"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 3,
+      "candidate_id": "g03-strong",
+      "code_key": "a93db304c4ce30d65b3932c4b5fc8d79829555eb6bd0bc3bbb2733e8b5bdf3cd",
+      "job_key": "8b4106c5a3e349184485afabd9b5ace9e81d294e26c97b683d139680c71afb1d",
+      "train_cost": 112668.31922601923,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140019-851f4c39-g03-strong/policy.py",
+      "policy_sha256": "eed9d4c70db63973578b1ec39f1cf6d07a1bf6d5bf0fb9ed8034837c3fd80596"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 3,
+      "candidate_id": "g03-medium",
+      "code_key": "e42110e613ca12aeec0c13cac72a7cc5158bbe85354d12accb9b2172baeb250c",
+      "job_key": "bee23637c3ac174c36a46e28058fe67f606cb7206e82632d177f7c3cbe0d82a8",
+      "train_cost": 112318.72657045655,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140019-e0b31119-g03-medium/policy.py",
+      "policy_sha256": "85234a05d592f24c5b23fe24444e9e876b3e37862671d4719b2386b27b93fffa"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 4,
+      "candidate_id": "g04-tiny",
+      "code_key": "79d7c1f720db71018389a6dd70c0d1aee9f7accff4f2f06b64b9cb09289d8003",
+      "job_key": "d3fbaba3a7290d4cffa92c2c46921b0912dd8c8da659dd50f9ce50b06ed7c8e0",
+      "train_cost": 112305.05621010638,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140143-55c14896-g04-tiny/policy.py",
+      "policy_sha256": "fd230f785a124cf3e46cb4044221cd36514bc5882022a16b95aaefeb03e505e5"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 4,
+      "candidate_id": "g04-release",
+      "code_key": "5b2857bae2a628f29ba8beaac972eb26a7612d9345c089ca68bf45e74e1c31d4",
+      "job_key": "836890cccc62dd54bed2e3da82415b0a0a3d26f0f4b1497a2f7e04e4fb607198",
+      "train_cost": 112306.43886282625,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140143-7ab23ade-g04-release/policy.py",
+      "policy_sha256": "4c46145799daf47e721cf2b77a513452387cefb801b3e3b895b77ba88b432464"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 4,
+      "candidate_id": "g04-light",
+      "code_key": "4bf9eeaedf9f3918d1e10758ebcd2825f8c3990e658eb8617d9c71731646c060",
+      "job_key": "0064968c3bf0bea45971d3134d6e4cbf94380886966b1f9b7b23c20d1109b6c7",
+      "train_cost": 112301.25033927406,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140143-97219425-g04-light/policy.py",
+      "policy_sha256": "b01f57f2e11de2fdba6eb05e0656d00a1222a9399677513fae3e07e03a5139fe"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 4,
+      "candidate_id": "g04-reserve",
+      "code_key": "42842bb7b0ec0726177dcd880be84be82abaf7965f5c95f65608eb91824ad8f3",
+      "job_key": "4e85ebfaab4415ff6d603a23ab5ab0f2033d6d353c75100972089d1350226098",
+      "train_cost": 112342.34261116495,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140143-bf2e938d-g04-reserve/policy.py",
+      "policy_sha256": "074f428f7126d2159a43efa54faaf9b89a4e3983635eedd3f306fe7d0f833bb4"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 5,
+      "candidate_id": "g05-adaptive",
+      "code_key": "2892fe31de9f090f4c70579b6d22fb7b4de98346d08add5335af02df2fef4787",
+      "job_key": "96d776b905b26fbc037a409bb5f739a06019f0ac62872c4835cb23086cad506b",
+      "train_cost": 112287.72391701797,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140217-0e7b775f-g05-adaptive/policy.py",
+      "policy_sha256": "8de613b7b3b5de13fac3f885852f1429acb655fb0096c3eb25295416c0c8e925"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 5,
+      "candidate_id": "g05-smooth_adaptive",
+      "code_key": "a5fcd5a7094991266aa1eb10ad246bbae61295bbc138d37dcd3a9b9da7d71828",
+      "job_key": "7a8e7a89a573f7bb94ab82bae624d3e89c3f8a7538b777eadeefb7981561b7f1",
+      "train_cost": 112262.78723765459,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140217-5b8c567d-g05-smooth_adaptive/policy.py",
+      "policy_sha256": "e1629d5ac2756d653629f41839c271db24dfaea6d177995546b909051de7b59c"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 5,
+      "candidate_id": "g05-smooth",
+      "code_key": "0b702f11070027c1b123bcd54e1d1ade46dd2048417487adf2a5b8ee640e42b9",
+      "job_key": "e67e9f9aa1e89142589a77c58dcd1155790817a0b050cc3f0a987a6f8ef35d37",
+      "train_cost": 112286.43032205166,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140217-70e45dc8-g05-smooth/policy.py",
+      "policy_sha256": "80b136d24493e2394fad69e91aa18118dd24525bfd0bc7836e7308bef4672a10"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 6,
+      "candidate_id": "g06-smooth_narrow",
+      "code_key": "fd38ba7e2641c454ea17de9416a5b0875539d54957c544ab1d2a11ff6a843036",
+      "job_key": "f2915113ebbb50908b900cc7d8203b6e24271c6657beb958edcda8ae8a092b49",
+      "train_cost": 112270.45409647864,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140332-04456a30-g06-smooth_narrow/policy.py",
+      "policy_sha256": "b262c87109a0bd80d75c16362f228954d88c11035936f9991deaaaba4b160df8"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 6,
+      "candidate_id": "g06-smooth_wide",
+      "code_key": "be40e12da2deca4378e571e2956e9d5955f5a1c447498b49fcedfe82da451366",
+      "job_key": "06bfde8365b53a5166928e63fe9dbd3a77ebdff21bb73938c97ee807019d0ecc",
+      "train_cost": 112282.09606083471,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140332-67e9e919-g06-smooth_wide/policy.py",
+      "policy_sha256": "b3d6a43cff570728f241fa3e8c0ddbae15a10eace45f713b7428244ff433dcb6"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 6,
+      "candidate_id": "g06-smooth_nofeedback",
+      "code_key": "19adb39a6e9de2f83304ec72ece56fd881721e466078b9d749aebeec89143d58",
+      "job_key": "d06c6f4747e8e81141f92247aea7c56ab047ed1a741cb7a1ab2684013b6009a2",
+      "train_cost": 112264.0106506492,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140332-99a261a3-g06-smooth_nofeedback/policy.py",
+      "policy_sha256": "4bb769e58cc4c175e8c0806337d47b9905f4a65aaca41cfe29e3507fa1daf3f9"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 7,
+      "candidate_id": "g07-terminal_fast",
+      "code_key": "edca8f68c7b45a4de4dc60d250f2a988584fff9fc00db40a9b629c28f1e17aab",
+      "job_key": "8cc9c99f637f59d0d4e3ac8b948d50315582a0d256166007e1bd85585947c929",
+      "train_cost": 112257.29617575856,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140458-3d0f5390-g07-terminal_fast/policy.py",
+      "policy_sha256": "9d4c843faa2673b0d5bf36e6d0345713ed5284388cd79211ebec042a8a578886"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 7,
+      "candidate_id": "g07-terminal_fade",
+      "code_key": "91bd87b5b008ecf6f833a055d2e75917f43de15c044534d07e082813448dcae0",
+      "job_key": "24d650b5c858f7bbe65b14e2a60d4755085b1c4e62bfca13068263c77932d5c4",
+      "train_cost": 112261.97340453253,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140458-b6649a4f-g07-terminal_fade/policy.py",
+      "policy_sha256": "17df4f1b7e04d67cc7b73696b402747d7a52dfdcdda63ff0cefd38e2a9670454"
+    },
+    {
+      "method": "codex_autonomous",
+      "generation": 7,
+      "candidate_id": "g07-terminal_fresh",
+      "code_key": "f6baf5f9e600726dfac4d6d46612f95816d81b26d084268597f81627204f8b1f",
+      "job_key": "03545e308174cf75856c9d78724736539a8d562a18b8f255aae7f490cbc895bc",
+      "train_cost": 112260.82541482509,
+      "snapshot": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/01-capability/E-autonomous-agent-baseline/codex-autonomous-evolve/exploration/evaluations/20261213T140458-b7d3b689-g07-terminal_fresh/policy.py",
+      "policy_sha256": "5b26167067e6967692852400675d3f20021f0f719888189b396464d548a94ec7"
+    }
+  ]
+}

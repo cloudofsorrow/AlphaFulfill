@@ -1,0 +1,1553 @@
+{
+  "iteration": 18,
+  "api_calls": 666,
+  "budget_api_calls": 447,
+  "generation_stats": [
+    {
+      "iteration": 0,
+      "population_size": 3,
+      "distinct_presolve": 3,
+      "distinct_artifact_ids": 3,
+      "artifact_ids": [
+        "cost_stock_score",
+        "item_facility_region_scarcity_priority",
+        "preferred_demand_rate_by_facility_item"
+      ],
+      "cost_min": 113034.28708817724,
+      "cost_max": 120358.40986215428,
+      "n_offspring": 0,
+      "offspring_by_origin": {}
+    },
+    {
+      "iteration": 1,
+      "population_size": 8,
+      "distinct_presolve": 6,
+      "distinct_artifact_ids": 6,
+      "artifact_ids": [
+        "cost_stock_score",
+        "fluid_preferred_rate_by_facility_item",
+        "item_facility_region_scarcity_priority",
+        "lagrangian_bid_price_inventory",
+        "order_level_shortage_cost_with_demand_rate",
+        "preferred_demand_rate_by_facility_item"
+      ],
+      "cost_min": 112530.75639901788,
+      "cost_max": 120358.40986215428,
+      "n_offspring": 7,
+      "offspring_by_origin": {
+        "presolve_mutation": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 2,
+      "population_size": 9,
+      "distinct_presolve": 6,
+      "distinct_artifact_ids": 6,
+      "artifact_ids": [
+        "box_aware_item_facility_region_scarcity_priority",
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "item_facility_region_scarcity_priority",
+        "lagrangian_bid_price_inventory",
+        "preferred_demand_rate_by_facility_item"
+      ],
+      "cost_min": 112530.75639901788,
+      "cost_max": 114407.25747737379,
+      "n_offspring": 7,
+      "offspring_by_origin": {
+        "presolve_mutation": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 3,
+      "population_size": 11,
+      "distinct_presolve": 7,
+      "distinct_artifact_ids": 7,
+      "artifact_ids": [
+        "capacity_aware_fluid_demand_rate",
+        "current_corrected_fluid_slope",
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "lagrangian_bid_price_inventory",
+        "preferred_demand_rate_by_facility_item",
+        "unconstrained_preferred_rate_by_facility_item"
+      ],
+      "cost_min": 112530.75639901788,
+      "cost_max": 113179.76127787102,
+      "n_offspring": 8,
+      "offspring_by_origin": {
+        "presolve_mutation": 4,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 4,
+      "population_size": 10,
+      "distinct_presolve": 5,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "policy_bidprice_target",
+        "preferred_demand_rate_by_facility_item",
+        "stochastic_shadow_price_backed_rate"
+      ],
+      "cost_min": 112462.31209445503,
+      "cost_max": 112858.82086844991,
+      "n_offspring": 8,
+      "offspring_by_origin": {
+        "presolve_mutation": 4,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 5,
+      "population_size": 10,
+      "distinct_presolve": 5,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "policy_bidprice_target",
+        "preferred_demand_rate_by_facility_item",
+        "stochastic_shadow_price_backed_rate"
+      ],
+      "cost_min": 112462.31209445503,
+      "cost_max": 112858.82086844991,
+      "n_offspring": 7,
+      "offspring_by_origin": {
+        "presolve_mutation": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 6,
+      "population_size": 11,
+      "distinct_presolve": 7,
+      "distinct_artifact_ids": 7,
+      "artifact_ids": [
+        "fluid_lp_shadow_price_rate",
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "policy_bidprice_target",
+        "projected_subgradient_shadow_rate",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_rates"
+      ],
+      "cost_min": 112326.05144417069,
+      "cost_max": 112641.92117173361,
+      "n_offspring": 8,
+      "offspring_by_origin": {
+        "expert_extra_presolve": 1,
+        "presolve_mutation": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 7,
+      "population_size": 12,
+      "distinct_presolve": 9,
+      "distinct_artifact_ids": 7,
+      "artifact_ids": [
+        "additive_subgradient_shadow_rate",
+        "fluid_lp_shadow_price_rate",
+        "fluid_preferred_rate_by_facility_item",
+        "fluid_shadow_price_backed_rate",
+        "projected_subgradient_shadow_rate",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_rates"
+      ],
+      "cost_min": 112324.2148470104,
+      "cost_max": 112534.38828667943,
+      "n_offspring": 7,
+      "offspring_by_origin": {
+        "presolve_mutation": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 8,
+      "population_size": 12,
+      "distinct_presolve": 9,
+      "distinct_artifact_ids": 4,
+      "artifact_ids": [
+        "additive_subgradient_shadow_rate",
+        "projected_subgradient_shadow_rate",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_rates"
+      ],
+      "cost_min": 112322.72340367726,
+      "cost_max": 112462.31209445503,
+      "n_offspring": 9,
+      "offspring_by_origin": {
+        "expert_extra_presolve": 3,
+        "presolve_mutation": 2,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 9,
+      "population_size": 12,
+      "distinct_presolve": 10,
+      "distinct_artifact_ids": 6,
+      "artifact_ids": [
+        "additive_subgradient_shadow_rate",
+        "additive_subgradient_target_rate",
+        "projected_subgradient_shadow_rate",
+        "projected_subgradient_shadow_rate_v2",
+        "stochastic_shadow_price_backed_rate",
+        "stochastic_shadow_price_rates"
+      ],
+      "cost_min": 112322.72340367726,
+      "cost_max": 112382.56762534512,
+      "n_offspring": 11,
+      "offspring_by_origin": {
+        "expert_extra_presolve": 6,
+        "presolve_mutation": 1,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 10,
+      "population_size": 12,
+      "distinct_presolve": 9,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "additive_subgradient_shadow_rate",
+        "additive_subgradient_target_rate",
+        "projected_subgradient_shadow_rate",
+        "stochastic_shadow_price_backed_rate",
+        "subgradient_target_rate"
+      ],
+      "cost_min": 112319.00419694127,
+      "cost_max": 112326.05144417069,
+      "n_offspring": 9,
+      "offspring_by_origin": {
+        "expert_extra_presolve": 2,
+        "presolve_mutation": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 11,
+      "population_size": 12,
+      "distinct_presolve": 8,
+      "distinct_artifact_ids": 3,
+      "artifact_ids": [
+        "additive_subgradient_shadow_rate",
+        "additive_subgradient_target_rate",
+        "projected_subgradient_shadow_rate"
+      ],
+      "cost_min": 112319.00419694127,
+      "cost_max": 112325.7899532337,
+      "n_offspring": 11,
+      "offspring_by_origin": {
+        "expert_extra_presolve": 5,
+        "presolve_mutation": 2,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 12,
+      "population_size": 12,
+      "distinct_presolve": 7,
+      "distinct_artifact_ids": 4,
+      "artifact_ids": [
+        "adam_saa_fluid_target_rate",
+        "additive_subgradient_shadow_rate",
+        "additive_subgradient_target_rate",
+        "projected_subgradient_shadow_rate"
+      ],
+      "cost_min": 112313.48466987578,
+      "cost_max": 112322.72340367726,
+      "n_offspring": 16,
+      "offspring_by_origin": {
+        "presolve_mutation": 2,
+        "expert_extra_dispatch": 10,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 13,
+      "population_size": 12,
+      "distinct_presolve": 6,
+      "distinct_artifact_ids": 3,
+      "artifact_ids": [
+        "additive_subgradient_shadow_rate",
+        "additive_subgradient_target_rate",
+        "projected_subgradient_shadow_rate"
+      ],
+      "cost_min": 112313.48466987578,
+      "cost_max": 112314.4206555249,
+      "n_offspring": 9,
+      "offspring_by_origin": {
+        "expert_extra_dispatch": 5,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 14,
+      "population_size": 12,
+      "distinct_presolve": 6,
+      "distinct_artifact_ids": 3,
+      "artifact_ids": [
+        "additive_subgradient_shadow_rate",
+        "additive_subgradient_target_rate",
+        "projected_subgradient_shadow_rate"
+      ],
+      "cost_min": 112313.48466987578,
+      "cost_max": 112314.4206555249,
+      "n_offspring": 10,
+      "offspring_by_origin": {
+        "presolve_mutation": 2,
+        "expert_extra_dispatch": 4,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 15,
+      "population_size": 12,
+      "distinct_presolve": 6,
+      "distinct_artifact_ids": 3,
+      "artifact_ids": [
+        "additive_subgradient_shadow_rate",
+        "additive_subgradient_target_rate",
+        "projected_subgradient_shadow_rate"
+      ],
+      "cost_min": 112282.15137297031,
+      "cost_max": 112314.4206555249,
+      "n_offspring": 8,
+      "offspring_by_origin": {
+        "presolve_mutation": 1,
+        "expert_extra_dispatch": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 16,
+      "population_size": 12,
+      "distinct_presolve": 8,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "additive_subgradient_shadow_rate",
+        "additive_subgradient_target_rate",
+        "projected_subgradient_shadow_rate",
+        "stochastic_lagrangian_bid_per_demand",
+        "subgradient_capacity_target_rate"
+      ],
+      "cost_min": 112282.15137297031,
+      "cost_max": 113575.27209119766,
+      "n_offspring": 12,
+      "offspring_by_origin": {
+        "presolve_mutation": 3,
+        "expert_extra_dispatch": 5,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 17,
+      "population_size": 12,
+      "distinct_presolve": 8,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "additive_subgradient_target_rate",
+        "fluid_scenario_bid_prices",
+        "projected_subgradient_shadow_rate",
+        "stochastic_lagrangian_bid_per_demand",
+        "subgradient_capacity_target_rate"
+      ],
+      "cost_min": 112282.15137297031,
+      "cost_max": 113575.27209119766,
+      "n_offspring": 9,
+      "offspring_by_origin": {
+        "presolve_mutation": 2,
+        "expert_extra_dispatch": 3,
+        "dispatch_only_mutation": 4
+      }
+    },
+    {
+      "iteration": 18,
+      "population_size": 12,
+      "distinct_presolve": 7,
+      "distinct_artifact_ids": 5,
+      "artifact_ids": [
+        "additive_subgradient_target_rate",
+        "fluid_scenario_bid_prices",
+        "projected_subgradient_shadow_rate",
+        "stochastic_lagrangian_bid_per_demand",
+        "subgradient_capacity_target_rate"
+      ],
+      "cost_min": 112282.15137297031,
+      "cost_max": 113575.27209119766,
+      "n_offspring": 9,
+      "offspring_by_origin": {
+        "presolve_mutation": 2,
+        "expert_extra_dispatch": 3,
+        "dispatch_only_mutation": 4
+      }
+    }
+  ],
+  "early_stopping": {
+    "best_cost": 112282.15137297031,
+    "iterations_without_improvement": 2,
+    "best_objectives": {
+      "dispatch_time": 0.5012287949211895,
+      "presolve_time": 8.889939013728872
+    }
+  },
+  "population_ids": [
+    453,
+    462,
+    496,
+    517,
+    379,
+    382,
+    389,
+    472,
+    480,
+    488,
+    458,
+    516
+  ],
+  "checkpoint_index": [
+    {
+      "path": "checkpoints/00000001.json",
+      "sha256": "400d9331b6944297b5d38ce120f44a866b8e8bc7be122e06d632a41924c86a6e",
+      "iteration": 5,
+      "phase": "generation_complete",
+      "population_ids": [
+        94,
+        104,
+        30,
+        50,
+        106,
+        87,
+        88,
+        103,
+        66,
+        47
+      ]
+    },
+    {
+      "path": "checkpoints/00000002.json",
+      "sha256": "35c718a6c198a88413f073db3ef497c72653e9ddb93880e0a8dc689356d14254",
+      "iteration": 5,
+      "phase": "generation_complete",
+      "population_ids": [
+        94,
+        104,
+        30,
+        50,
+        106,
+        87,
+        88,
+        103,
+        66,
+        47
+      ]
+    },
+    {
+      "path": "checkpoints/00000003.json",
+      "sha256": "d054fbf7ef84deada1a7955ee313c2aba5472856e938f0f66cf1ebe928dbf5ca",
+      "iteration": 5,
+      "phase": "generation_complete",
+      "population_ids": [
+        94,
+        104,
+        30,
+        50,
+        106,
+        87,
+        88,
+        103,
+        66,
+        47
+      ]
+    },
+    {
+      "path": "checkpoints/00000004.json",
+      "sha256": "b017662d4f818bffff331f1a6543d477ec8f59cf8e1e4b7d2cc500c2fe281bba",
+      "iteration": 6,
+      "phase": "working",
+      "population_ids": [
+        124,
+        107,
+        94,
+        104,
+        112,
+        30,
+        134,
+        50,
+        106,
+        87,
+        88
+      ]
+    },
+    {
+      "path": "checkpoints/00000005.json",
+      "sha256": "f443c22cc0c04a8352bcfec79adcef5ae7f73f943ab61267e168288164675214",
+      "iteration": 6,
+      "phase": "working",
+      "population_ids": [
+        124,
+        107,
+        94,
+        104,
+        112,
+        30,
+        134,
+        50,
+        106,
+        87,
+        88
+      ]
+    },
+    {
+      "path": "checkpoints/00000006.json",
+      "sha256": "ddedff48e73c831def911531037f45209c071d146afa36a42e46ed471270d602",
+      "iteration": 6,
+      "phase": "generation_complete",
+      "population_ids": [
+        124,
+        107,
+        94,
+        104,
+        112,
+        30,
+        134,
+        50,
+        106,
+        87,
+        88
+      ]
+    },
+    {
+      "path": "checkpoints/00000007.json",
+      "sha256": "1ca9d5bffba9bee7986a27075e6b5126c044558ec963982f6173881d7b036ff3",
+      "iteration": 7,
+      "phase": "working",
+      "population_ids": [
+        162,
+        146,
+        124,
+        107,
+        144,
+        153,
+        94,
+        104,
+        112,
+        30,
+        134,
+        50
+      ]
+    },
+    {
+      "path": "checkpoints/00000008.json",
+      "sha256": "aa2f214cc6cb17a248078431d282425603c0a12caa10c5f4bb43dcfa04632cc7",
+      "iteration": 7,
+      "phase": "working",
+      "population_ids": [
+        162,
+        146,
+        124,
+        107,
+        144,
+        153,
+        94,
+        104,
+        112,
+        30,
+        134,
+        50
+      ]
+    },
+    {
+      "path": "checkpoints/00000009.json",
+      "sha256": "8d9111c44684863add17a1eb8424bc6d28a3d01f3cf773e5547a50581af2e9ff",
+      "iteration": 7,
+      "phase": "working",
+      "population_ids": [
+        162,
+        146,
+        124,
+        107,
+        144,
+        153,
+        94,
+        104,
+        112,
+        30,
+        134,
+        50
+      ]
+    },
+    {
+      "path": "checkpoints/00000010.json",
+      "sha256": "66616f30000991e4234f5fd1a66d1aadc7a5100f10179c64e9b04cddebc6e607",
+      "iteration": 7,
+      "phase": "generation_complete",
+      "population_ids": [
+        162,
+        146,
+        124,
+        107,
+        144,
+        153,
+        94,
+        104,
+        112,
+        30,
+        134,
+        50
+      ]
+    },
+    {
+      "path": "checkpoints/00000011.json",
+      "sha256": "8dccb0e8d7e03759e9c03a5d204fa2d869eee92104c163692d0878db47496316",
+      "iteration": 8,
+      "phase": "working",
+      "population_ids": [
+        202,
+        162,
+        203,
+        146,
+        172,
+        124,
+        175,
+        107,
+        144,
+        178,
+        153,
+        94
+      ]
+    },
+    {
+      "path": "checkpoints/00000012.json",
+      "sha256": "c5c82df017ccb18418dd86505dbca3620269599ef62cfe67d2ff3b9e5d1cc23b",
+      "iteration": 8,
+      "phase": "working",
+      "population_ids": [
+        202,
+        162,
+        203,
+        146,
+        172,
+        124,
+        175,
+        107,
+        144,
+        178,
+        153,
+        94
+      ]
+    },
+    {
+      "path": "checkpoints/00000013.json",
+      "sha256": "af8cd54dca6a3cf36386db9a7c216687a1725860738a6af9428f5b303b96a592",
+      "iteration": 8,
+      "phase": "working",
+      "population_ids": [
+        202,
+        162,
+        203,
+        146,
+        172,
+        124,
+        175,
+        107,
+        144,
+        178,
+        153,
+        94
+      ]
+    },
+    {
+      "path": "checkpoints/00000014.json",
+      "sha256": "f6be697f75deb3e3f4096a0f827b6cb2cfb9b65e3cc570a842cbdd37afc76a31",
+      "iteration": 8,
+      "phase": "generation_complete",
+      "population_ids": [
+        202,
+        162,
+        203,
+        146,
+        172,
+        124,
+        175,
+        107,
+        144,
+        178,
+        153,
+        94
+      ]
+    },
+    {
+      "path": "checkpoints/00000015.json",
+      "sha256": "bf39f4591a626c05a13a9fbad228c4eb8722e4fd7ec96a04096fc6f1b508b69c",
+      "iteration": 9,
+      "phase": "working",
+      "population_ids": [
+        202,
+        162,
+        222,
+        203,
+        146,
+        172,
+        124,
+        175,
+        107,
+        144,
+        178,
+        216
+      ]
+    },
+    {
+      "path": "checkpoints/00000016.json",
+      "sha256": "b208436f625e1b85b6f48ccae06e56cb6e992da2977841b038c448805b3d45c1",
+      "iteration": 9,
+      "phase": "working",
+      "population_ids": [
+        202,
+        162,
+        222,
+        203,
+        146,
+        172,
+        124,
+        175,
+        107,
+        144,
+        178,
+        216
+      ]
+    },
+    {
+      "path": "checkpoints/00000017.json",
+      "sha256": "f31619ff789e779bbbd596377b1922378ee1e2e2923384875310c86c28f3db96",
+      "iteration": 9,
+      "phase": "working",
+      "population_ids": [
+        202,
+        162,
+        222,
+        203,
+        146,
+        172,
+        124,
+        175,
+        107,
+        144,
+        178,
+        216
+      ]
+    },
+    {
+      "path": "checkpoints/00000018.json",
+      "sha256": "63131b72b9a740a5fd417d88fa8455c0dc81ad8486954e2b3bdbe3f6f7f4d695",
+      "iteration": 9,
+      "phase": "generation_complete",
+      "population_ids": [
+        202,
+        162,
+        222,
+        203,
+        146,
+        172,
+        124,
+        175,
+        107,
+        144,
+        178,
+        216
+      ]
+    },
+    {
+      "path": "checkpoints/00000019.json",
+      "sha256": "3bf0e74649f02bd165cf9a3297080315e42a4c3769f7943ae6cac498554cb1c0",
+      "iteration": 10,
+      "phase": "working",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        146,
+        262,
+        308,
+        263,
+        172,
+        124,
+        175
+      ]
+    },
+    {
+      "path": "checkpoints/00000020.json",
+      "sha256": "096ef3128a2811fe2b623188c1212e2e7ea033f5e8944275c473bd4419b14e7b",
+      "iteration": 10,
+      "phase": "working",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        146,
+        262,
+        308,
+        263,
+        172,
+        124,
+        175
+      ]
+    },
+    {
+      "path": "checkpoints/00000021.json",
+      "sha256": "253be2de9055abe8000f6331d3257492a5d9852d0ef2be24e30ba49499938d31",
+      "iteration": 10,
+      "phase": "working",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        146,
+        262,
+        308,
+        263,
+        172,
+        124,
+        175
+      ]
+    },
+    {
+      "path": "checkpoints/00000022.json",
+      "sha256": "48545bb73b20ee1f8f39dc90ae90b9412f70b45f5a3c545e2e7189c8264565af",
+      "iteration": 10,
+      "phase": "generation_complete",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        146,
+        262,
+        308,
+        263,
+        172,
+        124,
+        175
+      ]
+    },
+    {
+      "path": "checkpoints/00000023.json",
+      "sha256": "e986e824d5bceb44c302e5333c45fcbd6584d556846c8a0b3ac65173825a9427",
+      "iteration": 11,
+      "phase": "working",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        312,
+        146,
+        361,
+        363,
+        262,
+        334,
+        308
+      ]
+    },
+    {
+      "path": "checkpoints/00000024.json",
+      "sha256": "b5dc6291b1f243082e9cac6afc45f30788b145ef6e9d1c513704893d5369ac2a",
+      "iteration": 11,
+      "phase": "working",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        312,
+        146,
+        361,
+        363,
+        262,
+        334,
+        308
+      ]
+    },
+    {
+      "path": "checkpoints/00000025.json",
+      "sha256": "ee98464fdedb347c90bd36ca42a7d15f43a6a118b9a48c4e2dfa10b52b32f5ed",
+      "iteration": 11,
+      "phase": "working",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        312,
+        146,
+        361,
+        363,
+        262,
+        334,
+        308
+      ]
+    },
+    {
+      "path": "checkpoints/00000026.json",
+      "sha256": "d5a94b133abdfcc96ada24b50af01a8fb7cacc37aabce3d34e6d76ae93b76415",
+      "iteration": 11,
+      "phase": "generation_complete",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        312,
+        146,
+        361,
+        363,
+        262,
+        334,
+        308
+      ]
+    },
+    {
+      "path": "checkpoints/00000027.json",
+      "sha256": "3662c1d155366e269e42e0ed622a3165272d9882569f4cd1972683feea8f805b",
+      "iteration": 11,
+      "phase": "generation_complete",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        312,
+        146,
+        361,
+        363,
+        262,
+        334,
+        308
+      ]
+    },
+    {
+      "path": "checkpoints/00000028.json",
+      "sha256": "08c6f3087b151bd077380322664f5ea6ac2ec42ab9a746ec2b8be8b473b89414",
+      "iteration": 11,
+      "phase": "generation_complete",
+      "population_ids": [
+        278,
+        202,
+        162,
+        222,
+        203,
+        312,
+        146,
+        361,
+        363,
+        262,
+        334,
+        308
+      ]
+    },
+    {
+      "path": "checkpoints/00000029.json",
+      "sha256": "4848b68dcc80ace4c990ce5f67988321ddd5b92289dbc60b8546209ef53784c9",
+      "iteration": 12,
+      "phase": "working",
+      "population_ids": [
+        381,
+        378,
+        379,
+        383,
+        382,
+        389,
+        377,
+        380,
+        384,
+        278,
+        370,
+        202
+      ]
+    },
+    {
+      "path": "checkpoints/00000030.json",
+      "sha256": "c42f8fa0f03a1ac22862f3116a39ae59f911bcf08c4927eea0d1ae1f6ccdf9b1",
+      "iteration": 12,
+      "phase": "working",
+      "population_ids": [
+        381,
+        378,
+        379,
+        383,
+        382,
+        389,
+        377,
+        380,
+        384,
+        278,
+        370,
+        202
+      ]
+    },
+    {
+      "path": "checkpoints/00000031.json",
+      "sha256": "10c2b8b274695811709556c6ac10dc2d88426b81fb6e8de26ab2b7df8973cc05",
+      "iteration": 12,
+      "phase": "working",
+      "population_ids": [
+        381,
+        378,
+        379,
+        383,
+        382,
+        389,
+        377,
+        380,
+        384,
+        278,
+        370,
+        202
+      ]
+    },
+    {
+      "path": "checkpoints/00000032.json",
+      "sha256": "361e6f218a05c97c772ffb26bfb99231eb738babcbd53cb9ab35f6a4b5d78cd3",
+      "iteration": 12,
+      "phase": "generation_complete",
+      "population_ids": [
+        381,
+        378,
+        379,
+        383,
+        382,
+        389,
+        377,
+        380,
+        384,
+        278,
+        370,
+        202
+      ]
+    },
+    {
+      "path": "checkpoints/00000033.json",
+      "sha256": "d0900639fdbc3b6f873b576e14cfe8d3778d84658f5a2d94e80f5558bf077efe",
+      "iteration": 13,
+      "phase": "working",
+      "population_ids": [
+        381,
+        378,
+        379,
+        410,
+        383,
+        382,
+        389,
+        377,
+        405,
+        380,
+        384,
+        404
+      ]
+    },
+    {
+      "path": "checkpoints/00000034.json",
+      "sha256": "f2caf1ff8fe4ff035cbb562da88b0f43b31c958548853e9eaec687ac86df02db",
+      "iteration": 13,
+      "phase": "working",
+      "population_ids": [
+        381,
+        378,
+        379,
+        410,
+        383,
+        382,
+        389,
+        377,
+        405,
+        380,
+        384,
+        404
+      ]
+    },
+    {
+      "path": "checkpoints/00000035.json",
+      "sha256": "3b2ec7a48c68f024ee955db44a73b2440dc539fe1b09b96117503ae9db39643d",
+      "iteration": 13,
+      "phase": "working",
+      "population_ids": [
+        381,
+        378,
+        379,
+        410,
+        383,
+        382,
+        389,
+        377,
+        405,
+        380,
+        384,
+        404
+      ]
+    },
+    {
+      "path": "checkpoints/00000036.json",
+      "sha256": "7a0cec1e548196d7ca1ee9c3fc2bbe519c981986bfc6ac9f841d316dac302b19",
+      "iteration": 13,
+      "phase": "generation_complete",
+      "population_ids": [
+        381,
+        378,
+        379,
+        410,
+        383,
+        382,
+        389,
+        377,
+        405,
+        380,
+        384,
+        404
+      ]
+    },
+    {
+      "path": "checkpoints/00000037.json",
+      "sha256": "1a7578060e82d4fbb5c26d2b205c5e9eb58d9bd9c214914bb4bd5836b892fde2",
+      "iteration": 14,
+      "phase": "working",
+      "population_ids": [
+        381,
+        378,
+        379,
+        427,
+        410,
+        383,
+        382,
+        389,
+        377,
+        405,
+        380,
+        384
+      ]
+    },
+    {
+      "path": "checkpoints/00000038.json",
+      "sha256": "6920c7c78e407da1b9032d27580b547020d001d23a24bd272d6fa35e3b6f02ee",
+      "iteration": 14,
+      "phase": "working",
+      "population_ids": [
+        381,
+        378,
+        379,
+        427,
+        410,
+        383,
+        382,
+        389,
+        377,
+        405,
+        380,
+        384
+      ]
+    },
+    {
+      "path": "checkpoints/00000039.json",
+      "sha256": "d1698834779d7d498b2d56e572469e6ea498ffa21f729b574e02a6e82cde20ab",
+      "iteration": 14,
+      "phase": "working",
+      "population_ids": [
+        381,
+        378,
+        379,
+        427,
+        410,
+        383,
+        382,
+        389,
+        377,
+        405,
+        380,
+        384
+      ]
+    },
+    {
+      "path": "checkpoints/00000040.json",
+      "sha256": "5ffd23ee4219598d67a9ffee8ad44dee6dea4072fa7452e0a3b128b85cfa8805",
+      "iteration": 14,
+      "phase": "generation_complete",
+      "population_ids": [
+        381,
+        378,
+        379,
+        427,
+        410,
+        383,
+        382,
+        389,
+        377,
+        405,
+        380,
+        384
+      ]
+    },
+    {
+      "path": "checkpoints/00000041.json",
+      "sha256": "c4eb10d43a948b5325d8e661b56260a2b470cadd1866c1e9cdb45b1c705bc8e1",
+      "iteration": 15,
+      "phase": "working",
+      "population_ids": [
+        453,
+        381,
+        378,
+        379,
+        427,
+        410,
+        383,
+        382,
+        389,
+        380,
+        377,
+        405
+      ]
+    },
+    {
+      "path": "checkpoints/00000042.json",
+      "sha256": "d4d084177284b9a9ee8cac96cc1c94bdb825892a0255c08a6516249ca839237e",
+      "iteration": 15,
+      "phase": "working",
+      "population_ids": [
+        453,
+        381,
+        378,
+        379,
+        427,
+        410,
+        383,
+        382,
+        389,
+        380,
+        377,
+        405
+      ]
+    },
+    {
+      "path": "checkpoints/00000043.json",
+      "sha256": "a24fd558e96eb7cfca304b12329d93992726d38f44743d77e9909d2859ebebab",
+      "iteration": 15,
+      "phase": "generation_complete",
+      "population_ids": [
+        453,
+        381,
+        378,
+        379,
+        427,
+        410,
+        383,
+        382,
+        389,
+        380,
+        377,
+        405
+      ]
+    },
+    {
+      "path": "checkpoints/00000044.json",
+      "sha256": "c84926e64b4a2ad9b8b27305c55580e19d210b3b088b81d2d27872bd5468ac01",
+      "iteration": 15,
+      "phase": "generation_complete",
+      "population_ids": [
+        453,
+        381,
+        378,
+        379,
+        427,
+        410,
+        383,
+        382,
+        389,
+        380,
+        377,
+        405
+      ]
+    },
+    {
+      "path": "checkpoints/00000045.json",
+      "sha256": "7821e80a6be36bf17ac4394f9b3070f73d1c82b650ed59b0dcc7e1b4f9cd86cc",
+      "iteration": 15,
+      "phase": "generation_complete",
+      "population_ids": [
+        453,
+        381,
+        378,
+        379,
+        427,
+        410,
+        383,
+        382,
+        389,
+        380,
+        377,
+        405
+      ]
+    },
+    {
+      "path": "checkpoints/00000046.json",
+      "sha256": "fbce70768c4e4c37927833c787c3fe44db4402d6f0526fe52ad8bf9e5492c0cf",
+      "iteration": 16,
+      "phase": "working",
+      "population_ids": [
+        453,
+        462,
+        477,
+        381,
+        379,
+        427,
+        383,
+        382,
+        389,
+        472,
+        480,
+        458
+      ]
+    },
+    {
+      "path": "checkpoints/00000047.json",
+      "sha256": "758e983c28be148198eaf16d0cec137c78eb3f33b71026842dd5b585bcede223",
+      "iteration": 16,
+      "phase": "working",
+      "population_ids": [
+        453,
+        462,
+        477,
+        381,
+        379,
+        427,
+        383,
+        382,
+        389,
+        472,
+        480,
+        458
+      ]
+    },
+    {
+      "path": "checkpoints/00000048.json",
+      "sha256": "590201c13e900cc1dca42c24067f2dc6e1a020cfce2ec5dc1f76616afeb4b51b",
+      "iteration": 16,
+      "phase": "working",
+      "population_ids": [
+        453,
+        462,
+        477,
+        381,
+        379,
+        427,
+        383,
+        382,
+        389,
+        472,
+        480,
+        458
+      ]
+    },
+    {
+      "path": "checkpoints/00000049.json",
+      "sha256": "56856889e6c71a0fcfb611c4369fcc1b1fd4320ffa062124a80843f07dbd17bc",
+      "iteration": 16,
+      "phase": "generation_complete",
+      "population_ids": [
+        453,
+        462,
+        477,
+        381,
+        379,
+        427,
+        383,
+        382,
+        389,
+        472,
+        480,
+        458
+      ]
+    },
+    {
+      "path": "checkpoints/00000050.json",
+      "sha256": "07b6721dd9775e4c7e37270a7f93a5eb4394559c845ae9edb7373413e2741c26",
+      "iteration": 17,
+      "phase": "working",
+      "population_ids": [
+        453,
+        462,
+        496,
+        379,
+        427,
+        382,
+        389,
+        493,
+        472,
+        480,
+        488,
+        458
+      ]
+    },
+    {
+      "path": "checkpoints/00000051.json",
+      "sha256": "b9a4bded1b0c84304d86568704fa3381e00390405c7287cf882b7e54efc24162",
+      "iteration": 17,
+      "phase": "working",
+      "population_ids": [
+        453,
+        462,
+        496,
+        379,
+        427,
+        382,
+        389,
+        493,
+        472,
+        480,
+        488,
+        458
+      ]
+    },
+    {
+      "path": "checkpoints/00000052.json",
+      "sha256": "cffb385bd5bd888ced6013da66d1201d05c83701fdb441ced6b2e66994dff8f5",
+      "iteration": 17,
+      "phase": "working",
+      "population_ids": [
+        453,
+        462,
+        496,
+        379,
+        427,
+        382,
+        389,
+        493,
+        472,
+        480,
+        488,
+        458
+      ]
+    },
+    {
+      "path": "checkpoints/00000053.json",
+      "sha256": "38f32f0f84b0e01bcf0a3b1ab6027080c4fb9e252e66c663a8e37500fbb1aeab",
+      "iteration": 17,
+      "phase": "generation_complete",
+      "population_ids": [
+        453,
+        462,
+        496,
+        379,
+        427,
+        382,
+        389,
+        493,
+        472,
+        480,
+        488,
+        458
+      ]
+    },
+    {
+      "path": "checkpoints/00000054.json",
+      "sha256": "e27b115699afa0d610116da02b4e26691c2766eda97160806a8ad2fba9bf295c",
+      "iteration": 18,
+      "phase": "working",
+      "population_ids": [
+        453,
+        462,
+        496,
+        517,
+        379,
+        382,
+        389,
+        472,
+        480,
+        488,
+        458,
+        516
+      ]
+    },
+    {
+      "path": "checkpoints/00000055.json",
+      "sha256": "e1666c5b597a496a4767705243323db3217880c1e80812ecedd8835aca64487e",
+      "iteration": 18,
+      "phase": "working",
+      "population_ids": [
+        453,
+        462,
+        496,
+        517,
+        379,
+        382,
+        389,
+        472,
+        480,
+        488,
+        458,
+        516
+      ]
+    },
+    {
+      "path": "checkpoints/00000056.json",
+      "sha256": "c61561703a68ba9aec285b3e16c5d322416f5ee0f13b816a52630b3bfa0165f0",
+      "iteration": 18,
+      "phase": "working",
+      "population_ids": [
+        453,
+        462,
+        496,
+        517,
+        379,
+        382,
+        389,
+        472,
+        480,
+        488,
+        458,
+        516
+      ]
+    },
+    {
+      "path": "checkpoints/00000057.json",
+      "sha256": "9a655db5fe0861995bfe1cd88cfb82670840dfb9dca32f31ef4aecd77b3ab807",
+      "iteration": 18,
+      "phase": "generation_complete",
+      "population_ids": [
+        453,
+        462,
+        496,
+        517,
+        379,
+        382,
+        389,
+        472,
+        480,
+        488,
+        458,
+        516
+      ]
+    }
+  ],
+  "status": {
+    "state": "completed",
+    "updated_at": "2026-11-16T23:32:37.358212+00:00",
+    "error": null,
+    "attempt_id": "20261116T221444-8521abbb"
+  }
+}

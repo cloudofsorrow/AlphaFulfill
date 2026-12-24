@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-11T21:09:32",
+  "tags": [
+    {
+      "id": "tighten-dual-convergence",
+      "status": "deactivated",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "提高资源价格对偶拟合的收敛精度",
+      "instruction": "在 presolve.py 的 _ne_fit 与 presolve() 外层循环中收紧收敛：把外层 presolve() 的 `for _ in range(5)` 增至 range(8)，内层 _ne_fit 的 sweeps 上限从 `max(3, min(10, int(700000/work)))` 提到 `max(3, min(14, int(1000000/work)))`，并把收敛门槛从 `largest_change <= max(1e-10, 0.008 * temperature)` 收紧到 `max(1e-12, 0.003 * temperature)`。保留收敛即提前 break 的逻辑（_ne_fit 与 presolve() 外层 `if not added: break`），确保价格收敛后不再无谓耗时；若 presolve_time 明显上升导致 evaluate_pair 逼近 300s 超时，优先以更多 sweeps 换取价格收敛而非新增更多 item/面。",
+      "rationale": "最优个体 regret=1.00376（仅 0.376% 高于 DLP 下界），剩余 gap 主要来自机会成本模型的一阶线性近似误差。当前 _ne_fit 的坐标上升 sweeps 被 min(10, int(700000/work)) 封顶、外层仅迭代 5 次，资源价格可能未收敛到运输对偶最优，导致机会成本系统性偏差。提高收敛精度是直接、低风险、纯针对 cost 的手段；用提前 break 控制耗时避免触达 300s 评估超时。",
+      "created_at": "2026-12-07",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-07T04:51:33",
+      "deactivated_by": "checker:gpt-6.1-sol",
+      "deactivation_reason": "Uses eight outer iterations, the requested increased sweep budget, and the tighter convergence tolerance while preserving early exits.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-07T04:07:09",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "在 presolve.py 的 _ne_fit 与 presolve() 外层循环中收紧收敛：把外层 presolve() 的 `for _ in range(5)` 增至 range(8)，内层 _ne_fit 的 sweeps 上限从 `max(3, min(10, int(700000/work)))` 提到 `max(3, min(14, int(1000000/work)))`，并把收敛门槛从 `largest_change <= max(1e-10, 0.008 * temperature)` 收紧到 `max(1e-12, 0.003 * temperature)`。保留收敛即提前 break 的逻辑（_ne_fit 与 presolve() 外层 `if not added: break`），确保价格收敛后不再无谓耗时；若 presolve_time 明显上升导致 evaluate_pair 逼近 300s 超时，优先以更多 sweeps 换取价格收敛而非新增更多 item/面。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-07T04:51:33",
+          "by": "checker:gpt-6.1-sol",
+          "reason": "Uses eight outer iterations, the requested increased sweep budget, and the tighter convergence tolerance while preserving early exits."
+        }
+      ]
+    },
+    {
+      "id": "cache-envelope-decode",
+      "status": "deactivated",
+      "scope": "dispatch",
+      "severity": "medium",
+      "title": "缓存信封解码，削减每次到达的重复 blob 解析",
+      "instruction": "在 dispatch.py 的 dispatch() 与 _jie_opportunities 中，把只依赖 artifact 的逐面解码与依赖当前 S 的求值分离：对每个 item 的 record，一次性解析出 (facilities, price_unit, mean_unit, noise_unit, per-face prices 列表, per-face mean_word, per-face deviation_words)，在 dispatch() 内按 item 建 dict 缓存（例如局部变量 models 旁再建 decode_cache），后续每次到达对同一 item 复用该解码；`inventory_term = sum(price[g] * S[facilities[g], item])` 与 `V(s)-V(s-e_g)` 有限差分仍须每单用当前 S 现算。缓存只能存 artifact 的确定性解码（不含 S、不含跨订单状态），遵守 R2 不跨订单泄漏信息。不要用模块级可变全局缓存。",
+      "rationale": "最优个体 dispatch_time=6.48s，是 id=18(0.50s)/id=62(0.58s) 的约 13 倍，主要成本是每到达、每 item 都重新解析整段 blob（F 面 × (G+1+B) 个 word）。这使 g003–g005 多个更复杂的 presolve 变异（bellman_network_values、online_pooled_values、pooled_online_values 等）因 evaluate_pair 超过 300s 被判 all_attempts_crashed，可能更优的模型根本没被评估。降 dispatch 时间可让 presolve 在相同超时预算内容纳更多面（更精确的联合库存包络）从而间接降 cost，同时直接服务 g015 的缩短时间目标。",
+      "created_at": "2026-12-07",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-08T16:35:37",
+      "deactivated_by": "checker:gpt-6.1-sol",
+      "deactivation_reason": "Uses a call-local per-item decode cache separate from current-inventory continuation evaluations, with no shared mutable state.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-07T04:07:09",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "在 dispatch.py 的 dispatch() 与 _jie_opportunities 中，把只依赖 artifact 的逐面解码与依赖当前 S 的求值分离：对每个 item 的 record，一次性解析出 (facilities, price_unit, mean_unit, noise_unit, per-face prices 列表, per-face mean_word, per-face deviation_words)，在 dispatch() 内按 item 建 dict 缓存（例如局部变量 models 旁再建 decode_cache），后续每次到达对同一 item 复用该解码；`inventory_term = sum(price[g] * S[facilities[g], item])` 与 `V(s)-V(s-e_g)` 有限差分仍须每单用当前 S 现算。缓存只能存 artifact 的确定性解码（不含 S、不含跨订单状态），遵守 R2 不跨订单泄漏信息。不要用模块级可变全局缓存。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-08T16:35:37",
+          "by": "checker:gpt-6.1-sol",
+          "reason": "Uses a call-local per-item decode cache separate from current-inventory continuation evaluations, with no shared mutable state."
+        }
+      ]
+    },
+    {
+      "id": "tilt-faces-to-high-impact",
+      "status": "deactivated",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "向高 impact item 倾斜面预算而非均摊",
+      "instruction": "在 presolve.py 的面预算分配段（specifications 按 -impact 排序后、available=224000 字节预算与 44 次加面循环），把高 impact item 的初始 faces 从统一 4 提升：对排序后前 1/3 的 specification 设 faces=8，中间 1/3 设 faces=4，末尾 1/3 设 faces=2；44 次加面循环改为按 impact 降序优先给高 impact item 加面（每轮给 impact 最高的、stride 仍装得下的 item 加 1 面）而非遍历均摊。整体仍受 available 字节预算约束，低 impact item 可以少面或直接不入选。",
+      "rationale": "机会成本在高库存区的非线性（分片线性包络的转折）越粗，稀缺物品边际价值偏差越大。当前每 item 初始 faces=4 再逐面均摊，导致高稀缺度/高 impact item 的面数与其价值不成比例。稀缺物品的联合库存包络面数不足会直接放大其机会成本误差，是 0.376% gap 的可压缩成分。倾斜面预算在相同字节预算下让边际价值最敏感的物品更准。",
+      "created_at": "2026-12-07",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-07T04:51:33",
+      "deactivated_by": "checker:gpt-6.1-sol",
+      "deactivation_reason": "Uses impact-ranked 8/4/2 initial face budgets and impact-first refinement subject to byte and useful-face limits.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-07T04:07:09",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "在 presolve.py 的面预算分配段（specifications 按 -impact 排序后、available=224000 字节预算与 44 次加面循环），把高 impact item 的初始 faces 从统一 4 提升：对排序后前 1/3 的 specification 设 faces=8，中间 1/3 设 faces=4，末尾 1/3 设 faces=2；44 次加面循环改为按 impact 降序优先给高 impact item 加面（每轮给 impact 最高的、stride 仍装得下的 item 加 1 面）而非遍历均摊。整体仍受 available 字节预算约束，低 impact item 可以少面或直接不入选。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-07T04:51:33",
+          "by": "checker:gpt-6.1-sol",
+          "reason": "Uses impact-ranked 8/4/2 initial face budgets and impact-first refinement subject to byte and useful-face limits."
+        }
+      ]
+    },
+    {
+      "id": "enable-online-bellman-full-horizon",
+      "status": "deactivated",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "为满 horizon(T=10000) 启用 online Bellman 表",
+      "instruction": "在 presolve.py 的 kind 选择段中放宽 horizon 门控：把 scalar 分支的 `1 <= horizon <= 8000` 改为 `1 <= horizon <= 20000`（其工作量 horizon*(cap+1) 已由 `dp_work <= 5000000` 真正约束，T=10000 且 cap 很小时几乎免费）；把 joint 分支的 `1 <= horizon <= 5000` 改为 `1 <= horizon <= 10000`，保留 `state_count <= 128` 与 `dp_work <= 10000000` 作为真实门限；当某 item 的 joint 表 dp_work 超预算时，用更稀疏的 times 快照网格（减少 len(times)）而非整体放弃该表。务必保持 scalar 表存边际值（dispatch 直接查表）、joint 表存原值（dispatch 做 stock 维有限差分）的既有语义不变。",
+      "rationale": "全部 20 个训练实例 T=10000，而当前 scalar 门控 horizon<=8000、joint 门控 horizon<=5000，两个条件恒为假，导致 online_joint_values_v2 的头号创新（online Bellman 表）对所有 item 都是死代码，实际全部退回 envelope 的线性时间缩放 h*mean+sqrt(h)*noise。Bellman 递归 V_h=V_{h-1}+E[(R−Delta V_{h-1})_+] 能精确捕捉延续价值的非线性时间依赖，尤其在库存接近耗尽、每单位边际价值随 h 急剧上升时比线性近似更准。g005→g011 的收益来自分层面预算与对偶收敛，时间感知仍是未利用的潜力；启用后应能进一步压缩 0.317% 的 gap。",
+      "created_at": "2026-12-08",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-09T16:46:11",
+      "deactivated_by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivation_reason": "superseded by saturate-envelope-horizon-mean",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-08T19:12:18",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "在 presolve.py 的 kind 选择段中放宽 horizon 门控：把 scalar 分支的 `1 <= horizon <= 8000` 改为 `1 <= horizon <= 20000`（其工作量 horizon*(cap+1) 已由 `dp_work <= 5000000` 真正约束，T=10000 且 cap 很小时几乎免费）；把 joint 分支的 `1 <= horizon <= 5000` 改为 `1 <= horizon <= 10000`，保留 `state_count <= 128` 与 `dp_work <= 10000000` 作为真实门限；当某 item 的 joint 表 dp_work 超预算时，用更稀疏的 times 快照网格（减少 len(times)）而非整体放弃该表。务必保持 scalar 表存边际值（dispatch 直接查表）、joint 表存原值（dispatch 做 stock 维有限差分）的既有语义不变。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-09T16:46:11",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "reason": "superseded by saturate-envelope-horizon-mean"
+        }
+      ]
+    },
+    {
+      "id": "densify-bellman-time-stock-grid",
+      "status": "deactivated",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "加密 Bellman 表的早期时间与局部库存网格",
+      "instruction": "在 Bellman 表启用后，把 times 网格在 h 较小处加密：固定点从 {1,2,3,4,6,8} 扩展为 {1..16, 24, 32, 48, 64}，再叠加现有 power 网格 horizon**(a/21) 覆盖尾部；同时把 nodes（scalar）或 caps 网格在“当前库存附近”加密：加入 {n-1, n, n+1}（n=当前库存，受 cap 上界约束），使 dispatch 的库存 bracket / 有限差分在策略实际运作的库存水平处局部更准。总字节与 dp_work 仍受既有 available 与 dp_work_remaining 预算约束，超出时优先保留小 h 与局部库存节点、削减尾部节点。",
+      "rationale": "延续价值的曲率集中在 h→0（剩余期短时每单位边际价值陡升）与当前库存水平附近（策略在此处做有限差分/插值）。当前 times 仅有 {1,2,3,4,6,8}+power 网格，早期 h 与局部库存分辨率不足，会让机会成本在这些敏感区产生插值偏差。加密这两处网格以几乎零额外字节换取更准的边际价值，直接服务降 cost。",
+      "created_at": "2026-12-08",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-09T16:46:11",
+      "deactivated_by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivation_reason": "superseded by saturate-envelope-horizon-mean",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-08T19:12:18",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "在 Bellman 表启用后，把 times 网格在 h 较小处加密：固定点从 {1,2,3,4,6,8} 扩展为 {1..16, 24, 32, 48, 64}，再叠加现有 power 网格 horizon**(a/21) 覆盖尾部；同时把 nodes（scalar）或 caps 网格在“当前库存附近”加密：加入 {n-1, n, n+1}（n=当前库存，受 cap 上界约束），使 dispatch 的库存 bracket / 有限差分在策略实际运作的库存水平处局部更准。总字节与 dp_work 仍受既有 available 与 dp_work_remaining 预算约束，超出时优先保留小 h 与局部库存节点、削减尾部节点。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-09T16:46:11",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "reason": "superseded by saturate-envelope-horizon-mean"
+        }
+      ]
+    },
+    {
+      "id": "cache-envelope-static-arrays",
+      "status": "deactivated",
+      "scope": "dispatch",
+      "severity": "medium",
+      "title": "缓存信封静态数组，只按到达重算 h 相关项",
+      "instruction": "在 dispatch.py 的 _oj_opportunity（envelope 分支）中，把只依赖 artifact 的浮点数组 prices(=words[:,:G]*units[0])、means(=words[:,G]*units[1])、deviations(=(words[:,G+1:]-32768)*units[2]) 的 np.frombuffer 解码与乘算结果按 item 缓存（在 dispatch() 的 models 解析处旁建 decode_cache，key 为 item，不存 S、不存跨订单状态，遵守 R2）；每次到达只重算 h 相关量 target=h*means、spread=sqrt(h)*deviations、intercepts、planes=(prices@stocks)[:,None]+intercepts、original=min(planes,axis=0) 与对每个可用 facility 的 depleted 有限差分。避免每到达、每 item 重复 np.frombuffer/reshape/astype(float) 分配。",
+      "rationale": "当前 dispatch 每到达、每 item 都重新 frombuffer+reshape+astype 并重算 prices/means/deviations，这些量只依赖 artifact 不依赖 S/h，是纯浪费。最优个体 dispatch_time=1.836s，其中信封解码是主要开销；缓存静态数组可在同 cost 下进一步压缩 dispatch_time（g005 的 cache-envelope-decode 已把 6.48s 降到 ~1.8s，但当前实现仍无真正缓存）。此改动只改运行时，不改变机会成本数值，cost 保持不变。",
+      "created_at": "2026-12-08",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-09T16:46:11",
+      "deactivated_by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivation_reason": "superseded by g015 re-review (2026-12-09)",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-08T22:42:31",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "在 dispatch.py 的 _oj_opportunity（envelope 分支）中，把只依赖 artifact 的浮点数组 prices(=words[:,:G]*units[0])、means(=words[:,G]*units[1])、deviations(=(words[:,G+1:]-32768)*units[2]) 的 np.frombuffer 解码与乘算结果按 item 缓存（在 dispatch() 的 models 解析处旁建 decode_cache，key 为 item，不存 S、不存跨订单状态，遵守 R2）；每次到达只重算 h 相关量 target=h*means、spread=sqrt(h)*deviations、intercepts、planes=(prices@stocks)[:,None]+intercepts、original=min(planes,axis=0) 与对每个可用 facility 的 depleted 有限差分。避免每到达、每 item 重复 np.frombuffer/reshape/astype(float) 分配。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-09T16:46:11",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "reason": "superseded by g015 re-review (2026-12-09)"
+        }
+      ]
+    },
+    {
+      "id": "bound-envelope-faces-and-sweeps",
+      "status": "deactivated",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "收紧面预算与对偶迭代以缩短 presolve",
+      "instruction": "在 presolve.py 的面分配与对偶拟合段，把 target_faces 上限从 (64,48,32) 降到 (40,28,20)，并把 _ov_fit 的坐标上升 sweeps 上限与 presolve 外层迭代次数下调约 1/3（保留 largest_change<=convergence_tolerance 的提前 break）。对 high-impact item 仍可保留较多面，但整体面数与迭代以 presolve_time <= 3s/instance 为准绳；若某 item 的 envelope 降面后机会成本无明显变化则优先少面。",
+      "rationale": "cost 自 g008 起完全收敛（全种群差距 <0.021%，远小于 0.5% 容差），额外的面数与对偶精度已不再转化为 cost 收益，却把 presolve_time 推到 4.2–5.1s（id=277/346/311），并诱发 evaluate_pair 300s 超时导致 g012–g015 大量 all_attempts_crashed。在 cost 平台期用更少面/更少迭代换取更低 presolve_time 是净收益，且直接降低超时率。",
+      "created_at": "2026-12-08",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-09T16:46:11",
+      "deactivated_by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivation_reason": "superseded by g015 re-review (2026-12-09)",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-08T22:42:31",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "在 presolve.py 的面分配与对偶拟合段，把 target_faces 上限从 (64,48,32) 降到 (40,28,20)，并把 _ov_fit 的坐标上升 sweeps 上限与 presolve 外层迭代次数下调约 1/3（保留 largest_change<=convergence_tolerance 的提前 break）。对 high-impact item 仍可保留较多面，但整体面数与迭代以 presolve_time <= 3s/instance 为准绳；若某 item 的 envelope 降面后机会成本无明显变化则优先少面。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-09T16:46:11",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "reason": "superseded by g015 re-review (2026-12-09)"
+        }
+      ]
+    },
+    {
+      "id": "remove-dead-bellman-and-fallback",
+      "status": "deactivated",
+      "scope": "both",
+      "severity": "medium",
+      "title": "删除不可达的 Bellman 分支与本地搜索回退",
+      "instruction": "在 presolve.py 的 kind 选择与 _ov_model 中，删除或直接跳过对 T=10000 恒不可达的 scalar/joint Bellman 表生成（horizon 门控 8000/5000 恒假），统一走 envelope 表示；在 dispatch.py 的 _oj_opportunity 中删除 scalar/joint 两分支的查表代码（保留 envelope 分支），并在 _oj_route 中删除对 K=5、订单<=7 恒不可达的 _oj_improve 本地搜索回退，只保留精确 mask DP 与 partition DP（含其预算判断）。确保删除后 semantics 不变（被删分支本就不执行）。",
+      "rationale": "这些分支对当前问题规模（T=10000、K=5、max_order_size=7）恒不可达，是纯死代码：既增加代码体积与评估的编译/一致性检查开销，又误导后续变异去重写更慢的 Bellman 表（我 g011 的 enable-online-bellman 标签产生的 online_joint_values_v3/_dense 变异因此全部 300s 超时崩溃）。删除死代码直接满足“简化代码”目标，并避免搜索继续在过慢方向上浪费调用预算。",
+      "created_at": "2026-12-08",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-09T16:46:11",
+      "deactivated_by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivation_reason": "superseded by g015 re-review (2026-12-09)",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-08T22:42:31",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "在 presolve.py 的 kind 选择与 _ov_model 中，删除或直接跳过对 T=10000 恒不可达的 scalar/joint Bellman 表生成（horizon 门控 8000/5000 恒假），统一走 envelope 表示；在 dispatch.py 的 _oj_opportunity 中删除 scalar/joint 两分支的查表代码（保留 envelope 分支），并在 _oj_route 中删除对 K=5、订单<=7 恒不可达的 _oj_improve 本地搜索回退，只保留精确 mask DP 与 partition DP（含其预算判断）。确保删除后 semantics 不变（被删分支本就不执行）。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-09T16:46:11",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "reason": "superseded by g015 re-review (2026-12-09)"
+        }
+      ]
+    },
+    {
+      "id": "sharper-dual-lower-temperature",
+      "status": "deactivated",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "降低对偶熵平滑温度，换取更锐利的机会成本价格",
+      "instruction": "在 presolve.py 的对偶拟合中，把熵平滑温度从当前约 0.008*w/unit 的基准降为 0.004*w/unit（减半），同时把 _ov_fit 的坐标上升 sweeps 上限翻倍并保留 largest_change<=convergence_tolerance 的提前 break，以补偿更锐利温度下的收敛难度；外层 presolve() 的迭代次数相应 +2。若某 item 在降温度后价格震荡不收敛，回退该 item 到原温度。保持其它一切不变（面分配、rewards 计算、量化）。",
+      "rationale": "g005 的 tighten-dual-convergence 标签（更多 sweeps/更严收敛）配合分层面预算把 cost 从 112353.79 压到 112291.69（-62），说明机会成本价格精度仍是有效杠杆；而 cost 自 g008 起停滞，当前温度下的价格可能已达该平滑度的精度上限。温度减半能让对偶更接近真实配置对偶，得到更锐利的稀缺性价格，直接作用于 dispatch 的每 item 机会成本。这是成本侧最直接、风险最低的改动。",
+      "created_at": "2026-12-09",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-11T21:09:31",
+      "deactivated_by": "checker:gpt-6.1-sol",
+      "deactivation_reason": "The envelope fit uses half-temperature, doubled sweep allowance, early stopping, and a warm-temperature retry for persistent oscillations.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-09T16:46:11",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "在 presolve.py 的对偶拟合中，把熵平滑温度从当前约 0.008*w/unit 的基准降为 0.004*w/unit（减半），同时把 _ov_fit 的坐标上升 sweeps 上限翻倍并保留 largest_change<=convergence_tolerance 的提前 break，以补偿更锐利温度下的收敛难度；外层 presolve() 的迭代次数相应 +2。若某 item 在降温度后价格震荡不收敛，回退该 item 到原温度。保持其它一切不变（面分配、rewards 计算、量化）。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-11T21:09:31",
+          "by": "checker:gpt-6.1-sol",
+          "reason": "The envelope fit uses half-temperature, doubled sweep allowance, early stopping, and a warm-temperature retry for persistent oscillations."
+        }
+      ]
+    },
+    {
+      "id": "saturate-envelope-horizon-mean",
+      "status": "open",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "用收敛曲线替换 envelope 的线性 h·mean 时间外推",
+      "instruction": "presolve 已有 scalar/joint 的在线 Bellman 递归代码。为每个 item 在其聚合 reward 分布上跑该递归并加“提前收敛停止”：当逐期增量 max(0, increments) 的最大值低于 1e-9（对有限 reward 分布必然在有限期收敛，因为当边际值达到最大 reward 后增量为 0）时停止，记录收敛期数 H_conv 与收敛曲线（在 times 网格上的 V_h 值）。把该曲线打包成每 item 的一个小表（8–16 个 (h, V_h) 样本，uint16，随 blob 存储），替代 dispatch 中 envelope 分支的 target=h*means：target 改为按 h 在打包曲线上插值（曲线按该 face 的 mean 归一，保持各 face 的相对差异与噪声 spread 不变）。保留 envelope 的联合斜率 prices 与有限差分逻辑完全不动。若 H_conv 打包后超预算，优先给 impact 最高的 item。",
+      "rationale": "最优个体 envelope 的 intercept 用 h*mean 线性外推，但真实延续需求盈余 A_h 随 h 凹增并在边际达到最大 reward 后完全饱和（有限收敛）；线性外推在早期/晚期任一方向都引入系统偏差，且该偏差通过 min_f 面选择影响有限差分的机会成本。Bellman 表早前差于 envelope 是因为它连联合斜率一起替换、丢了联合校准；本改法只替换时间维外推、保留联合斜率，取两者之长。递归提前收敛使其成本比全 10000 期递归低 10–100 倍，不再触发 300s 评估超时。",
+      "created_at": "2026-12-09",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-09T16:46:11",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "presolve 已有 scalar/joint 的在线 Bellman 递归代码。为每个 item 在其聚合 reward 分布上跑该递归并加“提前收敛停止”：当逐期增量 max(0, increments) 的最大值低于 1e-9（对有限 reward 分布必然在有限期收敛，因为当边际值达到最大 reward 后增量为 0）时停止，记录收敛期数 H_conv 与收敛曲线（在 times 网格上的 V_h 值）。把该曲线打包成每 item 的一个小表（8–16 个 (h, V_h) 样本，uint16，随 blob 存储），替代 dispatch 中 envelope 分支的 target=h*means：target 改为按 h 在打包曲线上插值（曲线按该 face 的 mean 归一，保持各 face 的相对差异与噪声 spread 不变）。保留 envelope 的联合斜率 prices 与有限差分逻辑完全不动。若 H_conv 打包后超预算，优先给 impact 最高的 item。"
+        }
+      ]
+    },
+    {
+      "id": "retain-dispatch-decode-cache",
+      "status": "deactivated",
+      "scope": "dispatch",
+      "severity": "medium",
+      "title": "保留并落实 dispatch 信封静态数组缓存",
+      "instruction": "沿用上一轮 cache-envelope-static-arrays 的指令：在 dispatch.py 的 _oj_opportunity（envelope 分支）按 item 缓存只依赖 artifact 的 prices/means/deviations 浮点数组解码（不存 S、不跨订单，遵守 R2），每到达只重算 h 相关项与有限差分。此条不改变任何机会成本数值，仅降 dispatch_time。",
+      "rationale": "同成本档位下 dispatch_time 仍有 1.55–2.19s 的差异空间，且评估总时间 = 60 次 dispatch + 20 次 presolve，dispatch 降速直接为上面两条 presolve 改动（更多 sweeps、收敛曲线）腾出 300s 评估预算，间接服务 cost。",
+      "created_at": "2026-12-09",
+      "source": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+      "deactivated_at": "2026-12-11T21:09:31",
+      "deactivated_by": "checker:gpt-6.1-sol",
+      "deactivation_reason": "Decoded prices, means, and deviations are cached per item in an invocation-local cache.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-09T16:46:11",
+          "by": "DeepSeek V4 Pro via DSH/astra-deepseek-001",
+          "instruction": "沿用上一轮 cache-envelope-static-arrays 的指令：在 dispatch.py 的 _oj_opportunity（envelope 分支）按 item 缓存只依赖 artifact 的 prices/means/deviations 浮点数组解码（不存 S、不跨订单，遵守 R2），每到达只重算 h 相关项与有限差分。此条不改变任何机会成本数值，仅降 dispatch_time。"
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-11T21:09:31",
+          "by": "checker:gpt-6.1-sol",
+          "reason": "Decoded prices, means, and deviations are cached per item in an invocation-local cache."
+        }
+      ]
+    }
+  ]
+}

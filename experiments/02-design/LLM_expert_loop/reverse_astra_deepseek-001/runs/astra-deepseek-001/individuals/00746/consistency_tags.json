@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-11T21:09:32",
+  "tags": [
+    {
+      "id": "consistency_fix_01",
+      "status": "open",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "checker-flagged intent-vs-implementation inconsistency",
+      "instruction": "- [presolve] Bellman payload construction initializes the uint24 blob with 3*state_count zero bytes and then appends all calendar rows, producing an extra leading row and a blob length inconsistent with the documented schema; dispatch rejects those Bellman records.",
+      "rationale": "Automated consistency audit found the implementation diverges from its own stated intent (comments / Artifact metadata) or from the environment semantics; fix the mismatch while preserving the idea.",
+      "created_at": "2026-12-11",
+      "source": "checker:gpt-6.1-sol",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-11T21:09:32",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] Bellman payload construction initializes the uint24 blob with 3*state_count zero bytes and then appends all calendar rows, producing an extra leading row and a blob length inconsistent with the documented schema; dispatch rejects those Bellman records."
+          ]
+        }
+      ]
+    }
+  ]
+}

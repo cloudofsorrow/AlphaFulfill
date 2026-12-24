@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-11T21:09:32",
+  "tags": [
+    {
+      "id": "consistency_fix_01",
+      "status": "deactivated",
+      "scope": "both",
+      "severity": "high",
+      "title": "checker-flagged intent-vs-implementation inconsistency",
+      "instruction": "- [presolve] The scalar Bellman snapshot list starts with a zero row and then appends rows only for requested knots, but the recursion never appends a row for time zero. The serialized rows are shifted relative to the documented time axis, with the final knot's values missing.",
+      "rationale": "Automated consistency audit found the implementation diverges from its own stated intent (comments / Artifact metadata) or from the environment semantics; fix the mismatch while preserving the idea.",
+      "created_at": "2026-12-08",
+      "source": "checker:gpt-6.1-sol",
+      "deactivated_at": "2026-12-08T22:38:38",
+      "deactivated_by": "checker:gpt-6.1-sol",
+      "deactivation_reason": "The serializer explicitly reserves exactly one time-zero row and appends every requested positive-time row, including the final knot.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-08T20:48:03",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] The implementation returns four-field tagged records such as (item, facilities, encoding, payload), but the documented schema requires six-field records (item, facilities, kind, axes, units, blob). The artifact data therefore does not match its declared schema or Artifact.form.",
+            "[dispatch] Dispatch expects four-field tagged records and a payload layout different from the documented six-field schema, so it does not read the artifact according to its declared keys, fields, or offsets."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-12-08T22:06:35",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] The scalar Bellman snapshot list starts with a zero row and then appends rows only for requested knots, but the recursion never appends a row for time zero. The serialized rows are shifted relative to the documented time axis, with the final knot's values missing."
+          ]
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-12-08T22:38:38",
+          "by": "checker:gpt-6.1-sol",
+          "reason": "The serializer explicitly reserves exactly one time-zero row and appends every requested positive-time row, including the final knot."
+        }
+      ]
+    },
+    {
+      "id": "consistency_fix_02",
+      "status": "open",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "checker-flagged intent-vs-implementation inconsistency",
+      "instruction": "- [presolve] Bellman payload construction initializes the uint24 blob with 3*state_count zero bytes and then appends all calendar rows, producing a blob of length 3*N*(len(knots)+1) instead of the documented 3*N*len(knots); dispatch therefore rejects the Bellman records emitted by presolve.",
+      "rationale": "Automated consistency audit found the implementation diverges from its own stated intent (comments / Artifact metadata) or from the environment semantics; fix the mismatch while preserving the idea.",
+      "created_at": "2026-12-11",
+      "source": "checker:gpt-6.1-sol",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-12-11T21:09:32",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] Bellman payload construction initializes the uint24 blob with 3*state_count zero bytes and then appends all calendar rows, producing a blob of length 3*N*(len(knots)+1) instead of the documented 3*N*len(knots); dispatch therefore rejects the Bellman records emitted by presolve."
+          ]
+        }
+      ]
+    }
+  ]
+}

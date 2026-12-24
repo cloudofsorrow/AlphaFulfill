@@ -19,3 +19,7 @@
 ## 加载
 
 在项目根目录使用现有 `static.src.scenarios.jasin_sinha.Instance.load(path)` 加载单个实例目录。文件沿用 `meta.json` 与 `arrays.npz`。成本在磁盘上按仓和需求区存为 `c_per_facility_region`，加载后是只读的广播视图，支持常规的 `inst.c[k, i, j]` 索引。深拷贝或展开该视图会按稠密形状分配内存。
+
+## 重建
+
+[生成器](../../../scripts/generate_real_fulfillment_instances.py)使用本目录的原始附表。运行时用 `--out-dir` 选择新目录。

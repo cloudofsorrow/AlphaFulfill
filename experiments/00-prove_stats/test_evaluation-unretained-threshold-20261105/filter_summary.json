@@ -1,0 +1,140 @@
+{
+  "all_valid_candidates": 204,
+  "eligible_candidates": 204,
+  "excluded_candidates": 0,
+  "reduction_fraction": 0.0,
+  "rule": "train_cost <= worst final-population member cost",
+  "train_slack_percent": 0.0,
+  "per_run_thresholds": {
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-paired-20261103/two-stage-001": {
+      "cutoff": 112489.50569750792,
+      "final_population_ids": [
+        77,
+        84,
+        92,
+        97,
+        99,
+        103,
+        153,
+        163,
+        175,
+        183,
+        187
+      ],
+      "final_population_size": 11,
+      "worst_final_train_cost": 112489.50569750792
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-two-stage-init12-api100-20261105/two-stage-001": {
+      "cutoff": 120358.40986215428,
+      "final_population_ids": [
+        1,
+        7,
+        10
+      ],
+      "final_population_size": 3,
+      "worst_final_train_cost": 120358.40986215428
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-two-stage-free-2x2-updated-prompt-20261102/runs/gpt-6.1-sol-two-stage-001": {
+      "cutoff": 112260.0037663623,
+      "final_population_ids": [
+        46,
+        77,
+        84,
+        92,
+        94,
+        97,
+        99,
+        102,
+        103
+      ],
+      "final_population_size": 9,
+      "worst_final_train_cost": 112260.0037663623
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/high-reasoning-gpt55-two-stage-free-20261029/runs/gpt-5-5-two-stage-001": {
+      "cutoff": 112515.34034590788,
+      "final_population_ids": [
+        9,
+        13,
+        43,
+        74,
+        85,
+        110,
+        118,
+        122,
+        125,
+        134,
+        144
+      ],
+      "final_population_size": 11,
+      "worst_final_train_cost": 112515.34034590788
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/medium-gpt55-two-stage-free-2x2-20261029/runs/gpt-5-5-two-stage-001": {
+      "cutoff": 112426.05644618152,
+      "final_population_ids": [
+        179,
+        202,
+        260,
+        278,
+        280,
+        318,
+        319,
+        320,
+        357
+      ],
+      "final_population_size": 9,
+      "worst_final_train_cost": 112426.05644618152
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/medium-gpt55-two-stage-free-2x2-20261029/runs/gpt-5-5-two-stage-002": {
+      "cutoff": 112421.97608617999,
+      "final_population_ids": [
+        153,
+        226,
+        241,
+        272,
+        273,
+        292,
+        328,
+        332,
+        343,
+        351
+      ],
+      "final_population_size": 10,
+      "worst_final_train_cost": 112421.97608617999
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/two-stage-exploration-oldcfg-gpt55-5gen-20261028/runs/gpt-5-5-001": {
+      "cutoff": 113216.17639769898,
+      "final_population_ids": [
+        43,
+        61,
+        78,
+        82,
+        92,
+        98,
+        105,
+        109,
+        116,
+        121,
+        123
+      ],
+      "final_population_size": 11,
+      "worst_final_train_cost": 113216.17639769898
+    },
+    "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/two-stage-exploration-oldcfg-gpt55-long-20261028/runs/gpt-5-5-001": {
+      "cutoff": 112662.26253206124,
+      "final_population_ids": [
+        170,
+        172,
+        190,
+        192,
+        195,
+        217,
+        233,
+        263,
+        265,
+        332
+      ],
+      "final_population_size": 10,
+      "worst_final_train_cost": 112662.26253206124
+    }
+  }
+}

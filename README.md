@@ -2,7 +2,7 @@
 
 AlphaFulfill 用结构化程序进化搜索在线履约策略，并允许专家在搜索检查点审阅和引导后续生成。一个候选策略由 **presolve（离线信息构造）+ artifact（信息接口）+ dispatch（在线订单分配）**组成；所有候选共享同一履约模拟器、成本约束和库存约束。
 
-本仓库面向合作者和后续开源复现，按论文的方法、实验设计与结果章节组织代码和证据。论文源文件、测试目录、临时根目录图片以及大批量原始运行输出不纳入发布。
+本仓库面向合作者和后续开源复现，按论文的方法、实验设计与结果章节组织代码和证据。发布内容包括最终图表及经过核对的运行证据。
 
 > **证据边界**：当前结果主要是单条轨迹、单个选中策略或事后评估的探索性结果。训练面板、反复用于筛选的面板和独立终测必须区分。下文明确标出哪些结果可以重跑、哪些只能重算汇总、哪些原始材料仍待补。
 
@@ -18,6 +18,10 @@ AlphaFulfill 用结构化程序进化搜索在线履约策略，并允许专家�
 | 原版，63 个候选 | Basic | [Basic](experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/population-test-regret-original-codex/population_regret_four_runs.svg) | [g29 报告](experiments/01-capability/E-autonomous-agent-baseline/codex-original-patience3-001/final/REPORT.md) |
 
 四线图展示各代种群个体在同一面板上的最低平均 Cost / DLP。每档使用 5 个实例和相同的 10 个到货 seeds。逐代汇总、逐 seed 数据、实例版本和回放入口见 [补充实验归档](experiments/results/v7_679_paper/DECEMBER_EXPERIMENTS.md#codex-续跑与规模回放)。
+
+## 图表与运行溯源
+
+[实验来源与归档核对](experiments/results/v7_679_paper/run_evidence/README.md)把最终图表、逐次数据、输入及评估协议、运行归档和候选原件串起来。#679、#435、#513 和 #531 可按运行名和候选编号直接定位。Astra 主干和有效专家分叉均有可索引的候选账本及调用包。
 
 ## 仓库导航
 
@@ -226,7 +230,7 @@ python evaluate.py final/policy.py --label final-verification
 
 评估覆盖 300 个不同 P/D 对，297 个完整、3 个失败，得到 98 个完整代点。Human 与独立 Astra 在 G005/G011 的成功方向集合在三档阈值下均不重合（Jaccard=0）；G015 双方均无合格方向。只有一条历史主干和每个分支一次实现，不能据此推断普遍的人机等价或因果效果。
 
-原始分叉 runs/sessions 不发布。若本地保留了这些档案，重算和绘图入口为：
+共同分叉的候选原件、事件和调用数据见[运行归档](experiments/results/v7_679_paper/run_evidence/README.md)。重算需将相应运行恢复至分析指定的路径。完整逐代的现成绘图数据和训练计时已归档。
 
 ```bash
 LOOP=experiments/02-design/LLM_expert_loop
@@ -312,7 +316,7 @@ P 提取失败计入 `p`；10 个 D-only 结果从 `evolve.log` 恢复；未完�
 
 - 统计入口已补回并迁移到 [`experiments/00-prove_stats/expert_guidance_stats.py`](experiments/00-prove_stats/expert_guidance_stats.py)。
 - 本次从本地原始 run 重新生成的结果：[`t4_expert_guidance/summary.md`](experiments/00-prove_stats/t4_expert_guidance/summary.md) 和 [`stats.json`](experiments/00-prove_stats/t4_expert_guidance/stats.json)。全部分子、分母、调用比例及档案恢复计数均与论文记录一致。
-- 原始 run 位于本地历史 sessions，但因包含完整配置快照、日志和敏感信息而不发布；公开仓库提供脚本和重算结果，完整重算仍需相应的本地原始档案。
+- 历史 run 的现存记录已整理到[证据包](experiments/results/v7_679_paper/run_evidence/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify)。
 
 ```bash
 python experiments/00-prove_stats/expert_guidance_stats.py RUN_DIR \
@@ -328,9 +332,9 @@ python experiments/00-prove_stats/expert_guidance_stats.py RUN_DIR \
 | 静态运营主表 | E1 数据、00679、传统 baseline、原始逐 seed 结果、HDPO/PPO checkpoint 与配对结果 | 非学习面板可对账重跑；PPO 源码和 HDPO 训练依赖的旧 `ppo_fc` 仍缺，学习模型推理未验证 |
 | Kimi Code | 独立工作区、逐步评估、最终策略与复评结果 | 可重跑训练面板；无独立测试，完整 Agent 过程审计仍缺 |
 | Two-stage vs. Free | 两种引擎、统计脚本、候选级与预算级派生 CSV | 可重算已保留汇总；完整重跑需本地原始轨迹 |
-| Human/Astra 分叉 | 分析脚本、逐代 CSV、完整性 JSON、方向编码与图 | 可查看/重算汇总；完整重跑需本地分叉档案 |
+| Human/Astra 分叉 | 逐代 CSV、代码、评审、调用账本、图和协议 | 可从公开数据重画图和核对候选来源 |
 | 动态需求 | 固定策略、生成器、运行计划、逐条 CSV 和汇总 | 材料最完整，可按计划重跑 |
-| T4 within-run | 统计脚本、重新生成的 Markdown/JSON 和核心评估代码 | 汇总已复算一致；完整重算需本地 run，少量历史个体原件仍缺 |
+| T4 within-run | 统计脚本、重新生成的 Markdown/JSON 和历史运行证据 | 汇总已复算一致，少量历史个体原件仍缺 |
 
 新增实验时请保留实际 `plan/manifest`、数据与 arrival/change seeds、代码哈希、失败记录和逐次结果；不要只保存最佳策略。原始 `runs/`、`sessions/`、checkpoint、`llm_raw/` 默认不进入 Git，公开汇总前必须检查凭据、私有 endpoint 和本机路径。
 

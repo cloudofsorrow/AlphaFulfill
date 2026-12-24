@@ -1,0 +1,222 @@
+{
+  "id": 679,
+  "origin": "human_tag_presolve_mutation",
+  "generation": 19,
+  "parent_ids": [
+    652
+  ],
+  "dispatch_attempt": 4,
+  "human_tags": [
+    {
+      "id": "human_alg2_shadow_cap_decode_scale",
+      "status": "deactivated",
+      "scope": "both",
+      "severity": "high",
+      "title": "Algorithm 2 shadow_cap scale mismatch",
+      "instruction": "Preserve this promising shadow-price-to-rate idea, but fix the scale contract: store the presolve shadow_cap in the artifact and make dispatch decode preferred_rate with that same value.",
+      "rationale": "Human intervention: presolve encodes shadow price into preferred_rate using one global shadow_cap, while dispatch recomputes a region/order-specific shadow_cap, so the initial penalty no longer reconstructs the intended shadow price.",
+      "created_at": "2026-08-24",
+      "source": "Human intervention 2026-08-24 round1",
+      "deactivated_at": "2026-08-25T00:44:41",
+      "deactivated_by": "checker:gpt-5.5",
+      "deactivation_reason": "Presolve stores shadow_cap and dispatch decodes preferred_rate using that stored value.",
+      "history": [
+        {
+          "event": "deactivated",
+          "at": "2026-08-25T00:44:41",
+          "by": "checker:gpt-5.5",
+          "reason": "Presolve stores shadow_cap and dispatch decodes preferred_rate using that stored value."
+        }
+      ]
+    },
+    {
+      "id": "human_guided_268_rate_horizon_decode",
+      "status": "deactivated",
+      "scope": "dispatch",
+      "severity": "medium",
+      "title": "Use stored rate_horizon in preferred-rate decoding",
+      "instruction": "Keep the stored-shadow-cap preferred-rate idea, but make dispatch decode with the same horizon convention as presolve. Prefer consuming the artifact rate_horizon directly instead of hard-coding T-t or T-t-1.",
+      "rationale": "Human intervention 2026-08-27: this top guided individual stores rate_horizon=T-1 in presolve but dispatch decodes with a hard-coded T-t convention. The numerical effect may be small for long horizons, but the artifact contract is not exact.",
+      "created_at": "2026-08-27",
+      "source": "Human intervention 2026-08-27 round2",
+      "deactivated_at": "2026-08-31T18:27:30",
+      "deactivated_by": "checker:gpt-5.5",
+      "deactivation_reason": "Dispatch consumes artifact rate_horizon directly as max(1, rate_horizon - t).",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-08-27T00:00:00",
+          "by": "human",
+          "reason": "Sparse human review after guided g010-g012 top-3 audit."
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-08-31T18:27:30",
+          "by": "checker:gpt-5.5",
+          "reason": "Dispatch consumes artifact rate_horizon directly as max(1, rate_horizon - t)."
+        }
+      ]
+    },
+    {
+      "id": "human_simplify_runtime",
+      "status": "deactivated",
+      "scope": "both",
+      "severity": "medium",
+      "title": "Simplify code and reduce runtime",
+      "instruction": "Simplify the code structure of presolve and dispatch: keep the essential logic, reduce computation time of both stages, preserve current cost performance as much as possible, and prefer keeping the most interpretable parts and branches.",
+      "rationale": "Human pivot: cost has plateaued; now trade at most a tiny cost regression for simpler, faster, more interpretable algorithms.",
+      "created_at": "2026-08-31",
+      "source": "human",
+      "deactivated_at": "2026-08-31T21:09:05",
+      "deactivated_by": "checker:gpt-5.5",
+      "deactivation_reason": "The current code clearly documents and uses a simpler aggregate LP/fallback presolve and a bounded beam-search dispatch.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-08-31T17:10:21",
+          "by": "human",
+          "instruction": "Simplify the code structure of presolve and dispatch: keep the essential logic, reduce computation time of both stages, preserve current cost performance as much as possible, and prefer keeping the most interpretable parts and branches."
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-08-31T21:09:05",
+          "by": "checker:gpt-5.5",
+          "reason": "The current code clearly documents and uses a simpler aggregate LP/fallback presolve and a bounded beam-search dispatch."
+        }
+      ]
+    },
+    {
+      "id": "human_worst_cost_box_fee",
+      "status": "open",
+      "scope": "both",
+      "severity": "medium",
+      "title": "Worst-case fallback cost must be c0 - ci + b0, never minus bi",
+      "instruction": "PRESCRIPTIVE FIX - apply these exact edits, do not reinterpret. (1) In presolve, the cap/gap computation currently reads 'gap = c[0] - c[k] + np.maximum(0.0, b0 - b[k])' (or equivalently 'box_gap = np.maximum(0.0, b0 - br); saving = var_gap + box_gap'). REPLACE it with 'gap = c[0] - c[k] + b0' i.e. add the FULL fallback box fee b[0,j]; the '- b[k,j]' term must be deleted entirely, in every form (no max(0, b0-bk), no b0-bk, nothing). (2) In dispatch, wherever the same cap is recomputed (e.g. 'gap = c[0,item,:] - c[k,item,:] + np.maximum(0.0, b[0,:] - b[k,:])'), make the same replacement: '+ b[0, :]'. (3) Update every documented formula to match: header comments, the 'local_cap'/'shadow_cap' formula in the Artifact description/form strings, and dispatch header comments must all read c[0,i,j] - c[k,i,j] + b[0,j]. Reason: box fees are charged per order per facility actually used; in the worst case the order pays b[k,j] anyway (e.g. it uses facility k for other items), so b[k,j] can never be subtracted from the fallback penalty. Follow the prescription literally.",
+      "rationale": "Human audit 2026-09-07: cap computed as c0-ci+max(0,b0-bk) underestimates the worst-case fallback cost because the per-order box fee at k cannot be omitted in the worst case.",
+      "created_at": "2026-09-07",
+      "source": "Human intervention 2026-09-07 cost-fix on simplify line",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-09-07T14:12:23",
+          "by": "Human intervention 2026-09-07 cost-fix on simplify line",
+          "instruction": "PRESCRIPTIVE FIX - apply these exact edits, do not reinterpret. (1) In presolve, the cap/gap computation currently reads 'gap = c[0] - c[k] + np.maximum(0.0, b0 - b[k])' (or equivalently 'box_gap = np.maximum(0.0, b0 - br); saving = var_gap + box_gap'). REPLACE it with 'gap = c[0] - c[k] + b0' i.e. add the FULL fallback box fee b[0,j]; the '- b[k,j]' term must be deleted entirely, in every form (no max(0, b0-bk), no b0-bk, nothing). (2) In dispatch, wherever the same cap is recomputed (e.g. 'gap = c[0,item,:] - c[k,item,:] + np.maximum(0.0, b[0,:] - b[k,:])'), make the same replacement: '+ b[0, :]'. (3) Update every documented formula to match: header comments, the 'local_cap'/'shadow_cap' formula in the Artifact description/form strings, and dispatch header comments must all read c[0,i,j] - c[k,i,j] + b[0,j]. Reason: box fees are charged per order per facility actually used; in the worst case the order pays b[k,j] anyway (e.g. it uses facility k for other items), so b[k,j] can never be subtracted from the fallback penalty. Follow the prescription literally."
+        }
+      ]
+    },
+    {
+      "id": "human_simplify_runtime",
+      "status": "open",
+      "scope": "both",
+      "severity": "medium",
+      "title": "Simplify code and reduce runtime",
+      "instruction": "Simplify the code structure of presolve and dispatch: keep the essential logic, reduce computation time of both stages, preserve current cost performance as much as possible, and prefer keeping the most interpretable parts and branches.",
+      "rationale": "Human pivot: cost has plateaued; now trade at most a tiny cost regression for simpler, faster, more interpretable algorithms.",
+      "created_at": "2026-09-07",
+      "source": "Human intervention 2026-09-07 simplify round 2",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-09-07T14:12:36",
+          "by": "Human intervention 2026-09-07 simplify round 2",
+          "instruction": "Simplify the code structure of presolve and dispatch: keep the essential logic, reduce computation time of both stages, preserve current cost performance as much as possible, and prefer keeping the most interpretable parts and branches."
+        }
+      ]
+    }
+  ],
+  "consistency_tags": [
+    {
+      "id": "consistency_fix_01",
+      "status": "deactivated",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "checker-flagged intent-vs-implementation inconsistency",
+      "instruction": "- [presolve] The presolve purpose and Artifact description claim rates come from an exact assignment-pattern fluid LP that captures per-order box fees exactly, but _solve_flow_orders falls back to an item-level relaxation or greedy heuristic when the exact LP is too large, unavailable, or fails.",
+      "rationale": "Automated consistency audit found the implementation diverges from its own stated intent (comments / Artifact metadata) or from the environment semantics; fix the mismatch while preserving the idea.",
+      "created_at": "2026-08-31",
+      "source": "checker:gpt-5.5",
+      "deactivated_at": "2026-08-31T21:09:05",
+      "deactivated_by": "checker:gpt-5.5",
+      "deactivation_reason": "The current purpose and Artifact description no longer claim an exact assignment-pattern LP and explicitly disclose the relaxation and greedy fallback.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-08-31T18:27:30",
+          "by": "checker:gpt-5.5",
+          "issues": [
+            "[presolve] The presolve purpose/description claims rates come from an exact assignment-pattern fluid LP that captures per-order box fees exactly, but _solve_flow_orders falls back to an item-level relaxation or greedy heuristic when the exact pattern LP is too large or unavailable."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-08-31T19:43:49",
+          "by": "checker:gpt-5.5",
+          "issues": [
+            "[presolve] The presolve purpose and Artifact description claim rates come from an exact assignment-pattern fluid LP that captures per-order box fees exactly, but _solve_flow_orders falls back to an item-level relaxation or greedy heuristic when the exact LP is too large, unavailable, or fails."
+          ]
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-08-31T21:09:05",
+          "by": "checker:gpt-5.5",
+          "reason": "The current purpose and Artifact description no longer claim an exact assignment-pattern LP and explicitly disclose the relaxation and greedy fallback."
+        }
+      ]
+    },
+    {
+      "id": "consistency_fix_02",
+      "status": "open",
+      "scope": "presolve",
+      "severity": "medium",
+      "title": "checker-flagged intent-vs-implementation inconsistency",
+      "instruction": "- [presolve] The presolve intentionally uses an aggregate fluid LP with fractional facility-opening variables, so per-order box fees are represented by a relaxation rather than modeled exactly as required by the environment contract.",
+      "rationale": "Automated consistency audit found the implementation diverges from its own stated intent (comments / Artifact metadata) or from the environment semantics; fix the mismatch while preserving the idea.",
+      "created_at": "2026-08-31",
+      "source": "checker:gpt-5.5",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-08-31T21:09:05",
+          "by": "checker:gpt-5.5",
+          "issues": [
+            "[presolve] The presolve intentionally uses an aggregate fluid LP with fractional facility-opening variables, so per-order box fees are represented by a relaxation rather than modeled exactly as required by the environment contract."
+          ]
+        }
+      ]
+    }
+  ],
+  "review_metadata": {},
+  "result": {
+    "presolve_code": "# PRESOLVE_PURPOSE: Provide capacity-aware expected per-period target rates by facility and item.\n# The rates are decoded by dispatch as target stock thresholds:\n#   penalty = shadow_cap * max(0, 1 - S_k_i / (preferred_rate_k_i * future))\n# where future = max(1, rate_horizon - t), and rate_horizon = T-1 so future = T-t-1.\n# The preferred_rate values are derived from an approximate fluid relaxation over expected demand\n# plus a small multinomial demand scenario sample. The relaxation is used only for marginal-value\n# estimation; dispatch handles actual per-order box fees exactly.\n# Worst-case fallback value cap uses the full fallback box fee:\n#   shadow_cap = max_{k,i,j} (c[0,i,j] - c[k,i,j] + b[0,j])\n# ARTIFACT_DATA_SCHEMA:\n# {\n#   \"preferred_rate\": (K, I) float32 array, K=inst.n_facilities, I=number of items,\n#                     row 0 (fallback) is always zero,\n#   \"shadow_cap\": float32 scalar used to decode preferred_rate into a scarcity penalty,\n#   \"rate_horizon\": int, max(1, T-1), consumed by dispatch as future=max(1, rate_horizon-t)\n# }\n\nimport numpy as np\n\ntry:\n    from scipy.optimize import linprog\n    from scipy.sparse import csr_matrix\n    HAS_LP = True\nexcept Exception:\n    HAS_LP = False\n\n\ndef _compute_shadow_cap(inst):\n    \"\"\"Worst-case value of one unit of real inventory, with full fallback box fee b0.\"\"\"\n    c = np.asarray(inst.c, dtype=np.float64)\n    b = np.asarray(inst.b, dtype=np.float64)\n    K = c.shape[0]\n\n    if K <= 1:\n        return max(float(np.max(b)) if b.size else 0.0, 1e-6)\n\n    c0 = c[0:1, :, :]\n    cr = c[1:, :, :]\n    b0 = b[0, :]  # full fallback per-order box fee, shape (J,)\n\n    # Prescribed formula: gap = c[0,i,j] - c[k,i,j] + b[0,j].\n    # Do not subtract b[k,j] anywhere.\n    saving = c0 - cr + b0[None, None, :]\n\n    return max(float(np.max(saving)), 1e-6)\n\n\ndef _greedy_usage_dual(active, S, c, b, K, I, shadow_cap):\n    \"\"\"Cheap fallback: greedy expected usage and rough capacity duals.\"\"\"\n    usage = np.zeros((K, I), dtype=np.float64)\n\n    for q, items, j, d in active:\n        used = set()\n        assign = []\n\n        for item in items:\n            best_k = 0\n            best_inc = float(c[0, item, j]) + (float(b[0, j]) if 0 not in used else 0.0)\n\n            for k in range(1, K):\n                if S[k, item] <= 1e-12:\n                    continue\n                inc = float(c[k, item, j]) + (float(b[k, j]) if k not in used else 0.0)\n                if inc < best_inc - 1e-12:\n                    best_inc = inc\n                    best_k = k\n\n            assign.append(best_k)\n            used.add(best_k)\n\n        for item, k in zip(items, assign):\n            usage[k, item] += d\n\n    dual = np.zeros((K, I), dtype=np.float64)\n    for k in range(1, K):\n        for item in range(I):\n            if usage[k, item] > S[k, item] - 1e-9:\n                dual[k, item] = shadow_cap * min(1.0, usage[k, item] / max(S[k, item], 1e-9))\n\n    return usage, dual, 0\n\n\ndef _solve_order_flow_lp(active, S, c, b, K, I, shadow_cap):\n    \"\"\"Solve an approximate aggregate order-flow fluid relaxation.\n\n    Variables:\n      x[r, idx, k] = fraction of item idx of active order r assigned to facility k\n      y[r, k]      = fraction of orders r using facility k\n\n    Box fees are treated with the relaxation x <= y. This is intentionally a\n    fluid marginal-value approximation, not the simulator's exact per-order\n    accounting. Dispatch performs exact order-level box-fee accounting.\n    \"\"\"\n    if not active:\n        return np.zeros((K, I), dtype=np.float64), np.zeros((K, I), dtype=np.float64), 0\n\n    if not HAS_LP:\n        return _greedy_usage_dual(active, S, c, b, K, I, shadow_cap)\n\n    n_orders = len(active)\n\n    order_items = []\n    order_item_pos = []\n    available_by_item = []\n    needed_facs_by_order = []\n\n    for r, (q, items, j, d) in enumerate(active):\n        items = list(items)\n        pos = {}\n        avail = []\n        for idx, item in enumerate(items):\n            pos[item] = idx\n            facs = [0]\n            for k in range(1, K):\n                if S[k, item] > 1e-12:\n                    facs.append(k)\n            avail.append(facs)\n\n        order_items.append(items)\n        order_item_pos.append(pos)\n        available_by_item.append(avail)\n\n        needed = {0}\n        for facs in avail:\n            needed.update(facs)\n        needed_facs_by_order.append(sorted(needed))\n\n    n_vars = 0\n    obj = []\n    bounds = []\n    x_idx = {}\n    y_idx = {}\n    x_records = []\n\n    for r, (q, items, j, d) in enumerate(active):\n        for k in needed_facs_by_order[r]:\n            y_idx[(r, k)] = n_vars\n            obj.append(float(d) * float(b[k, j]))\n            bounds.append((0.0, 1.0))\n            n_vars += 1\n\n        for idx, item in enumerate(items):\n            for k in available_by_item[r][idx]:\n                x_idx[(r, idx, k)] = n_vars\n                x_records.append((n_vars, r, idx, k, item, float(d)))\n                obj.append(float(d) * float(c[k, item, j]))\n                bounds.append((0.0, 1.0))\n                n_vars += 1\n\n    eq_rows = []\n    eq_cols = []\n    eq_data = []\n    eq_b = []\n    row = 0\n\n    for r, (q, items, j, d) in enumerate(active):\n        for idx in range(len(items)):\n            for k in available_by_item[r][idx]:\n                eq_rows.append(row)\n                eq_cols.append(x_idx[(r, idx, k)])\n                eq_data.append(1.0)\n            eq_b.append(1.0)\n            row += 1\n\n    ub_rows = []\n    ub_cols = []\n    ub_data = []\n    ub_b = []\n    cap_map = []\n\n    for k in range(1, K):\n        for item in range(I):\n            if S[k, item] > 1e-12:\n                cap_row = len(ub_b)\n                cap_map.append((k, item))\n\n                for r, (q, items, j, d) in enumerate(active):\n                    idx = order_item_pos[r].get(item)\n                    if idx is not None:\n                        var = x_idx.get((r, idx, k))\n                        if var is not None:\n                            ub_rows.append(cap_row)\n                            ub_cols.append(var)\n                            ub_data.append(float(d))\n\n                ub_b.append(float(S[k, item]))\n\n    for var, r, idx, k, item, d in x_records:\n        cap_row = len(ub_b)\n        ub_rows.append(cap_row)\n        ub_cols.append(var)\n        ub_data.append(1.0)\n        ub_rows.append(cap_row)\n        ub_cols.append(y_idx[(r, k)])\n        ub_data.append(-1.0)\n        ub_b.append(0.0)\n\n    A_eq = csr_matrix((eq_data, (eq_rows, eq_cols)), shape=(len(eq_b), n_vars))\n    A_ub = csr_matrix((ub_data, (ub_rows, ub_cols)), shape=(len(ub_b), n_vars))\n\n    try:\n        res = linprog(\n            np.asarray(obj, dtype=np.float64),\n            A_ub=A_ub,\n            b_ub=np.asarray(ub_b, dtype=np.float64),\n            A_eq=A_eq,\n            b_eq=np.asarray(eq_b, dtype=np.float64),\n            bounds=bounds,\n            method=\"highs\",\n        )\n    except Exception:\n        return _greedy_usage_dual(active, S, c, b, K, I, shadow_cap)\n\n    if res.status != 0 or res.x is None:\n        return _greedy_usage_dual(active, S, c, b, K, I, shadow_cap)\n\n    usage = np.zeros((K, I), dtype=np.float64)\n    for var, r, idx, k, item, d in x_records:\n        val = float(res.x[var])\n        if val > 1e-12:\n            usage[k, item] += val * d\n\n    dual = np.zeros((K, I), dtype=np.float64)\n    try:\n        marginals = res.ineqlin.marginals\n    except AttributeError:\n        marginals = None\n\n    if marginals is not None:\n        for idx, (k, item) in enumerate(cap_map):\n            if idx < len(marginals):\n                m = abs(float(marginals[idx]))\n                if np.isfinite(m) and m > 0.0:\n                    dual[k, item] = min(m, shadow_cap)\n\n    return usage, dual, n_vars\n\n\ndef _compute_preferred_rate(inst, usage_expected, dual_avg, shadow_cap):\n    \"\"\"Convert expected usage and capacity duals into per-period target rates.\"\"\"\n    S = np.asarray(inst.S, dtype=np.float64)\n    K, I = S.shape\n    T = float(max(1, int(inst.T)))\n    rate_horizon = max(1, int(inst.T) - 1)\n\n    preferred = np.zeros((K, I), dtype=np.float64)\n    if K <= 1:\n        return preferred, shadow_cap, rate_horizon\n\n    S_real = S[1:, :]\n    usage_real = np.nan_to_num(usage_expected[1:, :], nan=0.0, posinf=0.0, neginf=0.0)\n    dual_real = np.nan_to_num(dual_avg[1:, :], nan=0.0, posinf=shadow_cap, neginf=0.0)\n    dual_real = np.clip(dual_real, 0.0, shadow_cap)\n\n    base_rate = usage_real / T\n    frac = np.clip(dual_real / shadow_cap, 0.0, 0.999999)\n\n    scarcity_rate = np.where(\n        (dual_real > 1e-8) & (base_rate <= 1e-12),\n        1e-8 / np.maximum(1.0 - frac, 1e-6),\n        base_rate / np.maximum(1.0 - frac, 1e-6),\n    )\n\n    real_rate = np.where(dual_real > 1e-8, scarcity_rate, base_rate)\n    real_rate = np.where(S_real <= 1e-9, 0.0, real_rate)\n    real_rate = np.clip(real_rate, 0.0, 1e9)\n\n    preferred[1:, :] = real_rate\n    return preferred, shadow_cap, rate_horizon\n\n\ndef presolve(inst):\n    c = np.asarray(inst.c, dtype=np.float64)\n    b = np.asarray(inst.b, dtype=np.float64)\n    S = np.asarray(inst.S, dtype=np.float64)\n    K, I = S.shape\n    lam = np.asarray(inst.lam, dtype=np.float64)\n    J = lam.shape[1]\n    T = float(inst.T)\n    T_int = max(1, int(inst.T))\n\n    shadow_cap = _compute_shadow_cap(inst)\n\n    if K <= 1 or I == 0:\n        data = {\n            \"preferred_rate\": np.zeros((K, I), dtype=np.float32),\n            \"shadow_cap\": float(np.float32(shadow_cap)),\n            \"rate_horizon\": max(1, T_int - 1),\n        }\n        return Artifact(\n            id=\"fluid_target_rate\",\n            description=\"Zero target rates because there is no real inventory or no items.\",\n            form=\"Artifact.data keys: preferred_rate (K,I float32), shadow_cap float32, rate_horizon int.\",\n            data=data,\n        )\n\n    flow_orders_expected = []\n    for q, items in enumerate(inst.order_types):\n        if not items:\n            continue\n        for j in range(J):\n            d = float(lam[q, j]) * T\n            if d > 1e-12:\n                flow_orders_expected.append((q, list(items), j, d))\n\n    if not flow_orders_expected:\n        data = {\n            \"preferred_rate\": np.zeros((K, I), dtype=np.float32),\n            \"shadow_cap\": float(np.float32(shadow_cap)),\n            \"rate_horizon\": max(1, T_int - 1),\n        }\n        return Artifact(\n            id=\"fluid_target_rate\",\n            description=\"Zero target rates because no positive-demand order flows exist.\",\n            form=\"Artifact.data keys: preferred_rate (K,I float32), shadow_cap float32, rate_horizon int.\",\n            data=data,\n        )\n\n    usage_expected, dual_expected, _ = _solve_order_flow_lp(\n        flow_orders_expected, S, c, b, K, I, shadow_cap\n    )\n\n    # One demand scenario keeps a small amount of stochastic robustness while\n    # reducing presolve runtime relative to larger scenario samples.\n    n_scenarios = 1\n    scenario_duals = []\n\n    if n_scenarios > 0:\n        probs = np.concatenate(([float(inst.lam0)], lam.ravel()))\n        probs = np.clip(probs, 0.0, None)\n        probs_sum = probs.sum()\n        if probs_sum <= 0.0:\n            probs = np.full_like(probs, 1.0 / len(probs), dtype=np.float64)\n        else:\n            probs = probs / probs_sum\n\n        rng = np.random.default_rng(20250701)\n        counts_matrix = rng.multinomial(T_int, probs, size=n_scenarios)\n\n        for counts in counts_matrix:\n            flow_orders_scenario = []\n\n            for q, items in enumerate(inst.order_types):\n                if not items:\n                    continue\n                for j in range(J):\n                    cnt = int(counts[1 + q * J + j])\n                    if cnt > 0:\n                        flow_orders_scenario.append((q, list(items), j, float(cnt)))\n\n            if not flow_orders_scenario:\n                scenario_duals.append(np.zeros((K, I), dtype=np.float64))\n                continue\n\n            _, dual_scenario, _ = _solve_order_flow_lp(\n                flow_orders_scenario, S, c, b, K, I, shadow_cap\n            )\n            scenario_duals.append(dual_scenario)\n\n    if scenario_duals:\n        dual_avg = 0.5 * dual_expected + 0.5 * np.mean(\n            np.stack(scenario_duals, axis=0), axis=0\n        )\n    else:\n        dual_avg = dual_expected\n\n    dual_avg = np.clip(dual_avg, 0.0, shadow_cap)\n\n    preferred_rate, shadow_cap_stored, rate_horizon = _compute_preferred_rate(\n        inst, usage_expected, dual_avg, shadow_cap\n    )\n\n    data = {\n        \"preferred_rate\": preferred_rate.astype(np.float32),\n        \"shadow_cap\": float(np.float32(shadow_cap_stored)),\n        \"rate_horizon\": rate_horizon,\n    }\n\n    return Artifact(\n        id=\"fluid_target_rate\",\n        description=(\n            \"Fluid target-rate policy derived from an approximate order-level fluid \"\n            \"relaxation over expected demand plus one multinomial demand scenario. \"\n            \"preferred_rate[k,i] is the future per-period stock target for real facility k \"\n            \"and item i. Dispatch decodes it as \"\n            \"penalty = shadow_cap * max(0, 1 - S[k,i]/(preferred_rate[k,i]*max(1, rate_horizon-t))). \"\n            \"The relaxation is used only for marginal-value estimation; dispatch handles \"\n            \"actual per-order box fees exactly. rate_horizon=T-1 gives T-t-1 remaining periods \"\n            \"after the current order.\"\n        ),\n        form=(\n            \"Artifact.data keys: preferred_rate float32 array shape (K,I), K=inst.n_facilities, \"\n            \"I=number of items; shadow_cap float32 scalar; rate_horizon int. \"\n            \"Arrays use canonical facility/item indexing. preferred_rate[0,:] is always zero. \"\n            \"shadow_cap uses the full fallback box fee: max(c[0,i,j] - c[k,i,j] + b[0,j], 0).\"\n        ),\n        data=data,\n    )",
+    "dispatch_code": "# DISPATCH_STRATEGY: Order-level bounded beam search guided by the fluid-target-rate artifact.\n# For each candidate real facility k, the item adjusted cost is c[k,i,j] plus the artifact\n# scarcity penalty shadow_cap * max(0, 1 - S[k,i] / (preferred_rate[k,i] * max(1, rate_horizon - t))).\n# Fallback adjusted cost is c[0,i,j]. The beam extends partial assignments item-by-item,\n# adding the exact per-order box fee b[k,j] whenever a facility is newly used, and keeps\n# the top states by total adjusted cost. This uses the artifact as the primary signal and\n# accounts for per-order box fees exactly.\n\nimport heapq\n\nimport numpy as np\n\nMAX_CANDIDATES_PER_ITEM = 12\nBEAM_WIDTH = 14\n\n\ndef _default_shadow_cap(inst):\n    \"\"\"Fallback cap used only when artifact data is missing/corrupted.\"\"\"\n    c = np.asarray(inst.c, dtype=np.float64)\n    b = np.asarray(inst.b, dtype=np.float64)\n    K = c.shape[0]\n    if K <= 1 or c.shape[1] == 0:\n        return max(float(np.max(b)) if b.size else 0.0, 1e-6)\n\n    c0 = c[0:1, :, :]\n    cr = c[1:, :, :]\n    b0 = b[0, :]\n    saving = c0 - cr + b0[None, None, :]\n    return max(float(np.max(saving)), 1e-6)\n\n\ndef _load_artifact(artifact, inst):\n    \"\"\"Read and validate the presolve artifact.\n\n    The artifact is the primary decision input in normal operation.\n    \"\"\"\n    data = artifact_data(artifact, default=None)\n\n    K, I = inst.S.shape\n    T_int = max(1, int(inst.T))\n\n    preferred = np.zeros((K, I), dtype=np.float64)\n    shadow_cap = _default_shadow_cap(inst)\n    rate_horizon = max(1, T_int - 1)\n\n    if isinstance(data, dict):\n        raw_pref = data.get(\"preferred_rate\")\n        raw_cap = data.get(\"shadow_cap\")\n        raw_horizon = data.get(\"rate_horizon\")\n\n        if isinstance(raw_pref, np.ndarray) and raw_pref.shape == (K, I):\n            preferred = raw_pref.astype(np.float64, copy=False)\n\n        if isinstance(raw_cap, (int, float, np.integer, np.floating)):\n            cap_float = float(raw_cap)\n            if np.isfinite(cap_float) and cap_float > 0:\n                shadow_cap = cap_float\n\n        if isinstance(raw_horizon, (int, float, np.integer, np.floating)):\n            rate_horizon = max(1, int(raw_horizon))\n            # Keep the same horizon convention as the fixed presolve: T-1.\n            rate_horizon = min(rate_horizon, max(1, T_int - 1))\n\n    return preferred, shadow_cap, rate_horizon\n\n\ndef _scarcity_penalty(k, item, S, preferred, shadow_cap, future):\n    \"\"\"Artifact-derived opportunity penalty for using one real inventory unit.\"\"\"\n    if k == 0:\n        return 0.0\n\n    stock = float(S[k, item])\n    if stock <= 0.0:\n        return 1e30\n\n    rate = float(preferred[k, item])\n    if rate <= 0.0:\n        return 0.0\n\n    target = rate * future\n    if target <= 0.0:\n        return 0.0\n\n    ratio = stock / target\n    if ratio >= 1.0:\n        return 0.0\n\n    return shadow_cap * (1.0 - ratio)\n\n\ndef _build_candidates(items, j, inst, S, preferred, shadow_cap, future):\n    \"\"\"Build bounded candidate facility lists per item using adjusted costs.\"\"\"\n    c = np.asarray(inst.c, dtype=np.float64)\n    K = c.shape[0]\n    candidates = []\n\n    for item in items:\n        fallback_adj = float(c[0, item, j])\n        cand = [(0, fallback_adj)]\n\n        real_candidates = []\n        for k in range(1, K):\n            if float(S[k, item]) <= 0.0:\n                continue\n\n            penalty = _scarcity_penalty(k, item, S, preferred, shadow_cap, future)\n            if penalty >= 1e30 or not np.isfinite(penalty):\n                continue\n\n            adj = float(c[k, item, j]) + penalty\n            if np.isfinite(adj):\n                real_candidates.append((adj, k))\n\n        top_real = heapq.nsmallest(MAX_CANDIDATES_PER_ITEM - 1, real_candidates)\n        for adj, k in top_real:\n            cand.append((k, adj))\n\n        candidates.append(cand)\n\n    return candidates\n\n\ndef _beam_search(items, j, inst, S, preferred, shadow_cap, future):\n    \"\"\"Bounded beam search over facility assignments for the current order.\"\"\"\n    b = np.asarray(inst.b, dtype=np.float64)\n    candidates = _build_candidates(items, j, inst, S, preferred, shadow_cap, future)\n\n    # states: used_facilities -> (total_adjusted_cost, assignment)\n    states = {frozenset(): (0.0, {})}\n\n    for item, cand_list in zip(items, candidates):\n        new_states = {}\n\n        for used, (cost_so_far, assignment) in states.items():\n            for k, adj in cand_list:\n                opening_box = float(b[k, j]) if k not in used else 0.0\n                new_cost = cost_so_far + adj + opening_box\n                new_used = used | {k}\n\n                previous = new_states.get(new_used)\n                if previous is None or new_cost < previous[0]:\n                    new_assignment = assignment.copy()\n                    new_assignment[item] = k\n                    new_states[new_used] = (new_cost, new_assignment)\n\n        if len(new_states) > BEAM_WIDTH:\n            best_states = sorted(new_states.items(), key=lambda kv: kv[1][0])[:BEAM_WIDTH]\n            new_states = dict(best_states)\n\n        states = new_states\n\n    best_state = min(states.items(), key=lambda kv: kv[1][0])[1]\n    return best_state[1]\n\n\ndef dispatch(q, j, S, rng, artifact, t, T):\n    items = list(inst.order_types[q])\n    if not items:\n        return {}\n\n    preferred, shadow_cap, rate_horizon = _load_artifact(artifact, inst)\n    future = max(1.0, float(rate_horizon) - float(t))\n\n    allocation = _beam_search(items, j, inst, S, preferred, shadow_cap, future)\n\n    # Safety: never return an incomplete allocation.\n    for item in items:\n        if item not in allocation:\n            allocation[item] = 0\n\n    return allocation",
+    "name": "v4_679",
+    "cost_real": 112334.08285640794,
+    "n_arrivals": 8978,
+    "n_split_orders": 1974,
+    "n_fictitious_units": 711,
+    "avg_boxes_per_order": 1.2283749164624638,
+    "cost_empty": null,
+    "cost_random": 114407.25747737379,
+    "cost_shuffled": 115698.78651974918,
+    "cost_simple": null,
+    "ig_empty": null,
+    "ig_random": 2073.174620965845,
+    "ig_shuffled": 3364.7036633412354,
+    "ig_simple": null,
+    "usage_passed": true,
+    "regret": 1.0035325478449784,
+    "dispatch_time_sec": 0.1550275874993531,
+    "presolve_time_sec": 0.03072034369834,
+    "warnings": [],
+    "error": null
+  }
+}

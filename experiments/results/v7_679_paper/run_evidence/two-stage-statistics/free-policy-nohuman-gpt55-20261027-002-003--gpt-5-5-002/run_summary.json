@@ -1,0 +1,675 @@
+{
+  "iteration": 17,
+  "api_calls": 148,
+  "generation_stats": [
+    {
+      "iteration": 0,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 0,
+      "best_cost": 112950.57046855832,
+      "api_calls": 12
+    },
+    {
+      "iteration": 1,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112775.41403118109,
+      "api_calls": 20
+    },
+    {
+      "iteration": 2,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112453.52337648315,
+      "api_calls": 28
+    },
+    {
+      "iteration": 3,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112399.97567933786,
+      "api_calls": 36
+    },
+    {
+      "iteration": 4,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112399.97567933786,
+      "api_calls": 44
+    },
+    {
+      "iteration": 5,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112399.97567933786,
+      "api_calls": 52
+    },
+    {
+      "iteration": 6,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112380.71814834373,
+      "api_calls": 60
+    },
+    {
+      "iteration": 7,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112380.71814834373,
+      "api_calls": 68
+    },
+    {
+      "iteration": 8,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112380.71814834373,
+      "api_calls": 76
+    },
+    {
+      "iteration": 9,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112380.71814834373,
+      "api_calls": 84
+    },
+    {
+      "iteration": 10,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112380.71814834373,
+      "api_calls": 92
+    },
+    {
+      "iteration": 11,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112380.71814834373,
+      "api_calls": 100
+    },
+    {
+      "iteration": 12,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112372.8670756135,
+      "api_calls": 108
+    },
+    {
+      "iteration": 13,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112372.8670756135,
+      "api_calls": 116
+    },
+    {
+      "iteration": 14,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112372.8670756135,
+      "api_calls": 124
+    },
+    {
+      "iteration": 15,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112372.8670756135,
+      "api_calls": 132
+    },
+    {
+      "iteration": 16,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112372.8670756135,
+      "api_calls": 140
+    },
+    {
+      "iteration": 17,
+      "search_mode": "free_policy",
+      "population_size": 6,
+      "offspring_count": 8,
+      "best_cost": 112372.8670756135,
+      "api_calls": 148
+    }
+  ],
+  "early_stopping": {
+    "best_cost": 112453.52337648315,
+    "iterations_without_improvement": 3,
+    "best_objectives": {}
+  },
+  "population_ids": [
+    103,
+    58,
+    94,
+    112,
+    115,
+    30
+  ],
+  "checkpoint_index": [
+    {
+      "path": "checkpoints/00000001.json",
+      "sha256": "69ea84f911553bf75fe00635422b5e0b94000624e4c2d0da67a7a447104d2011",
+      "iteration": 0,
+      "phase": "working",
+      "population_ids": [
+        8,
+        7,
+        13,
+        6,
+        12,
+        1
+      ]
+    },
+    {
+      "path": "checkpoints/00000002.json",
+      "sha256": "1b8532003ac25a5205a5f92ee9adcd91d347bf7ed7159842f4be0b623ed708e4",
+      "iteration": 0,
+      "phase": "generation_complete",
+      "population_ids": [
+        8,
+        7,
+        13,
+        6,
+        12,
+        1
+      ]
+    },
+    {
+      "path": "checkpoints/00000003.json",
+      "sha256": "26a324536f196202af82d6afa25a9ea9b8e9a734ed62c7156150ad54408cea69",
+      "iteration": 1,
+      "phase": "working",
+      "population_ids": [
+        20,
+        14,
+        8,
+        21,
+        7,
+        18
+      ]
+    },
+    {
+      "path": "checkpoints/00000004.json",
+      "sha256": "a1eccb92787f0384ba9a78a58ca404cd89dbc871dd2d22f9eb9a6df57bc1b0cd",
+      "iteration": 1,
+      "phase": "generation_complete",
+      "population_ids": [
+        20,
+        14,
+        8,
+        21,
+        7,
+        18
+      ]
+    },
+    {
+      "path": "checkpoints/00000005.json",
+      "sha256": "d50e6d38a43e904cecf165ce5f10ef4d359f6c1a489fb8ca966339d6c27d7749",
+      "iteration": 2,
+      "phase": "working",
+      "population_ids": [
+        28,
+        25,
+        24,
+        20,
+        14,
+        23
+      ]
+    },
+    {
+      "path": "checkpoints/00000006.json",
+      "sha256": "82652c2ef395e208bbd21873acabb0625e08046e39afee708d983229b2ca6a95",
+      "iteration": 2,
+      "phase": "generation_complete",
+      "population_ids": [
+        28,
+        25,
+        24,
+        20,
+        14,
+        23
+      ]
+    },
+    {
+      "path": "checkpoints/00000007.json",
+      "sha256": "5151be8ad32ac785290cce610b3cec567b8965bb7915ed6ad32607358c036537",
+      "iteration": 3,
+      "phase": "working",
+      "population_ids": [
+        30,
+        33,
+        34,
+        28,
+        37,
+        25
+      ]
+    },
+    {
+      "path": "checkpoints/00000008.json",
+      "sha256": "88ace0a65ee2bf45e68e024cfd4b52e16c7364d296abdfc48c7bf4aba74805e5",
+      "iteration": 3,
+      "phase": "generation_complete",
+      "population_ids": [
+        30,
+        33,
+        34,
+        28,
+        37,
+        25
+      ]
+    },
+    {
+      "path": "checkpoints/00000009.json",
+      "sha256": "5af97dcfa8a9b04566088f3faba16647d019911fa624483b0c8ccd8da26ea0c1",
+      "iteration": 4,
+      "phase": "working",
+      "population_ids": [
+        30,
+        43,
+        40,
+        38,
+        44,
+        33
+      ]
+    },
+    {
+      "path": "checkpoints/00000010.json",
+      "sha256": "475b2a948b4275b94277d6ba4be34b4b5a5816076005d4bd725f1f7d9137405d",
+      "iteration": 4,
+      "phase": "generation_complete",
+      "population_ids": [
+        30,
+        43,
+        40,
+        38,
+        44,
+        33
+      ]
+    },
+    {
+      "path": "checkpoints/00000011.json",
+      "sha256": "fe801d8f19726dba8195492b19dadcbe1b600eccbb0864775030971e5a11fc44",
+      "iteration": 5,
+      "phase": "working",
+      "population_ids": [
+        30,
+        43,
+        40,
+        38,
+        53,
+        44
+      ]
+    },
+    {
+      "path": "checkpoints/00000012.json",
+      "sha256": "45c68208f6e4909afd63ed63be9f2e4c9a880f4538567759d79f8839e31c8b80",
+      "iteration": 5,
+      "phase": "generation_complete",
+      "population_ids": [
+        30,
+        43,
+        40,
+        38,
+        53,
+        44
+      ]
+    },
+    {
+      "path": "checkpoints/00000013.json",
+      "sha256": "dd30365ca3b090f329c2727b7c25fb8b10ad5afb00058d4fd8cc399377b8fdc4",
+      "iteration": 6,
+      "phase": "working",
+      "population_ids": [
+        58,
+        30,
+        43,
+        40,
+        57,
+        38
+      ]
+    },
+    {
+      "path": "checkpoints/00000014.json",
+      "sha256": "48982f843ee67e47d6c2bd1fb923604642ad4bfe5e7aa530c2ac42b4764a8d6e",
+      "iteration": 6,
+      "phase": "generation_complete",
+      "population_ids": [
+        58,
+        30,
+        43,
+        40,
+        57,
+        38
+      ]
+    },
+    {
+      "path": "checkpoints/00000015.json",
+      "sha256": "93f07503a1f092f5778f2c9b92f6b230552e1a524755f9e8c9f1eb13bf75bc80",
+      "iteration": 7,
+      "phase": "working",
+      "population_ids": [
+        58,
+        30,
+        67,
+        43,
+        40,
+        57
+      ]
+    },
+    {
+      "path": "checkpoints/00000016.json",
+      "sha256": "9932a31df4c9c4f340912863f8806007f3f2050a39afee6ad1d1bd1a7f05a761",
+      "iteration": 7,
+      "phase": "generation_complete",
+      "population_ids": [
+        58,
+        30,
+        67,
+        43,
+        40,
+        57
+      ]
+    },
+    {
+      "path": "checkpoints/00000017.json",
+      "sha256": "9f46d9fb351060415765a56b11b595a2834f8bcaa0f3f6143448f844edf24654",
+      "iteration": 8,
+      "phase": "working",
+      "population_ids": [
+        58,
+        30,
+        67,
+        43,
+        40,
+        57
+      ]
+    },
+    {
+      "path": "checkpoints/00000018.json",
+      "sha256": "47607dfe06bdbad0d7ba0000d4d88c9b436ffdbe1735c0f6fb0f9330ad157109",
+      "iteration": 8,
+      "phase": "generation_complete",
+      "population_ids": [
+        58,
+        30,
+        67,
+        43,
+        40,
+        57
+      ]
+    },
+    {
+      "path": "checkpoints/00000019.json",
+      "sha256": "a4a35d1a5995ae3010e5e76b8336bb139d6619d8555e43980cc76a13b2a48703",
+      "iteration": 9,
+      "phase": "working",
+      "population_ids": [
+        58,
+        30,
+        83,
+        67,
+        43,
+        82
+      ]
+    },
+    {
+      "path": "checkpoints/00000020.json",
+      "sha256": "e8299b8c0c0fc3d4a089bef856188bdbbd03d4ef2846043dc5881b7b4a7d09b3",
+      "iteration": 9,
+      "phase": "generation_complete",
+      "population_ids": [
+        58,
+        30,
+        83,
+        67,
+        43,
+        82
+      ]
+    },
+    {
+      "path": "checkpoints/00000021.json",
+      "sha256": "b2db13de320ff214d1b6c449992b6963e27e3439525411747253f37519224097",
+      "iteration": 10,
+      "phase": "working",
+      "population_ids": [
+        58,
+        30,
+        83,
+        67,
+        43,
+        82
+      ]
+    },
+    {
+      "path": "checkpoints/00000022.json",
+      "sha256": "d10663ba743b903aa29ed7b7e363045ac4ca135c4609d50972c175723809bde8",
+      "iteration": 10,
+      "phase": "generation_complete",
+      "population_ids": [
+        58,
+        30,
+        83,
+        67,
+        43,
+        82
+      ]
+    },
+    {
+      "path": "checkpoints/00000023.json",
+      "sha256": "6303d08763db55ed9b9b57fc0f78c536d4e473d9713a4e0d665b1e84a8777ba0",
+      "iteration": 11,
+      "phase": "working",
+      "population_ids": [
+        58,
+        94,
+        30,
+        83,
+        67,
+        43
+      ]
+    },
+    {
+      "path": "checkpoints/00000024.json",
+      "sha256": "d22903f0525f6242441cd91307a271da69c73a9b5a1ffdd5c9827dcc2d7b3821",
+      "iteration": 11,
+      "phase": "generation_complete",
+      "population_ids": [
+        58,
+        94,
+        30,
+        83,
+        67,
+        43
+      ]
+    },
+    {
+      "path": "checkpoints/00000025.json",
+      "sha256": "21be11aeb8760db249df672c040fbd8cf1e3f43569aa96402be3cdcb1c3010ab",
+      "iteration": 12,
+      "phase": "working",
+      "population_ids": [
+        103,
+        58,
+        94,
+        30,
+        83,
+        109
+      ]
+    },
+    {
+      "path": "checkpoints/00000026.json",
+      "sha256": "a427c7283769f91b99478c94c66fd9e3ac782063216037fb22e0cfaa82234b02",
+      "iteration": 12,
+      "phase": "generation_complete",
+      "population_ids": [
+        103,
+        58,
+        94,
+        30,
+        83,
+        109
+      ]
+    },
+    {
+      "path": "checkpoints/00000027.json",
+      "sha256": "82dfbe4b1ea6c9efaf6e314dc95e022de0b4371d9d02ec7875dac7ee0b097f98",
+      "iteration": 13,
+      "phase": "working",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    },
+    {
+      "path": "checkpoints/00000028.json",
+      "sha256": "5cb47850f7e36d97f88c42cbd8184ed2dfb4e2f429560b414471fcfa1443513d",
+      "iteration": 13,
+      "phase": "generation_complete",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    },
+    {
+      "path": "checkpoints/00000029.json",
+      "sha256": "a9bff1e2dc0f7c7dd7398579697e21f4b16293e1a83f300e9eb7ad693ed3f2dd",
+      "iteration": 14,
+      "phase": "working",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    },
+    {
+      "path": "checkpoints/00000030.json",
+      "sha256": "9857c80eaf25e60cfe3d206924328d59eae1eb69dfb6632b717102d9429e0be6",
+      "iteration": 14,
+      "phase": "generation_complete",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    },
+    {
+      "path": "checkpoints/00000031.json",
+      "sha256": "fa08ab860a6e47ef6ec2f709a35b967b0171d6492fbe2031b39a78805cf45901",
+      "iteration": 15,
+      "phase": "working",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    },
+    {
+      "path": "checkpoints/00000032.json",
+      "sha256": "accd99c5e964380db8abe21b522172e462b9c21d129520708788411d7b656be6",
+      "iteration": 15,
+      "phase": "generation_complete",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    },
+    {
+      "path": "checkpoints/00000033.json",
+      "sha256": "359d12cb184abb37f8f95a41f2eae3f2b10711dc5002d111f06712458381c0ce",
+      "iteration": 16,
+      "phase": "working",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    },
+    {
+      "path": "checkpoints/00000034.json",
+      "sha256": "4710c0eb3542ad4ef6edffeb6c9c37bf572ed025839158abd85d86f9f23c6df9",
+      "iteration": 16,
+      "phase": "generation_complete",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    },
+    {
+      "path": "checkpoints/00000035.json",
+      "sha256": "e97c054cb59b637616076b0c58e3b2272b73b6a74bebedaf24487b1ef71a018d",
+      "iteration": 17,
+      "phase": "working",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    },
+    {
+      "path": "checkpoints/00000036.json",
+      "sha256": "f41c3e3aa880d52974022f8756f92cc369d36ffeab20c25df25efc78fce5382f",
+      "iteration": 17,
+      "phase": "generation_complete",
+      "population_ids": [
+        103,
+        58,
+        94,
+        112,
+        115,
+        30
+      ]
+    }
+  ],
+  "status": {
+    "state": "completed",
+    "updated_at": "2026-10-27T20:17:15.942170+00:00",
+    "error": null,
+    "attempt_id": "20261027T142612-200b9148"
+  }
+}

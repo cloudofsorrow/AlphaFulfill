@@ -1,0 +1,13 @@
+{
+  "state": "completed",
+  "completed_run_batches": 8,
+  "completed_candidate_count": 204,
+  "candidate_count": 204,
+  "test_instances": ["basic_081", "basic_090", "basic_100"],
+  "seeds": [111, 202, 303],
+  "model_scope": ["gpt-5.5", "gpt-6.1-sol"],
+  "arm_scope": "two-stage",
+  "training_screen": "historical candidates with train cost <= worst final-population train cost; final population always included",
+  "final_report_scope": "newest completed run per model; no cross-run averaging",
+  "excluded_incomplete_run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/results/02-design/R-two-stage-search/gpt61-sol-stream-two-stage-init12-api100-20261105/two-stage-001"
+}

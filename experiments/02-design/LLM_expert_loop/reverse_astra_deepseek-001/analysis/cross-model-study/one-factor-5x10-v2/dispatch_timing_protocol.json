@@ -1,0 +1,6 @@
+{
+  "benchmark_signature": "95e61b7c1cd7d9e7379117ad66561385dfdf93c366a6cd6d07e897bf42f5c8fa",
+  "timer": "perf_counter around prepared dispatcher",
+  "unit": "milliseconds per arrival",
+  "aggregation": "equal weight per instance and arrival seed"
+}

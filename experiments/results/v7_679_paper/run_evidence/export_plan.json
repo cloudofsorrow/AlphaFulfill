@@ -1,0 +1,82 @@
+[
+  {
+    "run": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/runs/astra-deepseek-001",
+    "review": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/sessions/astra-deepseek-001",
+    "name": "astra-deepseek-001"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/reverse_astra_deepseek-001/ablations/g005-astra-noexpert-patience2/run",
+    "review": null,
+    "name": "astra-deepseek-g005-noexpert-patience2"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify",
+    "review": null,
+    "name": "deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/human-astra-high-001-g005",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/human-astra-high-001-g005",
+    "name": "human-astra-high-001-g005"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/human-hint-astra-high-001-g005",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/human-hint-astra-high-001-g005",
+    "name": "human-hint-astra-high-001-g005"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/human-evolution-001-g005",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/human-evolution-001-g005",
+    "name": "human-evolution-001-g005"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/human-astra-high-001-g011",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/human-astra-high-001-g011",
+    "name": "human-astra-high-001-g011"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/human-hint-astra-high-001-g011",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/human-hint-astra-high-001-g011",
+    "name": "human-hint-astra-high-001-g011"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/human-evolution-001-g011",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/human-evolution-001-g011",
+    "name": "human-evolution-001-g011"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/human-astra-high-001-g015",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/human-astra-high-001-g015",
+    "name": "human-astra-high-001-g015"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/human-hint-astra-high-001-g015",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/human-hint-astra-high-001-g015",
+    "name": "human-hint-astra-high-001-g015"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/human-evolution-001-g015",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/human-evolution-001-g015",
+    "name": "human-evolution-001-g015"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/deepseek-astra-formal-001",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/deepseek-astra-formal-001",
+    "name": "deepseek-astra-formal-001"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/deepseek-astra-formal-001-r005",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/deepseek-astra-formal-001-r005",
+    "name": "deepseek-astra-formal-001-r005"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/deepseek-astra-formal-001-r005-cost-001",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/deepseek-astra-formal-001-r005-cost-001",
+    "name": "deepseek-astra-formal-001-r005-cost-001"
+  },
+  {
+    "run": "experiments/02-design/LLM_expert_loop/runs/deepseek-astra-formal-001-r005-cost-002",
+    "review": "experiments/02-design/LLM_expert_loop/sessions/deepseek-astra-formal-001-r005-cost-002",
+    "name": "deepseek-astra-formal-001-r005-cost-002"
+  }
+]

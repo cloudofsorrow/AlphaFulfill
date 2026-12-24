@@ -1,0 +1,188 @@
+{
+  "runs": 30,
+  "files": 225243,
+  "candidates": 9567,
+  "model_call_metadata": 11785,
+  "details": [
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/astra-deepseek-001",
+      "files": 33498,
+      "candidates": 776,
+      "model_call_metadata": 996
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/astra-deepseek-g005-noexpert-patience2",
+      "files": 1903,
+      "candidates": 161,
+      "model_call_metadata": 194
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/deepseek-astra-formal-001",
+      "files": 3645,
+      "candidates": 180,
+      "model_call_metadata": 223
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/deepseek-astra-formal-001-r005",
+      "files": 15993,
+      "candidates": 396,
+      "model_call_metadata": 490
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/deepseek-astra-formal-001-r005-cost-001",
+      "files": 2765,
+      "candidates": 121,
+      "model_call_metadata": 150
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/deepseek-astra-formal-001-r005-cost-002",
+      "files": 15927,
+      "candidates": 391,
+      "model_call_metadata": 482
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify",
+      "files": 8119,
+      "candidates": 731,
+      "model_call_metadata": 955
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/human-astra-high-001-g005",
+      "files": 17409,
+      "candidates": 520,
+      "model_call_metadata": 666
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/human-astra-high-001-g011",
+      "files": 11228,
+      "candidates": 513,
+      "model_call_metadata": 663
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/human-astra-high-001-g015",
+      "files": 13541,
+      "candidates": 596,
+      "model_call_metadata": 761
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/human-evolution-001-g005",
+      "files": 2916,
+      "candidates": 198,
+      "model_call_metadata": 232
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/human-evolution-001-g011",
+      "files": 1570,
+      "candidates": 109,
+      "model_call_metadata": 120
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/human-evolution-001-g015",
+      "files": 1279,
+      "candidates": 89,
+      "model_call_metadata": 96
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/human-hint-astra-high-001-g005",
+      "files": 19481,
+      "candidates": 482,
+      "model_call_metadata": 614
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/human-hint-astra-high-001-g011",
+      "files": 16212,
+      "candidates": 523,
+      "model_call_metadata": 664
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/human-hint-astra-high-001-g015",
+      "files": 13902,
+      "candidates": 608,
+      "model_call_metadata": 778
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/free-policy-nohuman-gpt55-20261023-001--gpt-5-5-001",
+      "files": 2041,
+      "candidates": 149,
+      "model_call_metadata": 148
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/free-policy-nohuman-gpt55-20261027-002-003--gpt-5-5-002",
+      "files": 2041,
+      "candidates": 149,
+      "model_call_metadata": 148
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/free-policy-nohuman-gpt55-20261027-002-003--gpt-5-5-003",
+      "files": 2041,
+      "candidates": 149,
+      "model_call_metadata": 148
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/gpt61-sol-stream-free-pop4-api100-baseline-prompt-v2-20261105--free-001",
+      "files": 1376,
+      "candidates": 100,
+      "model_call_metadata": 100
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/gpt61-sol-stream-free-pop4-api289-baseline-20261104--free-001",
+      "files": 3737,
+      "candidates": 272,
+      "model_call_metadata": 289
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/gpt61-sol-stream-paired-20261103--free-001",
+      "files": 5640,
+      "candidates": 415,
+      "model_call_metadata": 438
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/gpt61-sol-stream-paired-20261103--two-stage-001",
+      "files": 2741,
+      "candidates": 198,
+      "model_call_metadata": 289
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/gpt61-sol-two-stage-free-2x2-updated-prompt-20261102--gpt-6.1-sol-two-stage-001",
+      "files": 1971,
+      "candidates": 114,
+      "model_call_metadata": 175
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/high-reasoning-gpt55-two-stage-free-20261029--gpt-5-5-two-stage-001",
+      "files": 2363,
+      "candidates": 149,
+      "model_call_metadata": 198
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/medium-gpt55-two-stage-free-2x2-20261029--gpt-5-5-free-001",
+      "files": 3726,
+      "candidates": 271,
+      "model_call_metadata": 294
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/medium-gpt55-two-stage-free-2x2-20261029--gpt-5-5-two-stage-001",
+      "files": 5439,
+      "candidates": 364,
+      "model_call_metadata": 439
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/medium-gpt55-two-stage-free-2x2-20261029--gpt-5-5-two-stage-002",
+      "files": 5280,
+      "candidates": 352,
+      "model_call_metadata": 427
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/two-stage-exploration-oldcfg-gpt55-5gen-20261028--gpt-5-5-001",
+      "files": 1900,
+      "candidates": 125,
+      "model_call_metadata": 150
+    },
+    {
+      "directory": "experiments/results/v7_679_paper/run_evidence/two-stage-statistics/two-stage-exploration-oldcfg-gpt55-long-20261028--gpt-5-5-001",
+      "files": 5559,
+      "candidates": 366,
+      "model_call_metadata": 458
+    }
+  ]
+}

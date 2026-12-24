@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "updated_at": "2026-09-07T17:27:24",
+  "tags": [
+    {
+      "id": "human_alg2_shadow_cap_decode_scale",
+      "status": "deactivated",
+      "scope": "both",
+      "severity": "high",
+      "title": "Algorithm 2 shadow_cap scale mismatch",
+      "instruction": "Preserve this promising shadow-price-to-rate idea, but fix the scale contract: store the presolve shadow_cap in the artifact and make dispatch decode preferred_rate with that same value.",
+      "rationale": "Human intervention: presolve encodes shadow price into preferred_rate using one global shadow_cap, while dispatch recomputes a region/order-specific shadow_cap, so the initial penalty no longer reconstructs the intended shadow price.",
+      "created_at": "2026-08-24",
+      "source": "Human intervention 2026-08-24 round1",
+      "deactivated_at": "2026-08-25T00:44:41",
+      "deactivated_by": "checker:gpt-5.5",
+      "deactivation_reason": "Presolve stores shadow_cap and dispatch decodes preferred_rate using that stored value.",
+      "history": [
+        {
+          "event": "deactivated",
+          "at": "2026-08-25T00:44:41",
+          "by": "checker:gpt-5.5",
+          "reason": "Presolve stores shadow_cap and dispatch decodes preferred_rate using that stored value."
+        }
+      ]
+    },
+    {
+      "id": "human_guided_268_rate_horizon_decode",
+      "status": "deactivated",
+      "scope": "dispatch",
+      "severity": "medium",
+      "title": "Use stored rate_horizon in preferred-rate decoding",
+      "instruction": "Keep the stored-shadow-cap preferred-rate idea, but make dispatch decode with the same horizon convention as presolve. Prefer consuming the artifact rate_horizon directly instead of hard-coding T-t or T-t-1.",
+      "rationale": "Human intervention 2026-08-27: this top guided individual stores rate_horizon=T-1 in presolve but dispatch decodes with a hard-coded T-t convention. The numerical effect may be small for long horizons, but the artifact contract is not exact.",
+      "created_at": "2026-08-27",
+      "source": "Human intervention 2026-08-27 round2",
+      "deactivated_at": "2026-08-31T18:27:30",
+      "deactivated_by": "checker:gpt-5.5",
+      "deactivation_reason": "Dispatch consumes artifact rate_horizon directly as max(1, rate_horizon - t).",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-08-27T00:00:00",
+          "by": "human",
+          "reason": "Sparse human review after guided g010-g012 top-3 audit."
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-08-31T18:27:30",
+          "by": "checker:gpt-5.5",
+          "reason": "Dispatch consumes artifact rate_horizon directly as max(1, rate_horizon - t)."
+        }
+      ]
+    },
+    {
+      "id": "human_simplify_runtime",
+      "status": "deactivated",
+      "scope": "both",
+      "severity": "medium",
+      "title": "Simplify code and reduce runtime",
+      "instruction": "Simplify the code structure of presolve and dispatch: keep the essential logic, reduce computation time of both stages, preserve current cost performance as much as possible, and prefer keeping the most interpretable parts and branches.",
+      "rationale": "Human pivot: cost has plateaued; now trade at most a tiny cost regression for simpler, faster, more interpretable algorithms.",
+      "created_at": "2026-08-31",
+      "source": "human",
+      "deactivated_at": "2026-08-31T21:09:05",
+      "deactivated_by": "checker:gpt-5.5",
+      "deactivation_reason": "The current code clearly documents and uses a simpler aggregate LP/fallback presolve and a bounded beam-search dispatch.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-08-31T17:10:21",
+          "by": "human",
+          "instruction": "Simplify the code structure of presolve and dispatch: keep the essential logic, reduce computation time of both stages, preserve current cost performance as much as possible, and prefer keeping the most interpretable parts and branches."
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-08-31T21:09:05",
+          "by": "checker:gpt-5.5",
+          "reason": "The current code clearly documents and uses a simpler aggregate LP/fallback presolve and a bounded beam-search dispatch."
+        }
+      ]
+    },
+    {
+      "id": "human_worst_cost_box_fee",
+      "status": "deactivated",
+      "scope": "both",
+      "severity": "medium",
+      "title": "Worst-case fallback cost must be c0 - ci + b0, never minus bi",
+      "instruction": "PRESCRIPTIVE FIX - apply these exact edits, do not reinterpret. (1) In presolve, the cap/gap computation currently reads 'gap = c[0] - c[k] + np.maximum(0.0, b0 - b[k])' (or equivalently 'box_gap = np.maximum(0.0, b0 - br); saving = var_gap + box_gap'). REPLACE it with 'gap = c[0] - c[k] + b0' i.e. add the FULL fallback box fee b[0,j]; the '- b[k,j]' term must be deleted entirely, in every form (no max(0, b0-bk), no b0-bk, nothing). (2) In dispatch, wherever the same cap is recomputed (e.g. 'gap = c[0,item,:] - c[k,item,:] + np.maximum(0.0, b[0,:] - b[k,:])'), make the same replacement: '+ b[0, :]'. (3) Update every documented formula to match: header comments, the 'local_cap'/'shadow_cap' formula in the Artifact description/form strings, and dispatch header comments must all read c[0,i,j] - c[k,i,j] + b[0,j]. Reason: box fees are charged per order per facility actually used; in the worst case the order pays b[k,j] anyway (e.g. it uses facility k for other items), so b[k,j] can never be subtracted from the fallback penalty. Follow the prescription literally.",
+      "rationale": "Human audit 2026-09-07: cap computed as c0-ci+max(0,b0-bk) underestimates the worst-case fallback cost because the per-order box fee at k cannot be omitted in the worst case.",
+      "created_at": "2026-09-07",
+      "source": "Human intervention 2026-09-07 cost-fix on simplify line",
+      "deactivated_at": "2026-09-07T17:27:24",
+      "deactivated_by": "human",
+      "deactivation_reason": "Verified fixed in gen19: cap computed as c0-ci+b0 with no -b[k,j] term (gen19 judge outage prevented automatic deactivation).",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-09-07T14:12:23",
+          "by": "Human intervention 2026-09-07 cost-fix on simplify line",
+          "instruction": "PRESCRIPTIVE FIX - apply these exact edits, do not reinterpret. (1) In presolve, the cap/gap computation currently reads 'gap = c[0] - c[k] + np.maximum(0.0, b0 - b[k])' (or equivalently 'box_gap = np.maximum(0.0, b0 - br); saving = var_gap + box_gap'). REPLACE it with 'gap = c[0] - c[k] + b0' i.e. add the FULL fallback box fee b[0,j]; the '- b[k,j]' term must be deleted entirely, in every form (no max(0, b0-bk), no b0-bk, nothing). (2) In dispatch, wherever the same cap is recomputed (e.g. 'gap = c[0,item,:] - c[k,item,:] + np.maximum(0.0, b[0,:] - b[k,:])'), make the same replacement: '+ b[0, :]'. (3) Update every documented formula to match: header comments, the 'local_cap'/'shadow_cap' formula in the Artifact description/form strings, and dispatch header comments must all read c[0,i,j] - c[k,i,j] + b[0,j]. Reason: box fees are charged per order per facility actually used; in the worst case the order pays b[k,j] anyway (e.g. it uses facility k for other items), so b[k,j] can never be subtracted from the fallback penalty. Follow the prescription literally."
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-09-07T17:27:24",
+          "by": "human",
+          "reason": "Verified fixed in gen19: cap computed as c0-ci+b0 with no -b[k,j] term (gen19 judge outage prevented automatic deactivation)."
+        }
+      ]
+    },
+    {
+      "id": "human_simplify_runtime",
+      "status": "open",
+      "scope": "both",
+      "severity": "medium",
+      "title": "Simplify code and reduce runtime",
+      "instruction": "Simplify the code structure of presolve and dispatch: keep the essential logic, reduce computation time of both stages, preserve current cost performance as much as possible, and prefer keeping the most interpretable parts and branches.",
+      "rationale": "Human pivot: cost has plateaued; now trade at most a tiny cost regression for simpler, faster, more interpretable algorithms.",
+      "created_at": "2026-09-07",
+      "source": "Human intervention 2026-09-07 simplify round 2",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-09-07T14:12:36",
+          "by": "Human intervention 2026-09-07 simplify round 2",
+          "instruction": "Simplify the code structure of presolve and dispatch: keep the essential logic, reduce computation time of both stages, preserve current cost performance as much as possible, and prefer keeping the most interpretable parts and branches."
+        }
+      ]
+    }
+  ]
+}

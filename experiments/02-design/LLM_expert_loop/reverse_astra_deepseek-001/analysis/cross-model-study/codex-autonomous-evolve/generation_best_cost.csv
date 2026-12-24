@@ -1,0 +1,8 @@
+method,kind,fork_generation,generation,status,population_size,successful_candidates,failed_candidates,pending_candidates,best_candidate_id,best_mean_cost,mean_regret_of_cost_winner,best_code_key
+codex_autonomous,codex,0,1,ok,1,1,0,0,g01-greedy,111110.36403266503,1.0299267590552328,634fd3bade419c7261916a895d59263f92ee7f15c94f1087e4815cc7d684dd54
+codex_autonomous,codex,0,2,ok,2,2,0,0,g02-dual-dynamic,108247.82123255674,1.0033485047994364,8683881821a768bbdc222c319d368af510879d618095866effb44f7b001a2a80
+codex_autonomous,codex,0,3,ok,4,4,0,0,g03-gentle,108133.10211088457,1.002284967513136,20627cc3f3a69e6a9ea5e706f9d0c9ec069e924b34ea021003c42bd5d5c660da
+codex_autonomous,codex,0,4,ok,4,4,0,0,g04-tiny,108135.6981947087,1.0023077919570955,79d7c1f720db71018389a6dd70c0d1aee9f7accff4f2f06b64b9cb09289d8003
+codex_autonomous,codex,0,5,ok,3,3,0,0,g05-smooth_adaptive,108082.69513244594,1.001815531146231,a5fcd5a7094991266aa1eb10ad246bbae61295bbc138d37dcd3a9b9da7d71828
+codex_autonomous,codex,0,6,ok,3,3,0,0,g06-smooth_wide,108067.05771403933,1.0016667565299942,be40e12da2deca4378e571e2956e9d5955f5a1c447498b49fcedfe82da451366
+codex_autonomous,codex,0,7,ok,3,3,0,0,g07-terminal_fast,108074.11613444512,1.0017363786068232,edca8f68c7b45a4de4dc60d250f2a988584fff9fc00db40a9b629c28f1e17aab
