@@ -80,20 +80,29 @@ def source_content(path, data, known_secrets):
     return data, 0, 0
 
 
-def archive(target, files, known_secrets):
+def archive(target, files, known_secrets, identical):
     entries = []
     with tarfile.open(target, mode="w:gz", compresslevel=3) as output:
         for path, relative in files:
             data = path.read_bytes()
             contents, replaced, reasoning = source_content(path, data, known_secrets)
             member = tarfile.TarInfo(str(relative))
-            member.size = len(contents)
             member.mtime = int(path.stat().st_mtime)
             member.mode = 0o644
-            output.addfile(member, io.BytesIO(contents))
-            entries.append(dict(path=str(relative), bytes=len(contents), sha256=digest(contents),
-                                source_sha256=digest(data), credential_redactions=replaced,
-                                reasoning_blocks_omitted=reasoning))
+            checksum = digest(contents)
+            previous = identical.setdefault(checksum, str(relative))
+            entry = dict(path=str(relative), bytes=len(contents), sha256=checksum,
+                         source_sha256=digest(data), credential_redactions=replaced,
+                         reasoning_blocks_omitted=reasoning)
+            if previous != str(relative):
+                member.type = tarfile.LNKTYPE
+                member.linkname = previous
+                output.addfile(member)
+                entry["same_bytes_as"] = previous
+            else:
+                member.size = len(contents)
+                output.addfile(member, io.BytesIO(contents))
+            entries.append(entry)
     if target.stat().st_size > 48 * 1024**2:
         raise ValueError(f"split archive into smaller bundles: {target}")
     return entries
@@ -111,10 +120,10 @@ def archive_parts(destination, stem, files, known_secrets):
         size += amount
     if batch:
         parts.append(batch)
-    index = {}
+    index, identical = {}, {}
     for number, batch in enumerate(parts, 1):
         name = f"{stem}-{number:02d}.tar.gz" if len(parts) > 1 else f"{stem}.tar.gz"
-        index[name] = archive(destination/name, batch, known_secrets)
+        index[name] = archive(destination/name, batch, known_secrets, identical)
     return index
 
 
