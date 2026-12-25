@@ -505,14 +505,14 @@
       ]
     },
     {
-      "name": "E1 and supplemental tables",
+      "name": "Historical E1 and supplemental tables (78/260)",
       "outputs": [
         {
           "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table_e1_legacy.csv",
           "sha256": "34ed6bc2cdda39ddbbbd59b9a7da0ca5cde10ced04745f51b13a090e658231b2"
         },
         {
-          "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table_appended.md",
+          "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table_appended_78_260.md",
           "sha256": "0206dfa94d61410b3085d3876cf69e53d7484cc5accb70da57d19b2c8fb3a039"
         }
       ],
@@ -549,7 +549,7 @@
         },
         {
           "path": "experiments/results/v7_679_paper/E1_main_table/replay/publish_table.py",
-          "sha256": "4448e724e93cbf225c3c44c0e9f4653d5b3a9ae23172dab5bffed93d3981d9b3"
+          "sha256": "dec97fdac17d1428aac438d29f94e8c053e2d32c53a349f54ee3cdf2e0b96f9d"
         }
       ]
     },
@@ -750,6 +750,55 @@
         {
           "path": "experiments/results/v7_679_paper/E1_main_table/replay/scale120_600_protocol.json",
           "sha256": "24f051c2c2880e1a0c97cae7b29232c9ea1eba5bb801ef1e6fdb920d93acdef3"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/aggregate/amil_selection.json",
+          "sha256": "d6b9390e27acda16b58555e3256f179a38e2d3b614219049ae45224966e94e68"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/run_scale_refresh.py",
+          "sha256": "e5a771153ee94369413cbac08cb422027904b123fff7b3021cae825e874e83ee"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/publish_scale_refresh.py",
+          "sha256": "0082966ba64928a0318409d8a8e1ae6dc31a241bc95567863df65d726f4bb8d5"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/static_dpfc_source.patch",
+          "sha256": "720773e640935cc2c076bd36f463f4ac6eb18bcdd9b9dfa3b60a598dfa059ad4"
+        }
+      ]
+    },
+    {
+      "name": "Supplemental main table (120/600)",
+      "outputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table_appended.md",
+          "sha256": "8e44032bbb69f7691d0af3d51b449c9134ac44f8e069ae10b442f87dee137149"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/aggregate/scale120_600_summary.csv",
+          "sha256": "e4547721832addc01224bbf32357f5e09ecfcc222752359b50ca84d619136e27"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/raw/scale120_600_operating_seed_results.csv",
+          "sha256": "0a390fdaaca990c6d0b497874af6dba5be95fad2b6d29e031e151d12b655fd66"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/raw/scale120_600_supplement_seed_results.csv",
+          "sha256": "ec49f2d969865fe2877ca504b8a635f0cce9d732ae26de285907acd0e0cf2b3a"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/scale120_600_protocol.json",
+          "sha256": "24f051c2c2880e1a0c97cae7b29232c9ea1eba5bb801ef1e6fdb920d93acdef3"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/SCALE_120_600.md",
+          "sha256": "4554447dc225339c4eb5bd1d29a8b020e7620270bcede234ba152f2eda743680"
         },
         {
           "path": "experiments/results/v7_679_paper/E1_main_table/aggregate/amil_selection.json",

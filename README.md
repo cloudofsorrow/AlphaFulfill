@@ -167,6 +167,7 @@ basic 系列与 E1 的生成参数不同：basic 使用随机城市、4 个实�
 **High／Max 主表扩展**
 
 - 论文运营比较补测 High 120 和 Max 600，每档 5 个实例 × 10 个配对到货 seeds。含成本、Cost/DLP、离线耗时、在线 Dispatch 毫秒/单和运营指标。[运营主表 CSV](experiments/results/v7_679_paper/E1_main_table/tables/main_table.csv) · [论文 LaTeX 表](experiments/results/v7_679_paper/E1_main_table/tables/main_table_case_120_600.tex) · [逐轨迹 CSV](experiments/results/v7_679_paper/E1_main_table/raw/scale120_600_operating_seed_results.csv)
+- 四档补充主表保留 E1、Basic 的历史结果，加入同一批新版 High／Max。Amil 展示 canonical E1 选出的 ν=0。[四档主表](experiments/results/v7_679_paper/E1_main_table/tables/main_table_appended.md) · [补充逐轨迹 CSV](experiments/results/v7_679_paper/E1_main_table/raw/scale120_600_supplement_seed_results.csv) · [复现说明](experiments/results/v7_679_paper/E1_main_table/replay/SCALE_120_600.md)
 
 以下命令在新的输出目录重跑非学习算法面板，不覆盖原始证据；需要 COPT，但不调用 LLM：
 

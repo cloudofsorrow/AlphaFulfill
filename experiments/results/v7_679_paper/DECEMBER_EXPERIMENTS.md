@@ -9,7 +9,8 @@
 
 | 实验 | 发布内容 |
 | --- | --- |
-| 补充主表 | [主表](E1_main_table/tables/main_table_appended.md) · [逐轨迹 CSV](E1_main_table/raw/main_table_appended_seed_results.csv) · [评估与校验代码](E1_main_table/replay) |
+| 历史补充主表（High 78／Max 260） | [历史表](E1_main_table/tables/main_table_appended_78_260.md) · [逐轨迹 CSV](E1_main_table/raw/main_table_appended_seed_results.csv) · [评估与校验代码](E1_main_table/replay) |
+| 新版运营主表与四档补充主表（High 120／Max 600） | [运营主表 CSV](E1_main_table/tables/main_table.csv) · [四档补充主表](E1_main_table/tables/main_table_appended.md) · [运营逐轨迹 CSV](E1_main_table/raw/scale120_600_operating_seed_results.csv) · [补充逐轨迹 CSV](E1_main_table/raw/scale120_600_supplement_seed_results.csv) · [复现说明](E1_main_table/replay/SCALE_120_600.md) |
 | Basic／High／Max 种群压力测试 | [节点汇总](../../02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/scale-5x10-population/node_summary.csv) · [逐轨迹 CSV](../../02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/scale-5x10-population/tests.csv) · [评估脚本](../../02-design/LLM_expert_loop/complexity_stress_population.py) |
 | 五维单因素压力测试 | [最终合图](../../02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/cost_and_runtime.svg) · [档位汇总](../../02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/scenario_summary.csv) · [逐轨迹 CSV](../../02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/one-factor-5x10-v2/tests.csv) · [评估](../../02-design/LLM_expert_loop/complexity_one_factor.py) · [在线计时](../../02-design/LLM_expert_loop/measure_one_factor_dispatch.py) |
 | 主干 API 用量 | [分阶段汇总](../../02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/generator_usage_summary.csv) · [逐代 CSV](../../02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/generator_usage_by_generation.csv) · [逐调用用量](../../02-design/LLM_expert_loop/reverse_astra_deepseek-001/analysis/cross-model-study/generator_usage_calls.jsonl) · [汇总脚本](../../02-design/LLM_expert_loop/summarize_expert_generator_usage.py) |
@@ -38,7 +39,7 @@ API 日志摘录保留供应商返回的 token 字段、成功状态和重试计
 
 Minimal 每档均有 2,700 条完整 Codex 测试轨迹。原版在 Basic 有 3,150 条，其中 g01–g07 的 1,000 条与此前发布的同面板记录逐条一致。其余三条线在 Basic、High、Max 各有 3、3、6 个种群成员未通过回放，记录在各档的 `candidate_regret_audit.csv`。测试最低点用来展示轨迹，训练阶段提交的策略按训练分数选出。
 
-[High／Max 实例目录](../../../static/data/instances/scale-5x10)保留两版实例。原名指向 120／600 组合的新面板，`_old` 目录保存 78／260 组合的历史输入及原始文件哈希。重建时沿原采样序列扩充订单目录，保留城市、仓库、SKU 数、距离、运费和需求区权重，按原库存规则重算库存数量。原补充主表仍用 78／260 组合及 g07、g10 的策略快照。
+[High／Max 实例目录](../../../static/data/instances/scale-5x10)保留两版实例。原名指向 120／600 组合的新面板，`_old` 目录保存 78／260 组合的历史输入及原始文件哈希。重建时沿原采样序列扩充订单目录，保留城市、仓库、SKU 数、距离、运费和需求区权重，按原库存规则重算库存数量。两版补充主表均沿用原版 Codex g07、Minimal g10 的策略快照。
 
 回放代码见 [Minimal 三档回放](../../02-design/LLM_expert_loop/replay_expanded_populations.py)、[原版 Basic 回放](../../02-design/LLM_expert_loop/replay_original_codex_basic.py)和[最终绘图脚本](../../02-design/LLM_expert_loop/plot_population_main_table.py)。在仓库根目录用同一 Python 环境运行时，可用 `--output` 写入新目录，例如：
 

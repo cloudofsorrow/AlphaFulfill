@@ -178,7 +178,9 @@ def verify_archive():
         assert math.isclose(row['online_ms_per_order'], row['online_dispatch_s']*1000/n, rel_tol=1e-12)
         complete.append(row)
     markdown,_ = render(complete)
-    table = ARCHIVE/'tables/main_table_appended.md'
+    table = ARCHIVE/'tables/main_table_appended_78_260.md'
+    if not table.is_file():
+        table = ARCHIVE/'tables/main_table_appended.md'
     table_rows = lambda text: [line for line in text.splitlines() if line.startswith('| ')]
     assert table_rows(markdown) == table_rows(table.read_text())
     print(f"{len(records)} rows, {len(complete)} completed trajectories, {len(arrivals)} paired arrivals.")
