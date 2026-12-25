@@ -1,0 +1,13 @@
+diff --git a/static/src/base_algorithm/jasin_sinha/policies.py b/static/src/base_algorithm/jasin_sinha/policies.py
+index ac6c16f..c0f6d84 100644
+--- a/static/src/base_algorithm/jasin_sinha/policies.py
++++ b/static/src/base_algorithm/jasin_sinha/policies.py
+@@ -216 +216,5 @@ def make_dpfc(sol: DLPSolution) -> Dispatcher:
+-    inst = sol.instance
++    return make_dpfc_from_partitions(sol.instance, _dpfc_exact_precompute(sol))
++
++
++def make_dpfc_from_partitions(inst, partitions) -> Dispatcher:
++    """Use already constructed DPFC line partitions."""
+@@ -218 +221,0 @@ def make_dpfc(sol: DLPSolution) -> Dispatcher:
+-    partitions = _dpfc_exact_precompute(sol)

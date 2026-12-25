@@ -508,7 +508,7 @@
       "name": "E1 and supplemental tables",
       "outputs": [
         {
-          "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table.csv",
+          "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table_e1_legacy.csv",
           "sha256": "34ed6bc2cdda39ddbbbd59b9a7da0ca5cde10ced04745f51b13a090e658231b2"
         },
         {
@@ -729,6 +729,47 @@
         }
       ],
       "code": []
+    },
+    {
+      "name": "Operating main table (120/600)",
+      "outputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table.csv",
+          "sha256": "1d660fcf717506ff3305cb84bee9de8a50c8bcbc027e890c2977aa057768dacb"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/tables/main_table_case_120_600.tex",
+          "sha256": "8389c9f30b873e7fe52803bb966365306ca9241d140351c8bda3a303349f0f94"
+        }
+      ],
+      "metadata_and_inputs": [
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/raw/scale120_600_operating_seed_results.csv",
+          "sha256": "0a390fdaaca990c6d0b497874af6dba5be95fad2b6d29e031e151d12b655fd66"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/scale120_600_protocol.json",
+          "sha256": "24f051c2c2880e1a0c97cae7b29232c9ea1eba5bb801ef1e6fdb920d93acdef3"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/aggregate/amil_selection.json",
+          "sha256": "d6b9390e27acda16b58555e3256f179a38e2d3b614219049ae45224966e94e68"
+        }
+      ],
+      "code": [
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/run_scale_refresh.py",
+          "sha256": "e5a771153ee94369413cbac08cb422027904b123fff7b3021cae825e874e83ee"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/publish_scale_refresh.py",
+          "sha256": "0082966ba64928a0318409d8a8e1ae6dc31a241bc95567863df65d726f4bb8d5"
+        },
+        {
+          "path": "experiments/results/v7_679_paper/E1_main_table/replay/static_dpfc_source.patch",
+          "sha256": "720773e640935cc2c076bd36f463f4ac6eb18bcdd9b9dfa3b60a598dfa059ad4"
+        }
+      ]
     }
   ]
 }

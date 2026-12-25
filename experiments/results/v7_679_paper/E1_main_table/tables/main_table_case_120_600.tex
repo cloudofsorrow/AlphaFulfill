@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Scale extension to the operating comparison. High and Max contain 120 and 600 order types. Each mean uses five instances and ten paired arrival streams per instance. Dispatch timing includes online reoptimization.}
+\label{tab:case-main-scale}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Policy & \multicolumn{2}{c}{High (120 types)} & \multicolumn{2}{c}{Max (600 types)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+& Cost/DLP & ms/order & Cost/DLP & ms/order \\
+\midrule
+Selected \OURMETHOD{} output & 1.0066 & 0.0822 & 1.0106 & 0.1563 \\
+Myopic-JS & 1.1187 & 0.0052 & 1.1368 & 0.0053 \\
+Zhao-Myopic & 1.0278 & 0.0619 & 1.0226 & 0.0670 \\
+DPFC & 1.0321 & 0.0092 & 1.0489 & 0.0106 \\
+Amil ($\nu=0$) & 1.0255 & 0.0223 & 1.0425 & 0.0189 \\
+HDPO-H3 & N/A & N/A & N/A & N/A \\
+PPO-G12 & N/A & N/A & N/A & N/A \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize HDPO-H3 uses a 20-SKU checkpoint. The PPO-G12 inference implementation is unavailable for these panels.
+\end{table}

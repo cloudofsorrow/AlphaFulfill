@@ -164,6 +164,10 @@ basic 系列与 E1 的生成参数不同：basic 使用随机城市、4 个实�
 - DLP 便捷索引：[`aggregate/dlp_reference.csv`](experiments/results/v7_679_paper/E1_main_table/aggregate/dlp_reference.csv)；原始精度以逐 seed CSV 的 `dlp_cost` 为准。
 - 其他历史结果：[`experiments/results/v7_679_paper/`](experiments/results/v7_679_paper/) 还保留 E2 scaling、E3 lineage 和 E4 late-shift；它们不属于当前论文五组主实验，运行所需输入与历史条件需分别核对。
 
+**High／Max 主表扩展**
+
+- 论文运营比较补测 High 120 和 Max 600，每档 5 个实例 × 10 个配对到货 seeds。含成本、Cost/DLP、离线耗时、在线 Dispatch 毫秒/单和运营指标。[运营主表 CSV](experiments/results/v7_679_paper/E1_main_table/tables/main_table.csv) · [论文 LaTeX 表](experiments/results/v7_679_paper/E1_main_table/tables/main_table_case_120_600.tex) · [逐轨迹 CSV](experiments/results/v7_679_paper/E1_main_table/raw/scale120_600_operating_seed_results.csv)
+
 以下命令在新的输出目录重跑非学习算法面板，不覆盖原始证据；需要 COPT，但不调用 LLM：
 
 ```bash
