@@ -1,0 +1,57 @@
+{
+  "source_repository_commit": "119bfa6f254dd595a8c7cf8ce24d38b52ebf69f5",
+  "policy": "experiments/01-capability/E-autonomous-agent-baseline/codex-context-minimal-patience3-001/exploration/evaluations/20261222T153438-17577fbc-g22-tight_lp_tolerance/policy.py",
+  "policy_sha256": "7c0ed5d0798e0c426131abc5f27e29fd2785ee222471f8605d6e833f0cc888a4",
+  "arrival_seeds": [
+    147,
+    505,
+    973,
+    1681,
+    2857,
+    4697,
+    5508,
+    6827,
+    8388,
+    9672
+  ],
+  "panels": {
+    "max": [
+      "max_081",
+      "max_082",
+      "max_083",
+      "max_084",
+      "max_085"
+    ],
+    "high": [
+      "high_081",
+      "high_082",
+      "high_083",
+      "high_084",
+      "high_085"
+    ],
+    "E1": [
+      "canonical_10city_5fc_20item_n5_s41001",
+      "canonical_10city_5fc_20item_n5_s41002",
+      "canonical_10city_5fc_20item_n5_s41003",
+      "canonical_10city_5fc_20item_n5_s41004",
+      "canonical_10city_5fc_20item_n5_s41005"
+    ],
+    "basic": [
+      "basic_081",
+      "basic_082",
+      "basic_083",
+      "basic_084",
+      "basic_085"
+    ]
+  },
+  "source_protocol_files": {
+    "experiments/results/v7_679_paper/E1_main_table/replay/scale120_600_protocol.json": "24f051c2c2880e1a0c97cae7b29232c9ea1eba5bb801ef1e6fdb920d93acdef3",
+    "experiments/results/v7_679_paper/E1_main_table/replay/recorded_protocol.json": "bae6ff6b47b324008f77f1b5deb841cfedb4a2ace6151482e31f66206beb4847",
+    "experiments/results/v7_679_paper/E1_main_table/replay/dlp_bounds.json": "28830379da0cb6fdb418325c7a00b9a26bebd1d0096730b0aa2b6bfcda559d25"
+  },
+  "n_trajectories": 200,
+  "seed_result_file_sha256": "198228aa77029298c3fb9999540dc34367ca53691fe5bb91a4af89d6160e716c",
+  "policy_rng_id": "codex_minimal",
+  "evaluation_command": "python replay_g22.py /path/to/AlphaFulfill /path/to/output",
+  "timing": "dispatch-only wall time in milliseconds per order; online reoptimization included; up to 70 parallel trajectories; one solver thread"
+}

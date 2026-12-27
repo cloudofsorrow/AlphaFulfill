@@ -1,0 +1,59 @@
+{
+  "source_repository_commit": "119bfa6f254dd595a8c7cf8ce24d38b52ebf69f5",
+  "policy": "experiments/01-capability/E-autonomous-agent-baseline/codex-context-minimal-patience3-001/exploration/evaluations/20261222T153104-78e1bce5-g19-fallback_no_feedback/policy.py",
+  "policy_sha256": "7b6dfd7a8d331b1a4b7bee4747ffb346a17654a7161a77d5b4ed31dae7a305f1",
+  "selection": "minimum mean Basic training cost, tie broken by elapsed time",
+  "stopping_generations": [
+    20,
+    21,
+    22
+  ],
+  "panels": {
+    "basic": [
+      "basic_081",
+      "basic_082",
+      "basic_083",
+      "basic_084",
+      "basic_085"
+    ],
+    "high": [
+      "high_081",
+      "high_082",
+      "high_083",
+      "high_084",
+      "high_085"
+    ],
+    "max": [
+      "max_081",
+      "max_082",
+      "max_083",
+      "max_084",
+      "max_085"
+    ]
+  },
+  "arrival_seeds": [
+    147,
+    505,
+    973,
+    1681,
+    2857,
+    4697,
+    5508,
+    6827,
+    8388,
+    9672
+  ],
+  "policy_rng_id": "codex_minimal",
+  "n_trajectories": 150,
+  "seed_result_file_sha256": "754dd6cd39b88cc868296d66de4b0a9a8fb720378b478b737a0725986cdc2515",
+  "source_protocol_files": {
+    "experiments/results/v7_679_paper/E1_main_table/replay/recorded_protocol.json": "bae6ff6b47b324008f77f1b5deb841cfedb4a2ace6151482e31f66206beb4847",
+    "experiments/results/v7_679_paper/E1_main_table/replay/dlp_bounds.json": "28830379da0cb6fdb418325c7a00b9a26bebd1d0096730b0aa2b6bfcda559d25",
+    "experiments/results/v7_679_paper/E1_main_table/replay/scale120_600_protocol.json": "24f051c2c2880e1a0c97cae7b29232c9ea1eba5bb801ef1e6fdb920d93acdef3",
+    "experiments/results/v7_679_paper/E1_main_table/replay/run_scale_refresh.py": "e5a771153ee94369413cbac08cb422027904b123fff7b3021cae825e874e83ee",
+    "experiments/results/v7_679_paper/E1_main_table/replay/run_benchmark.py": "25bf3f5d833479a0b20b528f09aa102c139e349054b9026203888ef88f14c626"
+  },
+  "timing": "Mean across 50 trials of wall milliseconds spent in dispatch divided by arrivals, including online optimization. Up to 70 processes, one solver thread each.",
+  "evaluation_command": "python replay_g19.py /path/to/AlphaFulfill /path/to/fresh-output",
+  "validation": "All 150 costs, DLP values, arrivals and units matched the archived batch-19 population replay."
+}

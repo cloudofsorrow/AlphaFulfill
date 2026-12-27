@@ -1,0 +1,92 @@
+[
+  {
+    "method": "human",
+    "label": "Human expert",
+    "kind": "human",
+    "fork_generation": 0,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/sessions/deepseek-v4-pro_20260824_095349_guided_g016-g019_human-simplify",
+    "last_generation": 19,
+    "run_state": "historical_complete"
+  },
+  {
+    "method": "astra_g005",
+    "label": "Astra @ g005",
+    "kind": "astra",
+    "fork_generation": 5,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/runs/human-astra-high-001-g005",
+    "last_generation": 18,
+    "run_state": "early_stop"
+  },
+  {
+    "method": "hint_g005",
+    "label": "Astra + human insight @ g005",
+    "kind": "hint",
+    "fork_generation": 5,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/runs/human-hint-astra-high-001-g005",
+    "last_generation": 19,
+    "run_state": "finished"
+  },
+  {
+    "method": "evolution_g005",
+    "label": "Evolution @ g005",
+    "kind": "evolution",
+    "fork_generation": 5,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/runs/human-evolution-001-g005",
+    "last_generation": 15,
+    "run_state": "early_stop"
+  },
+  {
+    "method": "astra_g011",
+    "label": "Astra @ g011",
+    "kind": "astra",
+    "fork_generation": 11,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/runs/human-astra-high-001-g011",
+    "last_generation": 18,
+    "run_state": "early_stop"
+  },
+  {
+    "method": "hint_g011",
+    "label": "Astra + human insight @ g011",
+    "kind": "hint",
+    "fork_generation": 11,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/runs/human-hint-astra-high-001-g011",
+    "last_generation": 19,
+    "run_state": "finished"
+  },
+  {
+    "method": "evolution_g011",
+    "label": "Evolution @ g011",
+    "kind": "evolution",
+    "fork_generation": 11,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/runs/human-evolution-001-g011",
+    "last_generation": 16,
+    "run_state": "early_stop"
+  },
+  {
+    "method": "astra_g015",
+    "label": "Astra @ g015",
+    "kind": "astra",
+    "fork_generation": 15,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/runs/human-astra-high-001-g015",
+    "last_generation": 19,
+    "run_state": "finished"
+  },
+  {
+    "method": "hint_g015",
+    "label": "Astra + human insight @ g015",
+    "kind": "hint",
+    "fork_generation": 15,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/runs/human-hint-astra-high-001-g015",
+    "last_generation": 19,
+    "run_state": "finished"
+  },
+  {
+    "method": "evolution_g015",
+    "label": "Evolution @ g015",
+    "kind": "evolution",
+    "fork_generation": 15,
+    "run": "/DATA/disk0/xutianyi/projects/AlphaFulfill/experiments/02-design/LLM_expert_loop/runs/human-evolution-001-g015",
+    "last_generation": 19,
+    "run_state": "generation_limit"
+  }
+]

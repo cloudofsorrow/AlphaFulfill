@@ -1,0 +1,12 @@
+{
+  "unique_pairs": 300,
+  "complete_pairs": 297,
+  "failed_pairs": 3,
+  "complete_points": 98,
+  "points": 98,
+  "population_memberships": 1081,
+  "source_populations_match_at_forks": true,
+  "successful_unique_simulations": 2975,
+  "source_runs_modified": false,
+  "model_calls": 0
+}

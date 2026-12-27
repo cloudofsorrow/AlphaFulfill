@@ -1,0 +1,238 @@
+{
+  "id": 453,
+  "origin": "expert_extra_dispatch",
+  "generation": 15,
+  "parent_ids": [
+    380
+  ],
+  "dispatch_attempt": 0,
+  "human_tags": [
+    {
+      "id": "g005-reactivate-scenario-duals",
+      "status": "deactivated",
+      "scope": "dispatch",
+      "severity": "medium",
+      "title": "采用到达率上界hazard并保留有效演化偏离",
+      "instruction": "将 dispatch.py 的库存机会成本统一为当前强个体453的到达率上界版本（453的入口为 _compute_dynamic_penalties，其他目标修改相应penalty/lam构建段），保留各自P/Artifact和既有整单分配求解器：H=max(T-t-1,0)，对订单中商品i计算 a_i=sum_{q:i in order_types[q],j'} inst.lam[q,j']；scale=max(max_{当前订单i,有库存真实仓k}(c[0,i,j]-c[k,i,j]),0)+max_k b[k,j]，再以1e-6为下界。真实可用(k,i)令r=preferred_rate[k,i]、s=S[k,i]、s0=inst.S[k,i]；old=scale*clip(1-s/(r*H),0,1)，r或H为零时old=0。u=min(r,a_i)，没有到达需求时u=0；明确不要再用s0/T截断u，否则把受供给约束的消费速度误作需求强度。price0=scale*max(0,1-s0/max(r*T,1e-12))；price0>1e-9且u>1e-12时，以mu0=u*T、muc=u*H，p0=0.5*math.erfc((s0-0.5-mu0)/sqrt(max(2*mu0,1e-12)))，pc同式用s,muc且muc=0时pc=0，hazard=clip(price0*pc/max(p0,1e-6),0,scale)，penalty=0.5*old+0.5*hazard；否则penalty=old。仓0无机会惩罚，真实缺库存选项禁止，当前订单箱费按实际使用仓各计一次。明确这是使用到达概率上界的正态尾部启发式，不宣称每仓真实流量等于总需求，也不把目标率当真正需求分布。使用math.erfc；策略说明应准确写scale为相加、未来期为T-t-1、u由真实商品到达率限制。保持正确且已符合的实现，不为满足旧g011公式退回库存/T上界或max(gap,box)尺度；不更改P，不新增跨订单状态。",
+      "rationale": "453由g015专家额外dispatch产生，正式cost112282.15137297031，较g014改善31.33329690547，usage门槛通过。它偏离g011指令却改进成本，故明确更新研究决断而非要求模型恢复较差旧公式，标签由checker按新版判定。局部三实例消融只恢复库存/T上界会使cost分别增加52.9852、20.0535、33.0990；binomial方差变体平均仅改善约0.10且2/3实例退步，不据此再加复杂改动。将453 D移植到382 P的副本在同三实例均改善，分别25.2357、20.7058、14.9615；382已有P时间9.8023秒，453为11.4173秒。移植没有额外模型调用或正式回写；未验证整个面板或信息门槛，仍由正式选择决定。当前是最后一次决策，应优先传播已有明确训练收益机制，同时保留普通P/D探索和所有checker问题。",
+      "created_at": "2026-11-16",
+      "source": "Astra Expert/human-astra-high-001-g005",
+      "deactivated_at": "2026-11-17T06:39:56",
+      "deactivated_by": "checker:gpt-6.1-sol",
+      "deactivation_reason": "Dispatch implements the additive scale, T-t-1 horizon, item-arrival-capped erfc hazard, and requested mixture without an inventory/T cap.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-11-16T23:46:55",
+          "by": "Astra Expert/human-astra-high-001-g005",
+          "instruction": "修改 presolve.py 的 _solve_lp：以可从零增长的投影加性次梯度更新替换 new_lam = lam * exp(step * rel)。用 violation=usage-S、scale=max(S,1)、rel=clip(violation/scale,-1,1)，例如 eta=0.2*shadow_cap/(1+0.05*it)，lam=clip(lam+eta*rel,0,shadow_cap)；保留无需求坐标归零与零库存处理。不要再因尾段平均 usage 小于 S 就将 avg_lam 强制清零：振荡下这不是互补松弛证明。每轮计算有效对偶界 sum_d d*min_assignment(sum(c+lam)+按使用仓计一次b)-sum_real lam*S，保留最佳对偶界对应的价格用于返回和情景热启动（初始价格也参与比较；不得用逐坐标最大价格拼接）。维持 preferred_rate 输出接口及现有情景到目标率转换，让后续适配真实消费信号。用单商品 c0=10,c1=1,b=0,S1=2,需求=10 检查零热启动能走向价格9、对偶界82；不得把这个反例参数硬编码为真实实例策略。"
+        },
+        {
+          "event": "expert_revise",
+          "at": "2026-11-17T04:31:53",
+          "by": "Astra Expert/human-astra-high-001-g005",
+          "review_id": "human-astra-high-001-g005-g00011",
+          "previous": {
+            "scope": "presolve",
+            "title": "让情景对偶价格能够从零响应新增稀缺性",
+            "instruction": "修改 presolve.py 的 _solve_lp：以可从零增长的投影加性次梯度更新替换 new_lam = lam * exp(step * rel)。用 violation=usage-S、scale=max(S,1)、rel=clip(violation/scale,-1,1)，例如 eta=0.2*shadow_cap/(1+0.05*it)，lam=clip(lam+eta*rel,0,shadow_cap)；保留无需求坐标归零与零库存处理。不要再因尾段平均 usage 小于 S 就将 avg_lam 强制清零：振荡下这不是互补松弛证明。每轮计算有效对偶界 sum_d d*min_assignment(sum(c+lam)+按使用仓计一次b)-sum_real lam*S，保留最佳对偶界对应的价格用于返回和情景热启动（初始价格也参与比较；不得用逐坐标最大价格拼接）。维持 preferred_rate 输出接口及现有情景到目标率转换，让后续适配真实消费信号。用单商品 c0=10,c1=1,b=0,S1=2,需求=10 检查零热启动能走向价格9、对偶界82；不得把这个反例参数硬编码为真实实例策略。",
+            "rationale": "当前最佳94 cost=112462.312094。_solve_lp 使用乘法更新并在尾段有余量时清零，后续40轮情景可由零热启动。审计局部反例 b97a474a2ed24ae1be4c349fa29e3b48：零热启动40轮价格约1.009e-6、对偶界10.000008，而已知最优界82、价格9；200轮仍仅0.003249。默认非零启动200轮接近最优，说明问题集中在短情景/零启动，并非宣称所有实例失败。库存机会成本被低估可能导致过早耗尽，修复优先于效率微调；未做全训练消融。",
+            "status": "open"
+          }
+        },
+        {
+          "event": "expert_revise",
+          "at": "2026-11-17T06:14:17",
+          "by": "Astra Expert/human-astra-high-001-g005",
+          "review_id": "human-astra-high-001-g005-g00015",
+          "previous": {
+            "scope": "dispatch",
+            "title": "从情景价格修复转向动态缺货概率混合",
+            "instruction": "修改 dispatch.py 中从 preferred_rate 与 S 构造库存机会成本的函数（278为 _compute_penalties，其他个体为 _compute_dynamic_lam 或 dispatch 中相应段），使用下述初始价格锚定的概率混合，保留既有整单分配求解器和每个使用仓只计一次箱费。对当前订单统一 scale=max(max_{i在当前订单,k>0且S[k,i]>0}(c[0,i,j]-c[k,i,j]), max_k b[k,j], 1e-6)，负差不影响max；采用278的这一尺度而非全局gap+box或系统总库存附加惩罚。每个可用真实仓商品令 r=preferred_rate[k,i]、s=S[k,i]、s0=inst.S[k,i]，old=scale*clip(1-s/(r*max(T-t,0)),0,1)，r或剩余期为零时old=0。令 u=min(r,s0/max(T,1))，price0=scale*max(0,1-s0/max(r*T,1e-12))。当price0>1e-9且u>1e-12时，mu0=u*T，muc=u*max(T-t-1,0)，p0=0.5*math.erfc((s0-0.5-mu0)/sqrt(max(2*mu0,1e-12)))；muc>0时pc同式用s,muc，否则pc=0。hazard=min(scale,price0*pc/max(p0,1e-6))；最终penalty=0.5*old+0.5*hazard。其余坐标用old；仓0 penalty=0，缺库存真实选项不可用。使用math.erfc而非不存在的np.erf/np.erfc；不修改P或Artifact格式，不增加跨订单状态。preferred_rate在这里是价格编码的目标率，u只是规划使用率代理，正态尾部仅是启发式概率近似，不能声称真实需求分布/最优保证。更新策略说明与实际实现一致；保留已有checker要求的可行性/下界修复，不把旧标签修订宣称为旧问题已全部结案。",
+            "rationale": "g006–g011由94价格修复谱系产生当前12名，最佳278的旧标签已被checker结案；当前种群cost仅相差约6.79，继续反复P修复的边际成本收益变小，且近期29个适配session全部候选失败。将本轮搜索重心转到动态库存价值的形状，旧版本和结案权限保留在历史中，现有consistency标签仍独立约束对应问题。278副本在20个训练实例、seed111的对照：baseline 112319.00419694127（复现正式训练均值），50%混合112314.4206555249，平均下降4.58354141637，13/20实例改善、7个退步；这是小幅探索性训练证据，不是独立测试收益。其他谱系使用相近价格编码率但未逐一验证，因此让正式变异/适配/选择决定是否保留，不直接替换任何个体。",
+            "status": "open"
+          }
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-11-17T06:39:56",
+          "by": "checker:gpt-6.1-sol",
+          "reason": "Dispatch implements the additive scale, T-t-1 horizon, item-arrival-capped erfc hazard, and requested mixture without an inventory/T cap."
+        }
+      ]
+    }
+  ],
+  "consistency_tags": [
+    {
+      "id": "consistency_fix_01",
+      "status": "open",
+      "scope": "both",
+      "severity": "high",
+      "title": "checker-flagged intent-vs-implementation inconsistency",
+      "instruction": "- [presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound includes box[k] even when k is already in used_set. This can overestimate remaining cost and prune improving assignments, yet the oracle returns exact=True and its assignment cost is used as a valid Lagrangian lower bound.",
+      "rationale": "Automated consistency audit found the implementation diverges from its own stated intent (comments / Artifact metadata) or from the environment semantics; fix the mismatch while preserving the idea.",
+      "created_at": "2026-11-17",
+      "source": "checker:gpt-6.1-sol",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-11-17T01:16:35",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12, the assignment oracle uses greedy/local search. Its assignment objective minus the capacity term is not guaranteed to be a dual lower bound, contrary to the purpose comment and Artifact description claiming best effective dual-bound snapshots."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T01:57:42",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12, the assignment oracle uses greedy/local search. Its assignment objective minus the capacity term is not guaranteed to be a dual lower bound, contrary to the purpose comment and Artifact description claiming best-dual-bound snapshots."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T02:44:58",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] The large-K small-order branch-and-bound is not guaranteed exact: its remaining-cost bound adds box[k] even when k is already in used_set and its box fee has already been charged. This can overestimate completion cost and prune improving assignments. Nevertheless, the result is marked exact=True and its assignment objective is used as a purported valid Lagrangian lower bound.",
+            "[dispatch] The promised zero-penalty fallback for invalid artifacts is incomplete: numeric conversion of preferred_rate is unguarded and can raise for nonnumeric data.",
+            "[dispatch] Nonfinite artifact entries are repaired individually while other entries are retained, allowing nonzero penalties from an invalid artifact instead of the stated zero-penalty fallback."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T03:30:54",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] The K>12, n<=5 branch-and-bound remaining-cost bound includes box[k] even for facilities already in used_set. It can overestimate completion cost and prune improving assignments, yet the result is marked exact=True and used as a purported valid dual lower bound.",
+            "[dispatch] _get_artifact_rates performs unguarded numeric conversion, so nonnumeric preferred_rate data can raise instead of triggering the promised zero-penalty fallback.",
+            "[dispatch] Nonfinite preferred_rate entries are replaced individually while valid entries are retained, allowing nonzero penalties from an invalid artifact instead of whole-signal zero penalties."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T04:14:16",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and n<=5, the branch-and-bound completion bound adds box[k] even when k is already in used_set and its current-order fee has already been paid. The bound can overestimate completion cost and prune improving assignments, yet the returned assignment is marked exact=True and used as a purported valid dual lower bound.",
+            "[dispatch] _get_artifact_rates performs unguarded float conversion, so nonnumeric preferred_rate data can raise instead of activating the promised zero-penalty fallback.",
+            "[dispatch] _get_artifact_rates replaces nonfinite entries individually and retains other entries. An invalid preferred_rate artifact can therefore generate nonzero penalties, contrary to the whole-signal zero-penalty fallback."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T04:51:07",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and n<=5, the branch-and-bound completion bound includes box[k] even for facilities already in used_set. It can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid dual lower bound.",
+            "[dispatch] The strategy says the local scale is the largest variable saving plus the largest box fee, but _compute_dynamic_penalties uses their maximum."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T05:15:28",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound includes box[k] for facilities already in used_set. It can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid dual lower bound.",
+            "[dispatch] The strategy specifies the largest variable saving plus the largest box fee, but _compute_dynamic_penalties uses their maximum."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T05:40:16",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound includes box[k] even for facilities already in used_set. This can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid dual lower bound.",
+            "[dispatch] DISPATCH_STRATEGY specifies the largest fallback-to-real variable saving plus the largest box fee, but _compute_dynamic_penalties uses their maximum."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T06:06:02",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound adds box[k] even when k is already in used_set. It can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid Lagrangian lower bound."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T06:39:56",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound adds box[k] even when k is already in used_set. This can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid Lagrangian lower bound."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T07:07:36",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound adds box[k] even for facilities already in used_set. This can overestimate remaining cost and prune improving assignments, but the returned assignment is marked exact=True and its cost is used as a valid Lagrangian lower bound."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T07:32:36",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound includes box[k] even when k is already in used_set. This can overestimate remaining cost and prune improving assignments, yet the oracle returns exact=True and its assignment cost is used as a valid Lagrangian lower bound."
+          ]
+        }
+      ]
+    }
+  ],
+  "review_metadata": {
+    "historical_import": true,
+    "source_id": 94
+  },
+  "result": {
+    "presolve_code": "# PRESOLVE_PURPOSE: Provide capacity-aware expected per-period target rates by facility and item.\n# Prices come from an additive projected-subgradient Lagrangian relaxation. For K<=12 the\n# order-assignment oracle is exact subset DP. For K>12 small orders are solved exactly by\n# branch-and-bound; otherwise a valid one-box-charge lower bound is used for best-price\n# retention while a fast greedy/local-search oracle supplies the subgradient direction.\n# The presolve keeps the full shadow-price vector with the best valid Lagrangian lower bound,\n# then converts expected prices into target-rate signals that a dispatch-side stock-coverage\n# penalty can consume.\n# ARTIFACT_DATA_SCHEMA: {\"preferred_rate\": (K, I) float32 numpy array where K=inst.n_facilities\n# and I=number of items; \"item_ids\": (I,) int32 numpy array; \"facility_ids\": (K,) int32 numpy array.\n# preferred_rate[k,i] is the expected number of arriving orders per period that should be used\n# as a target for real facility k and item i. Facility 0 is always zero.}\n\n\ndef _exact_assignment(c, items, j, lam, popcount, box_sum):\n    K = c.shape[0]\n    n = len(items)\n    limit = len(box_sum)\n\n    item_costs = []\n    for idx, item in enumerate(items):\n        arr = [float(\"inf\")] * limit\n        for mask in range(1, limit):\n            lsb = mask & -mask\n            k = lsb.bit_length() - 1\n            prev = mask ^ lsb\n            val = float(c[k, item, j]) + (float(lam[k, item]) if k > 0 else 0.0)\n            prev_val = arr[prev]\n            arr[mask] = val if val < prev_val else prev_val\n        item_costs.append(arr)\n\n    best_mask = 0\n    best_cost = float(\"inf\")\n\n    for mask in range(1, limit):\n        if popcount[mask] > n:\n            continue\n        total = box_sum[mask]\n        if total >= best_cost:\n            continue\n        feasible = True\n        for arr in item_costs:\n            v = arr[mask]\n            if v >= float(\"inf\"):\n                feasible = False\n                break\n            total += v\n            if total >= best_cost:\n                feasible = False\n                break\n        if feasible and total < best_cost - 1e-12:\n            best_cost = total\n            best_mask = mask\n\n    if best_mask == 0:\n        return {item: 0 for item in items}\n\n    assign = {}\n    for idx, item in enumerate(items):\n        best_k = 0\n        best_c = float(\"inf\")\n        m = best_mask\n        while m:\n            lsb = m & -m\n            k = lsb.bit_length() - 1\n            val = float(c[k, item, j]) + (float(lam[k, item]) if k > 0 else 0.0)\n            if val < best_c - 1e-12 or (val <= best_c + 1e-12 and k > 0 and best_k == 0):\n                best_c = val\n                best_k = k\n            m ^= lsb\n        assign[item] = best_k\n    return assign\n\n\ndef _greedy_assignment(c, b, items, j, lam):\n    K = c.shape[0]\n    box = [float(b[k, j]) for k in range(K)]\n\n    item_cost = []\n    for k in range(K):\n        row = []\n        lam_k = lam[k] if k > 0 else None\n        for item in items:\n            val = float(c[k, item, j])\n            if lam_k is not None:\n                val += float(lam_k[item])\n            row.append(val)\n        item_cost.append(row)\n\n    assign = {}\n    used = set()\n    for idx, item in enumerate(items):\n        best_k = 0\n        best_cost = float(\"inf\")\n        for k in range(K):\n            val = item_cost[k][idx] + (0.0 if k in used else box[k])\n            if val < best_cost - 1e-12 or (val <= best_cost + 1e-12 and k > 0 and best_k == 0):\n                best_cost = val\n                best_k = k\n        assign[item] = best_k\n        used.add(best_k)\n\n    def total_cost(a):\n        total = sum(box[k] for k in set(a.values()))\n        for idx, item in enumerate(items):\n            total += item_cost[a[item]][idx]\n        return total\n\n    current = total_cost(assign)\n    improved = True\n    passes = 0\n\n    while improved and passes < 10:\n        improved = False\n        passes += 1\n\n        for idx, item in enumerate(items):\n            old = assign[item]\n            for k in range(K):\n                if k == old:\n                    continue\n                new_assign = assign.copy()\n                new_assign[item] = k\n                cost = total_cost(new_assign)\n                if cost < current - 1e-12:\n                    assign = new_assign\n                    current = cost\n                    improved = True\n                    break\n            if improved:\n                break\n\n        if improved:\n            continue\n\n        used_facs = set(assign.values())\n        for old_k in used_facs:\n            items_old = [item for item in items if assign[item] == old_k]\n            if not items_old:\n                continue\n            for new_k in range(K):\n                if new_k == old_k:\n                    continue\n                new_assign = assign.copy()\n                for item in items_old:\n                    new_assign[item] = new_k\n                cost = total_cost(new_assign)\n                if cost < current - 1e-12:\n                    assign = new_assign\n                    current = cost\n                    improved = True\n                    break\n            if improved:\n                break\n\n    return assign\n\n\ndef _solve_order_assignment(c, b, items, j, lam, popcount, box_sum_by_j):\n    if popcount is not None and box_sum_by_j is not None:\n        return _exact_assignment(c, items, j, lam, popcount, box_sum_by_j[j]), True\n\n    n = len(items)\n    if n <= 5:\n        K = c.shape[0]\n        box = [float(b[k, j]) for k in range(K)]\n\n        item_fac = []\n        min_rows = []\n        for item in items:\n            row = []\n            for k in range(K):\n                val = float(c[k, item, j])\n                if k > 0:\n                    val += float(lam[k, item])\n                row.append(val)\n            item_fac.append(row)\n            min_rows.append(min(row))\n\n        suffix_min = [0.0] * (n + 1)\n        for i in range(n - 1, -1, -1):\n            suffix_min[i] = suffix_min[i + 1] + min_rows[i]\n\n        greedy = _greedy_assignment(c, b, items, j, lam)\n\n        def total_cost(a):\n            return sum(box[k] for k in set(a.values())) + sum(\n                item_fac[idx][a[item]] for idx, item in enumerate(items)\n            )\n\n        best_assign = greedy\n        best_cost = total_cost(greedy)\n        assign = {}\n        used_set = set()\n        current = 0.0\n\n        def dfs(idx):\n            nonlocal best_assign, best_cost, current\n\n            if idx == n:\n                if current < best_cost - 1e-12:\n                    best_assign = assign.copy()\n                    best_cost = current\n                return\n\n            rem_lb = suffix_min[idx]\n            for p in range(idx, n):\n                cand_with_box = min(item_fac[p][k] + box[k] for k in range(K))\n                cand = cand_with_box + suffix_min[idx] - min_rows[p]\n                if cand > rem_lb:\n                    rem_lb = cand\n\n            if current + rem_lb >= best_cost - 1e-12:\n                return\n\n            order = sorted(\n                range(K),\n                key=lambda k: item_fac[idx][k] + (box[k] if k not in used_set else 0.0),\n            )\n\n            for k in order:\n                is_new = k not in used_set\n                add = item_fac[idx][k] + (box[k] if is_new else 0.0)\n                if current + add >= best_cost - 1e-12:\n                    continue\n\n                assign[items[idx]] = k\n                if is_new:\n                    used_set.add(k)\n                current += add\n\n                dfs(idx + 1)\n\n                current -= add\n                if is_new:\n                    used_set.remove(k)\n                del assign[items[idx]]\n\n        dfs(0)\n        return best_assign, True\n\n    return _greedy_assignment(c, b, items, j, lam), False\n\n\ndef _solve_lp(orders, S, c, b, K, I, popcount, box_sum_by_j, shadow_cap,\n              warm=None, max_iter=200, tail_avg=50, item_demand_mask=None):\n    lam = np.zeros((K, I), dtype=np.float64)\n\n    if warm is not None:\n        lam = warm.copy()\n    else:\n        if K > 1:\n            lam[1:, :] = 0.0\n\n    lam[0, :] = 0.0\n\n    if K > 1:\n        if item_demand_mask is not None:\n            update_mask = np.broadcast_to(item_demand_mask.reshape(1, I), (K - 1, I)).copy()\n            lam[1:, :] = np.where(update_mask, lam[1:, :], 0.0)\n        else:\n            update_mask = np.ones((K - 1, I), dtype=bool)\n\n        zero_stock = S[1:, :] <= 1e-9\n        lam[1:, :] = np.where(update_mask & zero_stock, shadow_cap, lam[1:, :])\n        lam[1:, :] = np.where(update_mask, lam[1:, :], 0.0)\n    else:\n        update_mask = None\n\n    avg_usage = np.zeros((K, I), dtype=np.float64)\n    tail_start = max_iter - tail_avg\n    if tail_start < 0:\n        tail_start = 0\n        tail_avg = max_iter\n\n    best_lam = lam.copy()\n    best_bound = -np.inf\n\n    for it in range(max_iter):\n        usage = np.zeros((K, I), dtype=np.float64)\n        bound = 0.0\n\n        for items, j, d in orders:\n            assign, exact = _solve_order_assignment(c, b, items, j, lam, popcount, box_sum_by_j)\n\n            if exact:\n                order_bound = 0.0\n                used = set()\n                for item in items:\n                    k = assign[item]\n                    order_bound += float(c[k, item, j])\n                    if k > 0:\n                        order_bound += float(lam[k, item])\n                    used.add(k)\n                    usage[k, item] += d\n                for k in used:\n                    order_bound += float(b[k, j])\n            else:\n                for item in items:\n                    k = assign[item]\n                    usage[k, item] += d\n\n                min_v = []\n                for item in items:\n                    min_v.append(min(\n                        float(c[k, item, j]) + (float(lam[k, item]) if k > 0 else 0.0)\n                        for k in range(K)\n                    ))\n\n                order_bound = sum(min_v)\n                for idx, item in enumerate(items):\n                    cand = min(\n                        float(c[k, item, j]) + (float(lam[k, item]) if k > 0 else 0.0) + float(b[k, j])\n                        for k in range(K)\n                    )\n                    cand += sum(min_v) - min_v[idx]\n                    if cand > order_bound:\n                        order_bound = cand\n\n            bound += d * order_bound\n\n        bound -= float(np.sum(lam[1:, :] * S[1:, :]))\n\n        if bound > best_bound:\n            best_bound = bound\n            best_lam = lam.copy()\n\n        if it >= tail_start:\n            avg_usage += usage\n\n        if K > 1:\n            violation = usage[1:, :] - S[1:, :]\n            scale = np.maximum(S[1:, :], 1.0)\n            rel = np.clip(violation / scale, -1.0, 1.0)\n            eta = 0.2 * shadow_cap / (1.0 + 0.05 * it)\n            lam[1:, :] = np.clip(lam[1:, :] + eta * rel, 0.0, shadow_cap)\n\n            zero_stock = S[1:, :] <= 1e-9\n            lam[1:, :] = np.where(update_mask & zero_stock, shadow_cap, lam[1:, :])\n            lam[1:, :] = np.where(update_mask, lam[1:, :], 0.0)\n\n    if tail_avg > 0:\n        avg_usage /= tail_avg\n\n    return avg_usage, best_lam\n\n\ndef _compute_fluid_preferred_rate(inst, n_scenarios=30):\n    c = np.asarray(inst.c, dtype=np.float64)\n    b = np.asarray(inst.b, dtype=np.float64)\n    S = np.asarray(inst.S, dtype=np.float64)\n    lam_prob = np.asarray(inst.lam, dtype=np.float64)\n\n    K = S.shape[0]\n    I = S.shape[1]\n    J = lam_prob.shape[1]\n    Q = len(inst.order_types)\n    T = float(inst.T)\n    T_int = int(inst.T)\n\n    orders = []\n    for q in range(Q):\n        items = list(inst.order_types[q])\n        if not items:\n            continue\n        for j in range(J):\n            d = lam_prob[q, j] * T\n            if d > 1e-12:\n                orders.append((items, j, d))\n\n    if not orders:\n        return np.zeros((K, I), dtype=np.float32)\n\n    popcount = None\n    box_sum_by_j = None\n    if K <= 12:\n        limit = 1 << K\n        popcount = [0] * limit\n        for mask in range(1, limit):\n            popcount[mask] = popcount[mask >> 1] + (mask & 1)\n\n        box_sum_by_j = []\n        for j in range(J):\n            box = [float(b[k, j]) for k in range(K)]\n            bs = [0.0] * limit\n            for mask in range(1, limit):\n                lsb = mask & -mask\n                k = lsb.bit_length() - 1\n                bs[mask] = bs[mask ^ lsb] + box[k]\n            box_sum_by_j.append(bs)\n\n    if K > 1:\n        max_var_gap = float(np.max(np.maximum(0.0, c[0] - np.min(c[1:], axis=0))))\n    else:\n        max_var_gap = 0.0\n    max_box = float(np.max(b)) if b.size else 0.0\n    shadow_cap = max(max_var_gap + max_box, 1e-6)\n\n    item_demand_mask0 = np.zeros(I, dtype=bool)\n    for items, j, d in orders:\n        for item in items:\n            item_demand_mask0[item] = True\n\n    usage_expected, lam_expected = _solve_lp(\n        orders, S, c, b, K, I, popcount, box_sum_by_j, shadow_cap,\n        warm=None, max_iter=200, tail_avg=50, item_demand_mask=item_demand_mask0\n    )\n\n    rng = np.random.default_rng(20250701)\n    probs = np.concatenate(([float(inst.lam0)], lam_prob.ravel())).astype(np.float64)\n    probs = np.clip(probs, 0.0, None)\n    probs = probs / np.sum(probs)\n\n    total_lam = np.zeros((K, I), dtype=np.float64)\n    valid = 0\n    warm = lam_expected.copy()\n\n    for _ in range(n_scenarios):\n        counts = rng.multinomial(T_int, probs)\n\n        orders_m = []\n        for q in range(Q):\n            items = list(inst.order_types[q])\n            if not items:\n                continue\n            for j in range(J):\n                cnt = counts[1 + q * J + j]\n                if cnt > 0:\n                    orders_m.append((items, j, float(cnt)))\n\n        if not orders_m:\n            valid += 1\n            continue\n\n        item_demand_mask_m = np.zeros(I, dtype=bool)\n        for items, j, d in orders_m:\n            for item in items:\n                item_demand_mask_m[item] = True\n\n        _, lam_m = _solve_lp(\n            orders_m, S, c, b, K, I, popcount, box_sum_by_j, shadow_cap,\n            warm=warm, max_iter=40, tail_avg=15, item_demand_mask=item_demand_mask_m\n        )\n\n        total_lam += lam_m\n        valid += 1\n        warm = 0.5 * lam_expected + 0.5 * (total_lam / valid)\n\n    lam_saa = total_lam / valid if valid else np.zeros_like(lam_expected)\n\n    preferred_total = usage_expected.copy()\n    if K > 1:\n        S_real = S[1:, :]\n        lam_avg = lam_saa[1:, :]\n        base = np.minimum(usage_expected[1:, :], S_real)\n\n        frac = np.clip(lam_avg / shadow_cap, 0.0, 0.999999)\n        target_from_lam = S_real / np.maximum(1.0 - frac, 1e-6)\n\n        use_scarcity = (S_real > 1e-9) & (lam_avg > 1e-6)\n        chosen = np.where(use_scarcity, target_from_lam, base)\n        chosen = np.maximum(chosen, base)\n        chosen = np.where(S_real <= 1e-9, 0.0, chosen)\n\n        preferred_total[1:, :] = chosen\n\n    preferred_total[0, :] = 0.0\n    return (preferred_total / T).astype(np.float32)\n\n\ndef presolve(inst):\n    S_arr = np.asarray(inst.S)\n    K = S_arr.shape[0]\n    I = S_arr.shape[1]\n\n    preferred_rate = _compute_fluid_preferred_rate(inst)\n\n    data = {\n        \"preferred_rate\": preferred_rate.astype(np.float32),\n        \"item_ids\": np.arange(I, dtype=np.int32),\n        \"facility_ids\": np.arange(K, dtype=np.int32),\n    }\n\n    return Artifact(\n        id=\"additive_subgradient_target_rate\",\n        description=(\n            \"Capacity-aware expected per-period target rates by facility and item. Prices are \"\n            \"obtained from an additive projected-subgradient Lagrangian fluid relaxation. \"\n            \"Best-price retention uses an exact order-assignment lower bound where available and \"\n            \"a valid one-box-charge lower bound otherwise. Sampled demand scenarios capture \"\n            \"stochastic shortage risk, and the dispatch-side coverage penalty approximates the \"\n            \"marginal value of real facility-item stock.\"\n        ),\n        form=(\n            \"Artifact.data has keys: preferred_rate (float32 array shape (K, I), \"\n            \"K=inst.n_facilities, I=number of items), item_ids (int32 array shape (I,)), \"\n            \"facility_ids (int32 array shape (K,)). preferred_rate[k,i] is the expected number \"\n            \"of incoming orders per period that should be used as the target for real facility k \"\n            \"and item i. Facility 0 is always zero.\"\n        ),\n        data=data,\n    )",
+    "dispatch_code": "# DISPATCH_STRATEGY: Use the preferred_rate Artifact as a per-period target for each\n# real facility-item. For the current order and region, the local scarcity scale is\n# max(0, largest fallback-to-real variable saving among in-stock options) + largest box fee.\n# Future periods are T-t-1 (periods after the current arrival). The opportunity penalty is\n# a 50/50 mix of:\n#   (1) deterministic coverage ramp old = scale * clip(1 - S / (rate * future_periods), 0, 1)\n#   (2) normal-tail shortage-probability hazard anchored to initial stock pressure,\n#       with the expected arrival rate capped by the item's actual per-period arrival\n#       probability from inst.lam.\n# Then solve the order-level assignment minimizing variable cost + coverage penalties\n# plus each used facility's per-order box fee. Exact subset DP for K<=12; otherwise\n# greedy/local-search. Invalid artifacts fall back to zero coverage penalties as a whole signal.\n\ndef _get_artifact_rates(artifact, K, I):\n    if artifact is None:\n        return np.zeros((K, I), dtype=np.float64)\n\n    data = artifact_data(artifact, {})\n    if not isinstance(data, dict):\n        return np.zeros((K, I), dtype=np.float64)\n\n    pr = data.get(\"preferred_rate\")\n    if pr is None:\n        return np.zeros((K, I), dtype=np.float64)\n\n    try:\n        pr = np.array(pr, dtype=np.float64, copy=True)\n    except (TypeError, ValueError, OverflowError):\n        return np.zeros((K, I), dtype=np.float64)\n\n    if pr.shape != (K, I):\n        return np.zeros((K, I), dtype=np.float64)\n\n    # Whole-signal fallback: any non-finite or negative value invalidates the artifact.\n    if not np.all(np.isfinite(pr)) or np.any(pr < 0.0):\n        return np.zeros((K, I), dtype=np.float64)\n\n    pr = np.clip(pr, 0.0, None)\n    pr[0, :] = 0.0\n    return pr\n\n\ndef _item_arrival_rates(inst, items):\n    lam = np.asarray(inst.lam, dtype=np.float64)\n\n    if lam.ndim == 2:\n        q_rate = np.sum(lam, axis=1)\n    else:\n        q_rate = lam\n\n    rates = {}\n    for i in items:\n        total = 0.0\n        for q, order_items in enumerate(inst.order_types):\n            if i in order_items:\n                total += float(q_rate[q])\n        rates[i] = total\n    return rates\n\n\ndef _compute_dynamic_penalties(inst, q, j, S, rates, t, T):\n    c = np.asarray(inst.c, dtype=np.float64)\n    b = np.asarray(inst.b, dtype=np.float64)\n    S0 = np.asarray(inst.S, dtype=np.float64)\n\n    K = c.shape[0]\n    I = c.shape[1]\n    items = list(inst.order_types[q])\n\n    penalties = np.zeros((K, I), dtype=np.float64)\n\n    # Periods after the current order can still have arrivals.\n    future_periods = max(T - t - 1, 0)\n\n    # Local scarcity scale for the current order and region.\n    max_diff = 0.0\n    for i in items:\n        c0 = float(c[0, i, j])\n        for k in range(1, K):\n            if S[k, i] > 1e-9:\n                diff = c0 - float(c[k, i, j])\n                if diff > max_diff:\n                    max_diff = diff\n\n    max_box = 0.0\n    for k in range(K):\n        bk = float(b[k, j])\n        if bk > max_box:\n            max_box = bk\n\n    scale = max_diff + max_box\n    if scale < 1e-6:\n        scale = 1e-6\n\n    item_arrival = _item_arrival_rates(inst, items)\n    Tf = float(T)\n\n    for i in items:\n        arrival_rate = item_arrival.get(i, 0.0)\n\n        for k in range(1, K):\n            if S[k, i] <= 1e-9:\n                continue\n\n            s = float(S[k, i])\n            s0 = float(S0[k, i])\n            r = float(rates[k, i])\n\n            old = 0.0\n            if future_periods > 0 and r > 1e-12:\n                target = r * future_periods\n                if target > 1e-9:\n                    old = scale * max(0.0, 1.0 - s / target)\n                    if old > scale:\n                        old = scale\n\n            penalty = old\n\n            # Practical per-period expected usage for the normal tail. If the\n            # presolve rate is an inflated scarcity signal, cap by the item's\n            # actual maximum arrival probability per period.\n            u = min(r, arrival_rate) if arrival_rate > 1e-12 else 0.0\n\n            price0 = scale * max(0.0, 1.0 - s0 / max(r * Tf, 1e-12))\n\n            if price0 > 1e-9 and u > 1e-12:\n                mu0 = u * Tf\n                muc = u * future_periods\n\n                if mu0 > 1e-12:\n                    z0 = (s0 - 0.5 - mu0) / math.sqrt(max(2.0 * mu0, 1e-12))\n                    p0 = 0.5 * math.erfc(z0)\n                else:\n                    p0 = 0.0\n\n                if muc > 1e-12:\n                    zc = (s - 0.5 - muc) / math.sqrt(max(2.0 * muc, 1e-12))\n                    pc = 0.5 * math.erfc(zc)\n                else:\n                    pc = 0.0\n\n                hazard = min(scale, price0 * pc / max(p0, 1e-6))\n                if hazard < 0.0:\n                    hazard = 0.0\n\n                penalty = 0.5 * old + 0.5 * hazard\n\n            penalties[k, i] = penalty\n\n    return penalties\n\n\ndef _build_item_costs(inst, q, j, S, rates, t, T):\n    c = np.asarray(inst.c, dtype=np.float64)\n    b = np.asarray(inst.b, dtype=np.float64)\n\n    items = list(inst.order_types[q])\n    K = c.shape[0]\n    n = len(items)\n\n    box = [float(b[k, j]) for k in range(K)]\n    item_costs = np.full((K, n), np.inf, dtype=np.float64)\n\n    penalties = _compute_dynamic_penalties(inst, q, j, S, rates, t, T)\n\n    for idx, item in enumerate(items):\n        item_costs[0, idx] = float(c[0, item, j])\n        for k in range(1, K):\n            if S[k, item] > 1e-9:\n                item_costs[k, idx] = float(c[k, item, j]) + float(penalties[k, item])\n\n    return item_costs, box, items\n\n\ndef _solve_order_assignment(item_costs, box):\n    K, n = item_costs.shape\n\n    if K <= 12:\n        limit = 1 << K\n        popcount = [0] * limit\n        box_sum = [0.0] * limit\n\n        for mask in range(1, limit):\n            lsb = mask & -mask\n            k = lsb.bit_length() - 1\n            prev = mask ^ lsb\n            popcount[mask] = popcount[prev] + 1\n            box_sum[mask] = box_sum[prev] + box[k]\n\n        min_arrs = []\n        for idx in range(n):\n            arr = [np.inf] * limit\n            for mask in range(1, limit):\n                lsb = mask & -mask\n                k = lsb.bit_length() - 1\n                prev = mask ^ lsb\n                v = item_costs[k, idx]\n                arr[mask] = v if v < arr[prev] else arr[prev]\n            min_arrs.append(arr)\n\n        best_mask = 0\n        best_cost = np.inf\n\n        for mask in range(1, limit):\n            if popcount[mask] > n:\n                continue\n\n            total = box_sum[mask]\n            if total >= best_cost:\n                continue\n\n            feasible = True\n            for arr in min_arrs:\n                v = arr[mask]\n                if v >= np.inf:\n                    feasible = False\n                    break\n                total += v\n                if total >= best_cost:\n                    feasible = False\n                    break\n\n            if not feasible:\n                continue\n\n            better = best_mask == 0\n            if not better:\n                if total < best_cost - 1e-12:\n                    better = True\n                elif abs(total - best_cost) <= 1e-12:\n                    if (best_mask & 1) != 0 and (mask & 1) == 0:\n                        better = True\n                    elif ((best_mask & 1) == (mask & 1)\n                          and popcount[mask] < popcount[best_mask]):\n                        better = True\n\n            if better:\n                best_cost = total\n                best_mask = mask\n\n        if best_mask == 0:\n            return [0] * n\n\n        assign = [0] * n\n        for idx in range(n):\n            best_k = 0\n            best_c = np.inf\n            m = best_mask\n            while m:\n                lsb = m & -m\n                k = lsb.bit_length() - 1\n                v = item_costs[k, idx]\n                if (v < best_c - 1e-12\n                        or (v <= best_c + 1e-12 and k > 0 and best_k == 0)):\n                    best_c = v\n                    best_k = k\n                m ^= lsb\n            assign[idx] = best_k\n\n        return assign\n\n    # K > 12: greedy with local search.\n    assign = [0] * n\n    used = set()\n\n    for idx in range(n):\n        best_k = 0\n        best_cost = np.inf\n        for k in range(K):\n            if item_costs[k, idx] >= np.inf:\n                continue\n            val = item_costs[k, idx] + (0.0 if k in used else box[k])\n            if (val < best_cost - 1e-12\n                    or (val <= best_cost + 1e-12 and k > 0 and best_k == 0)):\n                best_cost = val\n                best_k = k\n        assign[idx] = best_k\n        used.add(best_k)\n\n    def total_cost(a):\n        return sum(box[k] for k in set(a)) + sum(\n            item_costs[a[idx], idx] for idx in range(n)\n        )\n\n    current = total_cost(assign)\n    improved = True\n    passes = 0\n\n    while improved and passes < 10:\n        improved = False\n        passes += 1\n\n        for idx in range(n):\n            old = assign[idx]\n            for k in range(K):\n                if k == old:\n                    continue\n                if item_costs[k, idx] >= np.inf:\n                    continue\n\n                new_assign = assign.copy()\n                new_assign[idx] = k\n                cost = total_cost(new_assign)\n\n                if cost < current - 1e-12:\n                    assign = new_assign\n                    current = cost\n                    improved = True\n                    break\n            if improved:\n                break\n\n        if improved:\n            continue\n\n        used_facs = set(assign)\n        for old_k in used_facs:\n            indices = [idx for idx in range(n) if assign[idx] == old_k]\n            for new_k in range(K):\n                if new_k == old_k:\n                    continue\n\n                feasible = True\n                for idx in indices:\n                    if item_costs[new_k, idx] >= np.inf:\n                        feasible = False\n                        break\n                if not feasible:\n                    continue\n\n                new_assign = assign.copy()\n                for idx in indices:\n                    new_assign[idx] = new_k\n\n                cost = total_cost(new_assign)\n                if cost < current - 1e-12:\n                    assign = new_assign\n                    current = cost\n                    improved = True\n                    break\n            if improved:\n                break\n\n    return assign\n\n\ndef dispatch(q, j, S, rng, artifact, t, T):\n    c = np.asarray(inst.c, dtype=np.float64)\n    K = c.shape[0]\n    I = c.shape[1]\n\n    items = list(inst.order_types[q])\n    if not items:\n        return {}\n\n    S_arr = np.asarray(S, dtype=np.float64)\n    rates = _get_artifact_rates(artifact, K, I)\n\n    item_costs, box, items = _build_item_costs(\n        inst, q, j, S_arr, rates, t, T\n    )\n\n    assign_list = _solve_order_assignment(item_costs, box)\n\n    return {items[idx]: int(assign_list[idx]) for idx in range(len(items))}",
+    "name": "v4_453",
+    "cost_real": 112282.15137297031,
+    "n_arrivals": 8978,
+    "n_split_orders": 1972,
+    "n_fictitious_units": 708,
+    "avg_boxes_per_order": 1.2282523947427044,
+    "cost_empty": null,
+    "cost_random": 114407.25747737379,
+    "cost_shuffled": 115684.7628533992,
+    "cost_simple": null,
+    "ig_empty": null,
+    "ig_random": 2125.1061044034723,
+    "ig_shuffled": 3402.611480428881,
+    "ig_simple": null,
+    "usage_passed": true,
+    "regret": 1.0030596905053106,
+    "dispatch_time_sec": 0.7319884829223156,
+    "presolve_time_sec": 11.417326713353395,
+    "warnings": [],
+    "error": null
+  },
+  "code_sha256": {
+    "presolve": "f3ade7f417756bbf9b3d57539eaa93c6999c2e67ffef800b378f6f01811f6973",
+    "dispatch": "dbab6f80619b303c574bbc3308b6d019b2323cc69c473292882d027d6444c6c3"
+  },
+  "code_provenance": {
+    "presolve": {
+      "sha256": "f3ade7f417756bbf9b3d57539eaa93c6999c2e67ffef800b378f6f01811f6973",
+      "call_id": 282
+    },
+    "dispatch": {
+      "sha256": "dbab6f80619b303c574bbc3308b6d019b2323cc69c473292882d027d6444c6c3",
+      "call_id": 571
+    }
+  },
+  "source_call_ids_by_code": {
+    "presolve": [
+      282
+    ],
+    "dispatch": [
+      571
+    ]
+  }
+}

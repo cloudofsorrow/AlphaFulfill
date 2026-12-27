@@ -1,0 +1,21 @@
+{
+  "files": {
+    "experiments/02-design/LLM_expert_loop/runs/human-astra-high-001-g005/individuals/00453/presolve.py": "f3ade7f417756bbf9b3d57539eaa93c6999c2e67ffef800b378f6f01811f6973",
+    "experiments/02-design/LLM_expert_loop/runs/human-astra-high-001-g005/individuals/00453/dispatch.py": "dbab6f80619b303c574bbc3308b6d019b2323cc69c473292882d027d6444c6c3"
+  },
+  "seeds": [
+    147,
+    505,
+    973,
+    1681,
+    2857,
+    4697,
+    5508,
+    6827,
+    8388,
+    9672
+  ],
+  "policy_rng": "v7_00679",
+  "selection": "DeepSeek + Astra-high g005 branch, best training cost at termination (g018)",
+  "matched_trials": 150
+}

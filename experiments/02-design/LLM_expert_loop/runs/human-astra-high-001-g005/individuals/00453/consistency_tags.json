@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-17T07:32:36",
+  "tags": [
+    {
+      "id": "consistency_fix_01",
+      "status": "open",
+      "scope": "both",
+      "severity": "high",
+      "title": "checker-flagged intent-vs-implementation inconsistency",
+      "instruction": "- [presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound includes box[k] even when k is already in used_set. This can overestimate remaining cost and prune improving assignments, yet the oracle returns exact=True and its assignment cost is used as a valid Lagrangian lower bound.",
+      "rationale": "Automated consistency audit found the implementation diverges from its own stated intent (comments / Artifact metadata) or from the environment semantics; fix the mismatch while preserving the idea.",
+      "created_at": "2026-11-17",
+      "source": "checker:gpt-6.1-sol",
+      "deactivated_at": null,
+      "deactivated_by": null,
+      "deactivation_reason": null,
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-11-17T01:16:35",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12, the assignment oracle uses greedy/local search. Its assignment objective minus the capacity term is not guaranteed to be a dual lower bound, contrary to the purpose comment and Artifact description claiming best effective dual-bound snapshots."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T01:57:42",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12, the assignment oracle uses greedy/local search. Its assignment objective minus the capacity term is not guaranteed to be a dual lower bound, contrary to the purpose comment and Artifact description claiming best-dual-bound snapshots."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T02:44:58",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] The large-K small-order branch-and-bound is not guaranteed exact: its remaining-cost bound adds box[k] even when k is already in used_set and its box fee has already been charged. This can overestimate completion cost and prune improving assignments. Nevertheless, the result is marked exact=True and its assignment objective is used as a purported valid Lagrangian lower bound.",
+            "[dispatch] The promised zero-penalty fallback for invalid artifacts is incomplete: numeric conversion of preferred_rate is unguarded and can raise for nonnumeric data.",
+            "[dispatch] Nonfinite artifact entries are repaired individually while other entries are retained, allowing nonzero penalties from an invalid artifact instead of the stated zero-penalty fallback."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T03:30:54",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] The K>12, n<=5 branch-and-bound remaining-cost bound includes box[k] even for facilities already in used_set. It can overestimate completion cost and prune improving assignments, yet the result is marked exact=True and used as a purported valid dual lower bound.",
+            "[dispatch] _get_artifact_rates performs unguarded numeric conversion, so nonnumeric preferred_rate data can raise instead of triggering the promised zero-penalty fallback.",
+            "[dispatch] Nonfinite preferred_rate entries are replaced individually while valid entries are retained, allowing nonzero penalties from an invalid artifact instead of whole-signal zero penalties."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T04:14:16",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and n<=5, the branch-and-bound completion bound adds box[k] even when k is already in used_set and its current-order fee has already been paid. The bound can overestimate completion cost and prune improving assignments, yet the returned assignment is marked exact=True and used as a purported valid dual lower bound.",
+            "[dispatch] _get_artifact_rates performs unguarded float conversion, so nonnumeric preferred_rate data can raise instead of activating the promised zero-penalty fallback.",
+            "[dispatch] _get_artifact_rates replaces nonfinite entries individually and retains other entries. An invalid preferred_rate artifact can therefore generate nonzero penalties, contrary to the whole-signal zero-penalty fallback."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T04:51:07",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and n<=5, the branch-and-bound completion bound includes box[k] even for facilities already in used_set. It can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid dual lower bound.",
+            "[dispatch] The strategy says the local scale is the largest variable saving plus the largest box fee, but _compute_dynamic_penalties uses their maximum."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T05:15:28",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound includes box[k] for facilities already in used_set. It can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid dual lower bound.",
+            "[dispatch] The strategy specifies the largest variable saving plus the largest box fee, but _compute_dynamic_penalties uses their maximum."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T05:40:16",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound includes box[k] even for facilities already in used_set. This can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid dual lower bound.",
+            "[dispatch] DISPATCH_STRATEGY specifies the largest fallback-to-real variable saving plus the largest box fee, but _compute_dynamic_penalties uses their maximum."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T06:06:02",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound adds box[k] even when k is already in used_set. It can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid Lagrangian lower bound."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T06:39:56",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound adds box[k] even when k is already in used_set. This can overestimate remaining cost and prune improving assignments, yet the result is marked exact=True and used as a valid Lagrangian lower bound."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T07:07:36",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound adds box[k] even for facilities already in used_set. This can overestimate remaining cost and prune improving assignments, but the returned assignment is marked exact=True and its cost is used as a valid Lagrangian lower bound."
+          ]
+        },
+        {
+          "event": "refreshed",
+          "at": "2026-11-17T07:32:36",
+          "by": "checker:gpt-6.1-sol",
+          "issues": [
+            "[presolve] For K>12 and orders with at most five items, the branch-and-bound completion bound includes box[k] even when k is already in used_set. This can overestimate remaining cost and prune improving assignments, yet the oracle returns exact=True and its assignment cost is used as a valid Lagrangian lower bound."
+          ]
+        }
+      ]
+    }
+  ]
+}

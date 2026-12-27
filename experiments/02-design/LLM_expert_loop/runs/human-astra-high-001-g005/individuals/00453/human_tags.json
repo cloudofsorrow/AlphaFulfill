@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-17T07:32:36",
+  "tags": [
+    {
+      "id": "g005-reactivate-scenario-duals",
+      "status": "deactivated",
+      "scope": "dispatch",
+      "severity": "medium",
+      "title": "采用到达率上界hazard并保留有效演化偏离",
+      "instruction": "将 dispatch.py 的库存机会成本统一为当前强个体453的到达率上界版本（453的入口为 _compute_dynamic_penalties，其他目标修改相应penalty/lam构建段），保留各自P/Artifact和既有整单分配求解器：H=max(T-t-1,0)，对订单中商品i计算 a_i=sum_{q:i in order_types[q],j'} inst.lam[q,j']；scale=max(max_{当前订单i,有库存真实仓k}(c[0,i,j]-c[k,i,j]),0)+max_k b[k,j]，再以1e-6为下界。真实可用(k,i)令r=preferred_rate[k,i]、s=S[k,i]、s0=inst.S[k,i]；old=scale*clip(1-s/(r*H),0,1)，r或H为零时old=0。u=min(r,a_i)，没有到达需求时u=0；明确不要再用s0/T截断u，否则把受供给约束的消费速度误作需求强度。price0=scale*max(0,1-s0/max(r*T,1e-12))；price0>1e-9且u>1e-12时，以mu0=u*T、muc=u*H，p0=0.5*math.erfc((s0-0.5-mu0)/sqrt(max(2*mu0,1e-12)))，pc同式用s,muc且muc=0时pc=0，hazard=clip(price0*pc/max(p0,1e-6),0,scale)，penalty=0.5*old+0.5*hazard；否则penalty=old。仓0无机会惩罚，真实缺库存选项禁止，当前订单箱费按实际使用仓各计一次。明确这是使用到达概率上界的正态尾部启发式，不宣称每仓真实流量等于总需求，也不把目标率当真正需求分布。使用math.erfc；策略说明应准确写scale为相加、未来期为T-t-1、u由真实商品到达率限制。保持正确且已符合的实现，不为满足旧g011公式退回库存/T上界或max(gap,box)尺度；不更改P，不新增跨订单状态。",
+      "rationale": "453由g015专家额外dispatch产生，正式cost112282.15137297031，较g014改善31.33329690547，usage门槛通过。它偏离g011指令却改进成本，故明确更新研究决断而非要求模型恢复较差旧公式，标签由checker按新版判定。局部三实例消融只恢复库存/T上界会使cost分别增加52.9852、20.0535、33.0990；binomial方差变体平均仅改善约0.10且2/3实例退步，不据此再加复杂改动。将453 D移植到382 P的副本在同三实例均改善，分别25.2357、20.7058、14.9615；382已有P时间9.8023秒，453为11.4173秒。移植没有额外模型调用或正式回写；未验证整个面板或信息门槛，仍由正式选择决定。当前是最后一次决策，应优先传播已有明确训练收益机制，同时保留普通P/D探索和所有checker问题。",
+      "created_at": "2026-11-16",
+      "source": "Astra Expert/human-astra-high-001-g005",
+      "deactivated_at": "2026-11-17T06:39:56",
+      "deactivated_by": "checker:gpt-6.1-sol",
+      "deactivation_reason": "Dispatch implements the additive scale, T-t-1 horizon, item-arrival-capped erfc hazard, and requested mixture without an inventory/T cap.",
+      "history": [
+        {
+          "event": "created",
+          "at": "2026-11-16T23:46:55",
+          "by": "Astra Expert/human-astra-high-001-g005",
+          "instruction": "修改 presolve.py 的 _solve_lp：以可从零增长的投影加性次梯度更新替换 new_lam = lam * exp(step * rel)。用 violation=usage-S、scale=max(S,1)、rel=clip(violation/scale,-1,1)，例如 eta=0.2*shadow_cap/(1+0.05*it)，lam=clip(lam+eta*rel,0,shadow_cap)；保留无需求坐标归零与零库存处理。不要再因尾段平均 usage 小于 S 就将 avg_lam 强制清零：振荡下这不是互补松弛证明。每轮计算有效对偶界 sum_d d*min_assignment(sum(c+lam)+按使用仓计一次b)-sum_real lam*S，保留最佳对偶界对应的价格用于返回和情景热启动（初始价格也参与比较；不得用逐坐标最大价格拼接）。维持 preferred_rate 输出接口及现有情景到目标率转换，让后续适配真实消费信号。用单商品 c0=10,c1=1,b=0,S1=2,需求=10 检查零热启动能走向价格9、对偶界82；不得把这个反例参数硬编码为真实实例策略。"
+        },
+        {
+          "event": "expert_revise",
+          "at": "2026-11-17T04:31:53",
+          "by": "Astra Expert/human-astra-high-001-g005",
+          "review_id": "human-astra-high-001-g005-g00011",
+          "previous": {
+            "scope": "presolve",
+            "title": "让情景对偶价格能够从零响应新增稀缺性",
+            "instruction": "修改 presolve.py 的 _solve_lp：以可从零增长的投影加性次梯度更新替换 new_lam = lam * exp(step * rel)。用 violation=usage-S、scale=max(S,1)、rel=clip(violation/scale,-1,1)，例如 eta=0.2*shadow_cap/(1+0.05*it)，lam=clip(lam+eta*rel,0,shadow_cap)；保留无需求坐标归零与零库存处理。不要再因尾段平均 usage 小于 S 就将 avg_lam 强制清零：振荡下这不是互补松弛证明。每轮计算有效对偶界 sum_d d*min_assignment(sum(c+lam)+按使用仓计一次b)-sum_real lam*S，保留最佳对偶界对应的价格用于返回和情景热启动（初始价格也参与比较；不得用逐坐标最大价格拼接）。维持 preferred_rate 输出接口及现有情景到目标率转换，让后续适配真实消费信号。用单商品 c0=10,c1=1,b=0,S1=2,需求=10 检查零热启动能走向价格9、对偶界82；不得把这个反例参数硬编码为真实实例策略。",
+            "rationale": "当前最佳94 cost=112462.312094。_solve_lp 使用乘法更新并在尾段有余量时清零，后续40轮情景可由零热启动。审计局部反例 b97a474a2ed24ae1be4c349fa29e3b48：零热启动40轮价格约1.009e-6、对偶界10.000008，而已知最优界82、价格9；200轮仍仅0.003249。默认非零启动200轮接近最优，说明问题集中在短情景/零启动，并非宣称所有实例失败。库存机会成本被低估可能导致过早耗尽，修复优先于效率微调；未做全训练消融。",
+            "status": "open"
+          }
+        },
+        {
+          "event": "expert_revise",
+          "at": "2026-11-17T06:14:17",
+          "by": "Astra Expert/human-astra-high-001-g005",
+          "review_id": "human-astra-high-001-g005-g00015",
+          "previous": {
+            "scope": "dispatch",
+            "title": "从情景价格修复转向动态缺货概率混合",
+            "instruction": "修改 dispatch.py 中从 preferred_rate 与 S 构造库存机会成本的函数（278为 _compute_penalties，其他个体为 _compute_dynamic_lam 或 dispatch 中相应段），使用下述初始价格锚定的概率混合，保留既有整单分配求解器和每个使用仓只计一次箱费。对当前订单统一 scale=max(max_{i在当前订单,k>0且S[k,i]>0}(c[0,i,j]-c[k,i,j]), max_k b[k,j], 1e-6)，负差不影响max；采用278的这一尺度而非全局gap+box或系统总库存附加惩罚。每个可用真实仓商品令 r=preferred_rate[k,i]、s=S[k,i]、s0=inst.S[k,i]，old=scale*clip(1-s/(r*max(T-t,0)),0,1)，r或剩余期为零时old=0。令 u=min(r,s0/max(T,1))，price0=scale*max(0,1-s0/max(r*T,1e-12))。当price0>1e-9且u>1e-12时，mu0=u*T，muc=u*max(T-t-1,0)，p0=0.5*math.erfc((s0-0.5-mu0)/sqrt(max(2*mu0,1e-12)))；muc>0时pc同式用s,muc，否则pc=0。hazard=min(scale,price0*pc/max(p0,1e-6))；最终penalty=0.5*old+0.5*hazard。其余坐标用old；仓0 penalty=0，缺库存真实选项不可用。使用math.erfc而非不存在的np.erf/np.erfc；不修改P或Artifact格式，不增加跨订单状态。preferred_rate在这里是价格编码的目标率，u只是规划使用率代理，正态尾部仅是启发式概率近似，不能声称真实需求分布/最优保证。更新策略说明与实际实现一致；保留已有checker要求的可行性/下界修复，不把旧标签修订宣称为旧问题已全部结案。",
+            "rationale": "g006–g011由94价格修复谱系产生当前12名，最佳278的旧标签已被checker结案；当前种群cost仅相差约6.79，继续反复P修复的边际成本收益变小，且近期29个适配session全部候选失败。将本轮搜索重心转到动态库存价值的形状，旧版本和结案权限保留在历史中，现有consistency标签仍独立约束对应问题。278副本在20个训练实例、seed111的对照：baseline 112319.00419694127（复现正式训练均值），50%混合112314.4206555249，平均下降4.58354141637，13/20实例改善、7个退步；这是小幅探索性训练证据，不是独立测试收益。其他谱系使用相近价格编码率但未逐一验证，因此让正式变异/适配/选择决定是否保留，不直接替换任何个体。",
+            "status": "open"
+          }
+        },
+        {
+          "event": "deactivated",
+          "at": "2026-11-17T06:39:56",
+          "by": "checker:gpt-6.1-sol",
+          "reason": "Dispatch implements the additive scale, T-t-1 horizon, item-arrival-capped erfc hazard, and requested mixture without an inventory/T cap."
+        }
+      ]
+    }
+  ]
+}

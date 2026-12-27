@@ -1,0 +1,14 @@
+{
+  "metric": "min over current survivors of mean cost across all 5 instances x 2 seeds",
+  "incomplete_candidates": "excluded; no partial-panel mean",
+  "cumulative_best": false,
+  "generation_zero": "initialized population",
+  "max_generation": 19,
+  "evaluator_protocol_sha256": "2f03138c5a7d84e83d610dc2ab74bf716040d417d8015ec240c134dec2fb6e35",
+  "analysis_source_sha256": "6e1358dce816f5d44273493186f213002c0ea08e6d07803a22e2215397e18423",
+  "branch_nodes": [
+    5,
+    11,
+    15
+  ]
+}
