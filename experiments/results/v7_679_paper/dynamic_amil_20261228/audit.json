@@ -1,0 +1,10 @@
+{
+  "simulations": 8000,
+  "old_failed": 118,
+  "old_update_failures": 15,
+  "old_clean": 7868,
+  "clean_differences": 0,
+  "new_successful_presolves": 84000,
+  "max_recorded_offline_s": 1.6048626396805048,
+  "new_failed_updates": 0
+}
