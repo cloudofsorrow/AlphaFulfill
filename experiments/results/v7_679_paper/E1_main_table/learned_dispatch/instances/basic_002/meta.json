@@ -1,0 +1,211 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      2
+    ],
+    [
+      1,
+      5,
+      8
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      1
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      3
+    ],
+    [
+      8,
+      17
+    ],
+    [
+      7,
+      10,
+      12,
+      14,
+      19
+    ],
+    [
+      13,
+      17
+    ],
+    [
+      15
+    ],
+    [
+      3,
+      8,
+      10,
+      13
+    ],
+    [
+      9,
+      12,
+      19
+    ],
+    [
+      12
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      17
+    ],
+    [
+      1,
+      7,
+      11
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      7,
+      8,
+      16
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      16
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "basic_002",
+  "timestamp": "2026-06-05T14:25:07.702452",
+  "seed": 2,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "North Las Vegas",
+      "lat": 36.1988592,
+      "lon": -115.1175013,
+      "population": 226877
+    },
+    {
+      "name": "Milwaukee",
+      "lat": 43.0389025,
+      "lon": -87.9064736,
+      "population": 599164
+    },
+    {
+      "name": "St. Louis",
+      "lat": 38.6270025,
+      "lon": -90.1994042,
+      "population": 318416
+    },
+    {
+      "name": "Nashville",
+      "lat": 36.1626638,
+      "lon": -86.78160159999999,
+      "population": 634464
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7554883,
+      "lon": -97.3307658,
+      "population": 792727
+    },
+    {
+      "name": "Boston",
+      "lat": 42.3600825,
+      "lon": -71.0588801,
+      "population": 645966
+    },
+    {
+      "name": "Chicago",
+      "lat": 41.8781136,
+      "lon": -87.62979820000001,
+      "population": 2718782
+    },
+    {
+      "name": "Louisville",
+      "lat": 38.2526647,
+      "lon": -85.7584557,
+      "population": 609893
+    },
+    {
+      "name": "Portland",
+      "lat": 45.523062200000005,
+      "lon": -122.6764816,
+      "population": 609456
+    },
+    {
+      "name": "San Francisco",
+      "lat": 37.7749295,
+      "lon": -122.4194155,
+      "population": 837442
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Chicago",
+      "lat": 40.6125037750105,
+      "lon": -87.4873004869554
+    },
+    {
+      "name": "San Francisco",
+      "lat": 40.38255111064546,
+      "lon": -121.52325806491356
+    },
+    {
+      "name": "Fort Worth",
+      "lat": 32.7554883,
+      "lon": -97.3307658
+    },
+    {
+      "name": "Boston",
+      "lat": 42.3600825,
+      "lon": -71.0588801
+    }
+  ]
+}

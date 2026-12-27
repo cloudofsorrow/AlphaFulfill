@@ -1,0 +1,3 @@
+# HDPO training-duration check
+
+Use the training commands from the sibling hdpo_basic_20261228 directory with this train.py and replay.py. Each initialization runs uninterrupted for 20 million periods. The first 10 million use the original schedule. The last 10 million keep the fee temperature at 0.05. replay.py checks exact tensor equality with every original checkpoint in the first half before reusing the original training scores, then ranks epochs 11–20 on the same seed 111. The checkpoint selected over all epochs is evaluated on the three frozen panels. The paper uses the 10-million-period budget for both policies.

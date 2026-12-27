@@ -1,0 +1,17 @@
+{
+  "basic_001": {
+    "orders": 8978,
+    "split_orders": 3420,
+    "max_cost_error": 3.0613570061177597e-06
+  },
+  "basic_007": {
+    "orders": 8978,
+    "split_orders": 3072,
+    "max_cost_error": 2.652448557682874e-06
+  },
+  "basic_020": {
+    "orders": 8978,
+    "split_orders": 3657,
+    "max_cost_error": 2.6732989724109757e-06
+  }
+}

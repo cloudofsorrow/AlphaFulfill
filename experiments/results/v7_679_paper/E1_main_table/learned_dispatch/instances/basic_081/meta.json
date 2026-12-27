@@ -1,0 +1,212 @@
+{
+  "n_items": 20,
+  "n_regions": 10,
+  "n_facilities": 5,
+  "n_order_types": 26,
+  "T": 10000,
+  "order_types": [
+    [
+      0
+    ],
+    [
+      3,
+      7,
+      11,
+      19
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      5
+    ],
+    [
+      0,
+      3,
+      8,
+      12
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6
+    ],
+    [
+      9
+    ],
+    [
+      8
+    ],
+    [
+      15,
+      16,
+      17
+    ],
+    [
+      19
+    ],
+    [
+      1,
+      3,
+      13,
+      15
+    ],
+    [
+      18
+    ],
+    [
+      15
+    ],
+    [
+      2,
+      3,
+      5,
+      8,
+      9
+    ],
+    [
+      6,
+      13,
+      17
+    ],
+    [
+      3
+    ],
+    [
+      4,
+      5,
+      14
+    ],
+    [
+      7
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2
+    ],
+    [
+      2,
+      14,
+      17
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      14
+    ],
+    [
+      6,
+      19
+    ]
+  ],
+  "lam0": 0.10000000000000009,
+  "name": "basic_081",
+  "timestamp": "2026-06-05T14:25:08.470631",
+  "seed": 81,
+  "theta": 100,
+  "base_T": 100,
+  "p_stock": 0.5,
+  "csl": 0.9,
+  "arrival_rate": 0.9,
+  "max_order_size": 7,
+  "city_selection": "random",
+  "order_size_strategy": "fixed",
+  "lambda_strategy": "fixed",
+  "inventory_strategy": "poisson",
+  "cities": [
+    {
+      "name": "Chula Vista",
+      "lat": 32.6400541,
+      "lon": -117.0841955,
+      "population": 256780
+    },
+    {
+      "name": "Chesapeake",
+      "lat": 36.7682088,
+      "lon": -76.2874927,
+      "population": 230571
+    },
+    {
+      "name": "Oklahoma City",
+      "lat": 35.4675602,
+      "lon": -97.5164276,
+      "population": 610613
+    },
+    {
+      "name": "Norfolk",
+      "lat": 36.8507689,
+      "lon": -76.28587259999999,
+      "population": 246139
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068,
+      "population": 214237
+    },
+    {
+      "name": "Riverside",
+      "lat": 33.9533487,
+      "lon": -117.3961564,
+      "population": 316619
+    },
+    {
+      "name": "Orlando",
+      "lat": 28.5383355,
+      "lon": -81.3792365,
+      "population": 255483
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.7489954,
+      "lon": -84.3879824,
+      "population": 447841
+    },
+    {
+      "name": "Dallas",
+      "lat": 32.7766642,
+      "lon": -96.7969879,
+      "population": 1257676
+    },
+    {
+      "name": "Phoenix",
+      "lat": 33.4483771,
+      "lon": -112.0740373,
+      "population": 1513367
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Phoenix",
+      "lat": 33.425529508598,
+      "lon": -113.49805534990061
+    },
+    {
+      "name": "Atlanta",
+      "lat": 33.85778502566858,
+      "lon": -80.46380170397717
+    },
+    {
+      "name": "Dallas",
+      "lat": 33.656129892539,
+      "lon": -97.03212241801948
+    },
+    {
+      "name": "Boise City",
+      "lat": 43.6187102,
+      "lon": -116.2146068
+    }
+  ]
+}
