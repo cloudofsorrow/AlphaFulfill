@@ -44,7 +44,13 @@ from static.src.base_algorithm.hdpo_fc.policy_hdpo import make_hdpo_policy
 from static.src.base_algorithm.jasin_sinha.dlp import solve_dlp
 from static.src.base_algorithm.jasin_sinha.policies import make_dpfc, make_myopic
 from static.src.base_algorithm.jasin_sinha.simulator import simulate
-from static.src.base_algorithm.ppo_fc.train import build_instance
+from static.src.scenarios.jasin_sinha import make_instance
+
+
+def build_instance(seed: int, horizon: int = 10_000):
+    """Standalone synthetic data for the legacy trainer and unit tests only."""
+    return make_instance(seed=seed, T=horizon, theta=1)
+
 
 VAL_INSTANCE_SEEDS = (92012, 92013, 92014)
 

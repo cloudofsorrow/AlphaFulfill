@@ -38,6 +38,7 @@ def make_hdpo_policy(
             hidden=ckpt["hidden"],
             depth=ckpt.get("depth", 2),
             mp_rounds=ckpt.get("mp_rounds", 2),
+            pool_stock=ckpt.get("pool_stock", False),
         )
         model.load_state_dict(ckpt["model_state_dict"])
     model = model.to(device)

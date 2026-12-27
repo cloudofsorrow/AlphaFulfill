@@ -1,0 +1,17 @@
+{
+  "basic": {
+    "total_cost": 112827.58769935311,
+    "regret_vs_dlp": 1.045799305647282,
+    "online_ms_per_order": 1.2455726816331107
+  },
+  "high": {
+    "total_cost": 117254.41976981478,
+    "regret_vs_dlp": 1.0428146679815893,
+    "online_ms_per_order": 1.323264055309524
+  },
+  "max": {
+    "total_cost": 113774.58159965558,
+    "regret_vs_dlp": 1.0359326599405554,
+    "online_ms_per_order": 1.3432552464169163
+  }
+}

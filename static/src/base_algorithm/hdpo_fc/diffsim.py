@@ -41,7 +41,7 @@ from static.src.base_algorithm.hdpo_fc.model_gnn import (
 
 def gate(u: torch.Tensor, tau: float) -> torch.Tensor:
     """Smooth 1[u>0]: 1 - exp(-u/tau). tau floored so d/dtau stays finite."""
-    tau = max(float(tau), 1e-4)
+    tau = tau.clamp_min(1e-4) if torch.is_tensor(tau) else max(float(tau), 1e-4)
     return 1.0 - torch.exp(-u / tau)
 
 
@@ -67,7 +67,7 @@ class DiffSim:
         cost = torch.zeros(B, device=self.S.device)
         for t in range(t0, t1):
             valid = eb.valid[:, t]              # (B,)
-            if not bool(valid.any()):
+            if not valid.is_cuda and not bool(valid.any()):
                 continue
             feats = build_period_features(eb, self.S, t, min_stock=0.0)
             logits = model(

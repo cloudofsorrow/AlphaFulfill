@@ -20,7 +20,7 @@ from static.src.base_algorithm.hdpo_fc.model_gnn import (
 )
 from static.src.base_algorithm.hdpo_fc.policy_hdpo import make_hdpo_policy
 from static.src.base_algorithm.jasin_sinha.simulator import simulate
-from static.src.base_algorithm.ppo_fc.train import build_instance
+from static.src.base_algorithm.hdpo_fc.train_hdpo import build_instance
 
 
 def _small_inst(seed: int = 93000, horizon: int = 300):
@@ -352,3 +352,28 @@ def test_grad_sentinel_blocks_inf_grads():
     torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
     opt.step()
     assert all(torch.isfinite(p).all() for p in model.parameters())
+
+
+def test_pooled_policy_mixed_baskets_and_window_offset():
+    """Batch padding and CUDA replay offsets must preserve single-episode scores."""
+    from pathlib import Path
+    from static.src.scenarios.jasin_sinha import Instance
+    from static.src.base_algorithm.hdpo_fc.model_gnn import build_period_features
+
+    data = Path(__file__).resolve().parents[3] / "data/instances/basic_20"
+    instances = [Instance.load(data / f"basic_{i:03d}") for i in (1, 7)]
+    model = HDPOGNN(33, 11, hidden=16, pool_stock=True)
+    batch = make_episode_batch(instances, arrival_seeds=[111, 111]).batch
+    t = 6001
+    def scores(eb, period):
+        x = build_period_features(eb, eb.S0, period)
+        return model(x["fc_feats"], x["item_feats"], x["edge_feats"], x["row_valid"])
+    baseline = scores(batch, t)
+    for i, inst in enumerate(instances):
+        single = make_episode_batch([inst], arrival_seeds=[111]).batch
+        torch.testing.assert_close(scores(single, t)[0], baseline[i, :single.N])
+    for name in ("q_idx", "j_idx", "valid", "item_ids", "row_valid", "order_len",
+                 "lam_q_t", "lam_j_t", "basket_t"):
+        setattr(batch, name, getattr(batch, name)[:, t:t+1])
+    batch.period_offset = torch.tensor(float(t))
+    torch.testing.assert_close(scores(batch, 0), baseline)

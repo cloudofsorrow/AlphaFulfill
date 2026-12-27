@@ -244,7 +244,7 @@ class EpisodeBatch:
             c=stack("t_c"), b=stack("t_b"), d=stack("t_d"),
             lam_item=stack("t_lam_item"), lam_item_raw=stack("t_lam_item_raw"),
             lam_j=stack("t_lam_j"), lam_q=stack("t_lam_q"),
-            items_of_q=stack("t_items_of_q"), order_len_q=stack("t_order_len"),
+            items_of_q=torch.stack([F.pad(c.t_items_of_q, (0, N - c.max_order_size)) for c in consts]), order_len_q=stack("t_order_len"),
             basket_q=stack("t_basket_demand"), is_fict=stack("t_is_fict"),
             lam0=scalar("lam0"), c_mean=scalar("c_mean"), c_std=scalar("c_std"),
             b_mean=scalar("b_mean"), stock_ratio=scalar("stock_ratio"),
@@ -275,11 +275,16 @@ def build_period_features(
     item_ids = eb.item_ids[:, t]           # (B, N)
     row_valid = eb.row_valid[:, t]         # (B, N)
 
+    # Graph replay uses a fixed-size slice with a device-side period offset.
+    offset = getattr(eb, "period_offset", None)
+    time_frac = (torch.full((B,), t / max(float(eb.T), 1.0), device=dev)
+                 if offset is None else ((offset + t) / eb.T).expand(B))
+    remaining = max(float(eb.T - t), 0.0) if offset is None else eb.T - t - offset
     # --- globals (B, G) ---
     g = torch.stack(
         [
-            torch.full((B,), t / max(float(eb.T), 1.0), device=dev),
-            eb.order_len[:, t] / float(N),
+            time_frac,
+            eb.order_len[:, t] / eb.order_len_q.amax(dim=1),
             eb.lam_j_t[:, t],
             eb.lam_q_t[:, t],
             eb.lam0,
@@ -322,7 +327,7 @@ def build_period_features(
     # feature is in the autograd graph, and a near-zero floor gives d/dS
     # slopes up to 1e9 for rare items late in the horizon, which destabilises
     # BPTT. With the floor the slope is bounded by 2.
-    exp_rem = (eb.lam_item_raw.gather(1, item_ids) * max(float(eb.T - t), 0.0)).clamp(min=COVERAGE_EXP_REM_FLOOR)
+    exp_rem = (eb.lam_item_raw.gather(1, item_ids) * remaining).clamp(min=COVERAGE_EXP_REM_FLOOR)
     coverage = (S_ki / exp_rem.unsqueeze(-1)).clamp(0.0, 2.0) / 2.0
     instock = (S_ki > 0.0).float()
     edge_feats = torch.stack(
@@ -419,10 +424,14 @@ class HDPOGNN(nn.Module):
         hidden: int = 128,
         depth: int = 2,
         mp_rounds: int = 2,
+        pool_stock: bool = False,
     ):
         super().__init__()
         self.hidden = hidden
         self.mp_rounds = mp_rounds
+        self.pool_stock = pool_stock
+        if pool_stock:
+            fc_feat_dim = 1 + 3 + FEAT_GLOBAL
         self.fc_in = _mlp(fc_feat_dim, hidden, hidden, depth)
         self.item_in = _mlp(item_feat_dim, hidden, hidden, depth)
         self.msg_i2f = _mlp(2 * hidden + edge_feat_dim, hidden, hidden, depth)
@@ -443,6 +452,11 @@ class HDPOGNN(nn.Module):
         N = item_feats.shape[1]
         H = self.hidden
 
+        if self.pool_stock:
+            # Variable SKU counts, with per-order stock still on the edges.
+            split = fc_feats.shape[-1] - (3 + FEAT_GLOBAL)
+            fc_feats = torch.cat([fc_feats[..., :split].mean(-1, keepdim=True),
+                                  fc_feats[..., split:]], dim=-1)
         h_fc = self.fc_in(fc_feats)                                  # (B,K,H)
         h_item = self.item_in(item_feats) * row_valid.unsqueeze(-1)  # (B,N,H)
         deg = row_valid.sum(dim=-1).clamp(min=1).sqrt()              # (B,)
